@@ -707,7 +707,16 @@
     "MDG": "2026-11-29: cmil.mg and legislation.mg still blocked (no connection; WebFetch not resolved); mndpt.gov.mg and cnlegis.gov.mg load. Stays on retry.",
     "NAM": "2026-11-29: mict.gov.na (no connection / 503), gov.na (not resolved) and opm.gov.na (reset / 503) still blocked; ncrst.na loads at www only. Stays on retry.",
     "NER": "2026-11-29: mcnti.gouv.ne loads; Ordinance 2026-48 (online press) read in full from its scan: no AI, algorithm or automated-processing provision, out of scope. Still blocked: sgg.gouv.ne, assemblee.ne, hapdp.ne, anadin.ne, anspa.ne, gouv.ne. 1 readable record; stays on retry.",
-    "IRN": "2026-11-30: still blocked: all 14 official hosts reset the TLS handshake (curl exit 35), WebFetch 503; retry next week."
+    "IRN": "2026-11-30: still blocked: all 14 official hosts reset the TLS handshake (curl exit 35), WebFetch 503; retry next week.",
+    "PRY": "2026-12-01: silpy.congreso.gov.py now loads (bill search works; S-2603236 added as a lead). mec.gov.py (connection reset) and bcp.gov.py (Cloudflare check) still blocked; gacetaoficial.gov.py, which loaded on 2026-11-24, timed out again. 2 readable records; stays on retry.",
+    "ATG": "2026-12-01: gazette.laws.gov.ag now loads over http with a working search (no AI hit). ict.gov.ag, foi.gov.ag and parliament.gov.ag still unreachable (proxy CONNECT 502; host not resolved to WebFetch).",
+    "VCT": "2026-12-01: laws.gov.vc and attorneygeneral.gov.vc still unreachable; gov.vc, assembly.gov.vc and education.gov.vc now fail too (incomplete certificate chain; 503 to WebFetch).",
+    "BRB": "2026-12-01: dataprotection.gov.bb and mist.gov.bb still unreachable; gisbarbados.gov.bb 403 to both methods.",
+    "BLZ": "2026-12-01: nationalassembly.gov.bz and digitalagenda.gov.bz still fail (TLS certificate error; 503 to WebFetch).",
+    "HTI": "2026-12-01: lemoniteur.ht/.gouv.ht, pressesnationales.gouv.ht, parlement.ht and communication.gouv.ht still unreachable; parlementhaitien.ht certificate error.",
+    "CUB": "2026-12-01: every gob.cu host still fails (HTTPS setup fails; 503 over HTTP and to WebFetch). MINCOM Res. 24/2026 (GOC No. 96 Ordinaria, 17 Nov 2026) still unread.",
+    "GTM": "2026-12-01: senacyt.gob.gt and sib.gob.gt 403; gobiernoabierto.gob.gt no connection; congreso.gob.gt bot-check stub.",
+    "HND": "2026-12-01: www.congresonacional.hn no connection (congresonacional.hn loads); iaip.gob.hn, diger.gob.hn 403; presidencia.gob.hn times out; gobiernodigital.gob.hn no connection. Still 0 records."
   },
   "sweep_days": {
     "note": "Daily sweep rotation (WEEKLY.md). Day 1 = Monday ... Day 7 = Sunday (ISO weekday, Asia/Riyadh). Workload = tier A 3, B 1, C 0.5; regional bodies 1 each. Each run sweeps only its day's group.",
