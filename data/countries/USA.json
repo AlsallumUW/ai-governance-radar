@@ -4107,9 +4107,9 @@
       "document_access_type": "original_government_document",
       "source_id": "s-64e24884a7f3",
       "organization_id": "o-304813eef863",
-      "lifecycle": "consultation",
+      "lifecycle": "consultation_closed",
       "first_recorded": "2026-11-11",
-      "last_changed": null,
+      "last_changed": "2026-12-08",
       "consultation_closes": "2026-12-07"
     },
     {
@@ -24685,7 +24685,7 @@
       "link_status": "reachable",
       "document_access_type": "original_government_document",
       "first_recorded": "2026-10-28",
-      "last_changed": null,
+      "last_changed": "2026-12-08",
       "last_amended_date": null,
       "subcategory": null,
       "sectors": [
@@ -24719,7 +24719,7 @@
       "official_pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/pdf/2026-21786.pdf",
       "source_kind": "consultation_portal",
       "evidence_reference": "sweep-2026-10-28. govinfo PDF (91 FR 67396, 10 pages) read in full: page header \"Monday, October 26, 2026 / Proposed Rules\"; DATES: comments by December 7, 2026; AI systems named in the technology areas. Federal Register page itself blocked for the fetch tool; API metadata and govinfo PDF used.",
-      "lifecycle": "consultation",
+      "lifecycle": "consultation_closed",
       "consultation_closes": "2026-12-07",
       "source_id": "s-3a0b0d10084b",
       "organization_id": "o-fc8c63194de1"
@@ -33618,6 +33618,59 @@
       "organization_id": "o-51357d593369",
       "first_recorded": "2026-11-29",
       "last_changed": "2026-11-29"
+    },
+    {
+      "id": "i-aedce6e47517",
+      "official_title": "NIST Privacy Framework 1.1 (NIST CSWP 40)",
+      "english_title": "NIST Privacy Framework 1.1 (CSWP 40), with a section on privacy risk in machine learning and SI systems",
+      "jurisdiction_id": "USA",
+      "issuing_authority": "National Institute of Standards and Technology (U.S. Department of Commerce)",
+      "publisher_name": "National Institute of Standards and Technology",
+      "authority_type": "standards_body",
+      "government_level": "national",
+      "categories": [
+        "data-privacy",
+        "risk-assurance"
+      ],
+      "category": "data-privacy",
+      "subcategory": null,
+      "legal_status": "nonbinding_guidance",
+      "publication_date": "2026-12-08",
+      "effective_date": null,
+      "last_amended_date": null,
+      "current_status": "Final version published 8 December 2026 (date printed on the document and on the NIST publication page); the draft was released on 14 April 2025. It updates version 1.0 of the Privacy Framework (2020). Use guidance and Appendices D and E have moved to NIST web pages, and NIST says further implementation materials will follow.",
+      "scope": null,
+      "sectors": [],
+      "technology_scope": [
+        "AI",
+        "machine learning",
+        "automated decision-making"
+      ],
+      "summary": "Voluntary NIST framework of privacy risk management outcomes (Core, Profiles and Tiers), realigned with the Cybersecurity Framework 2.0 and adding a Roles, Responsibilities and Authorities category. Its new section 1.2.2 addresses machine learning systems, large language models and automated decision-making technologies: it describes privacy risks such as training on data collected without consent, bias in consequential decisions, attribute inference and membership-inference or reconstruction attacks, and shows how organisations developing or deploying these systems, including frontier models, can use the Framework's outcomes to manage them. It guides but does not bind organisations.",
+      "ai_governance_relevance": "Federal voluntary framework setting privacy risk management expectations for machine learning and SI (AI) systems.",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "official_pdf_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "official_webpage_url": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final",
+      "language": "en",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "verification_date": "2026-12-09",
+      "verification_level": "reviewed_primary_metadata",
+      "metadata_gaps": [
+        "Effective-date field not applicable (voluntary guidance)"
+      ],
+      "source_kind": "official_document",
+      "evidence_reference": "usa-weekly-2026-W50: NIST CSWP 40 PDF read in full (cover date 8 December 2026; section 1.2.2 Enabling Innovation through Privacy Risk Management); CSRC page lists Date Published 8 December 2026 and draft 14 April 2025; NIST news release of 8 December 2026.",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "lifecycle": "published",
+      "first_recorded": "2026-12-09",
+      "last_changed": null,
+      "subnational_unit": null,
+      "source_id": "s-aedce6e47517",
+      "organization_id": "o-82342005b3cb"
     }
   ],
   "organizations": [
@@ -55357,6 +55410,34 @@
       "error": null,
       "content_type": null,
       "fail_streak": 0
+    },
+    {
+      "id": "s-aedce6e47517",
+      "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "jurisdiction_ids": [
+        "USA"
+      ],
+      "source_institutions": [
+        "National Institute of Standards and Technology"
+      ],
+      "instrument_ids": [
+        "i-aedce6e47517"
+      ],
+      "categories_reviewed": [
+        "data-privacy",
+        "risk-assurance"
+      ],
+      "date_reviewed": "2026-12-09",
+      "checked_date": "2026-12-09",
+      "check_method": "GET; browser headers; full PDF text",
+      "http_status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "en",
+      "error": null,
+      "content_type": "application/pdf",
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -55788,7 +55869,15 @@
       "\"Super Intelligence\" OR \"artificial intelligence\" guidance November 2026 FTC OR NIST OR FDA OR SEC OR governor",
       "governor signs artificial intelligence executive order November 2026",
       "attorney general artificial intelligence guidance OR advisory November 2026 state",
-      "California Government Operations Agency recommendations Executive Order N-9-26 frontier AI November 2026"
+      "California Government Operations Agency recommendations Executive Order N-9-26 frontier AI November 2026",
+      "federalregister.gov API 2026-12-02..2026-12-09: \"artificial intelligence\", \"super intelligence\", superintelligence, \"machine learning\", chatbot, deepfake, \"automated decision\", frontier, algorithmic, \"SI systems\", \"SI-enabled\", generative, \"large language\", agentic; public inspection 9 Dec",
+      "federalregister.gov presidential documents since 28 Nov 2026; whitehouse.gov presidential actions",
+      "govinfo published BILLS/PLAW since 25 Nov 2026 (AI titles, enrolled bills)",
+      "NIST news, CAISSI page, OMB memoranda, FTC/SEC/CFTC/OCC/FDIC/Federal Reserve/CFPB/FDA/GSA/USPTO/Copyright Office/CISA/War Department news (December 2026)",
+      "uscourts.gov judiciary news (AI)",
+      "gov.ca.gov, cppa.ca.gov, coag.gov/ai, Colorado governor, Texas governor and AG, NY AG, Illinois governor, Virginia governor news (December 2026)",
+      "governor signs artificial intelligence bill December 2026",
+      "\"December 2026\" state \"artificial intelligence\" executive order OR rule OR guidance governor attorney general"
     ],
     "review_date": "2026-10-07",
     "passes": {
@@ -55810,8 +55899,8 @@
     "no_material_found_note": "Federal executive actions, statutes, standards, security, procurement and defence bodies, federal sector regulators, the 24 main federal agencies, all 50 states, the District of Columbia and six cities were searched. No official federal or state AI readiness index or maturity assessment was found; federal agency AI use-case inventories are listed as a lead. Records from some official sites are marked as located but not fully read, and other California cities and counties, California sector regulators, the federal banking and commodities regulators and agency follow-up to Executive Order 14365 still need to be checked.",
     "discovery_result_count": 13,
     "focused_result_count": 12,
-    "technical_note": "Method note (original): Deep review completed on 7 October 2026, covering federal executive actions and statutes, federal standards, security, procurement and defence bodies, federal sector regulators, all 50 states, the District of Columbia and six cities. State coverage focuses on enacted AI laws, governors' orders, statewide agency AI policies, privacy laws with profiling rights and insurance regulators' AI bulletins; pending bills are listed as leads. Several official websites could not be read automatically, including the NSA, CISA, Defense Department, intelligence community, Congress, the California and West Virginia legislatures and some governors' sites; records from those sites are marked as located but not fully read. Still pending: other California cities and counties and state sector regulators, the federal banking and commodities regulators, agency follow-up to the December 2025 executive order on state AI laws, and earlier defence-bill AI sections. On 7 October 2026 all federal executive orders, OMB AI memoranda, strategy documents and the 2024 national security memorandum were re-read against their official texts, and six summaries were corrected.\n\nCoverage note (original): index-readiness: no official federal or state AI readiness index or maturity assessment found; federal agency AI use-case inventories are recorded as a lead. Technical review notes: Deep review 2026-10-07 (backfill run, tier A), split across nine parts: federal executive actions and statutes; federal standards, security, procurement and defence; federal sector regulators; and six state groups covering all 50 states, the District of Columbia and six cities (New York City, San Francisco, Los Angeles, San Jose, San Diego, Seattle). State coverage prioritised enacted AI statutes, governor orders, statewide agency AI policies, privacy-law profiling provisions and insurance adoptions of the NAIC AI bulletin; pending bills are leads, not records. Sites that blocked automated reading (nsa.gov, cisa.gov, defense.gov, dni.gov, leginfo.legislature.ca.gov, congress.gov, wvlegislature.gov after its certificate expired, mass.gov, several governor sites) are marked inaccessible or not_checked and those records are primary_source_located where the text was not read. Known depth gaps: other California cities and counties and California sector regulators; OCC, FDIC, NCUA, CFTC and FHFA; agency follow-up to EO 14365; earlier NDAA AI sections. Post-merge check 2026-10-07: the summaries of all 15 federal executive orders, 5 OMB AI memoranda, 4 strategy documents and NSM-25 were re-read against freshly downloaded official texts; six summaries were corrected (EO 14365, M-25-21, M-25-22, M-26-04, AI Action Plan, NSM-25). Agency-level pass (2026-10-11, PROTOCOL §2 ministry-level rule): the 24 CFO Act agencies' AI strategies and compliance plans under OMB M-25-21 (and superseded M-24-10 plans still online) and agency-wide generative AI policies and playbooks were searched on each agency's own site; 76 records added, including the State Department Generative AI Playbook (July 2026). Not published as of 2026-10-11: SBA M-25-21 strategy and compliance plan (SBA OIG Report 26-15), Education and NASA M-25-21 documents, DoD and DOJ M-25-21 documents. Access: ssa.gov, Defense hosts (media.defense.gov, ai.mil, war.gov), commerce.gov and usaid.gov blocked curl, WebFetch and a Firefox user agent, so their records are primary_source_located. hhs.gov, dol.gov and transportation.gov were blocked too; their records were checked against Internet Archive copies of the exact official URLs and stay primary_source_located, and world events based only on those copies were not logged. USDA documents were read from usda.azureedge.us, USDA's own content host serving the same paths as www.usda.gov (which returned 403). Several agency AI pages now say 'Super Intelligence' following the September 2026 executive order; document titles are kept as printed.\nWording note 2026-10-19 (i-06b1c0ef619c current_status): the original 2023 enrolled text could not be retrieved from the Legislature's site.\nWording note 2026-10-19 (narrative.review_notes): records from official sites that were unavailable (including\nWording note 2026-10-19 (coverage_audit.no_material_found_note): Some official sites were unavailable, so records from them are marked\n\nCatch-up sweep 2026-10-19: checked Federal Register API (all documents matching 'artificial intelligence' 2026-10-06 to 2026-10-19, and presidential documents since 2026-09-25), NIST/CAISI, FDA, White House, gov.ca.gov executive orders, leginfo, illinois.gov executive orders, and searches for New York, Texas, Florida and Pennsylvania governor actions and bill signings. Found: i-59259ce125fc California Executive Order N-9-26 on accelerating independent AI oversight and frontier-model safety recommendations; i-0c78e0e3152d California Executive Order N-6-26 on preparing workers and businesses for AI-driven workforce disruption; i-c26e8b4c09dc Illinois Executive Order 2026-07 creating the Illinois Artificial Intelligence Cabinet; i-970329a932e4 California SB 813 (2026): Independent verification organizations; i-eab49db47c11 FDA discussion paper: considerations for the regulation of generative AI-enabled medical devices (2026) (all older, missing; the FDA paper's feedback window closes 2026-10-19); lead Illinois SB 315 AI Safety Measures Act. Nothing AI-specific in the Federal Register or presidential documents in the window (EO 14434 already recorded). Ruled out: claim that NIST CAISI, NSA and CISA published ten voluntary practices for frontier AI training and evaluation on 16 October 2026 - not found in official sources (checked: nist.gov, cisa.gov, nsa.gov, whitehouse.gov). No NY, TX, FL or PA AI bill signing or executive order found in the window. Not reached: ilga.gov (connection timeout). Link check 2026-10-19 (i-ad59c1e2d9ab): https://www.dol.gov/sites/dolgov/files/general/ai/DOL-AI-Compliance-Plan.pdf no longer available; no official replacement found. Change check 2026-11-11: added ED proposed supplemental priorities (FR 2026-22615, AI->SI renaming, comments to 2026-12-07); lead FDA classification order FR 2026-22593. Since EO 14434 federal agencies use 'Super Intelligence'/'SI' - future Federal Register and agency searches must include that term. No AI/SI presidential documents, OMB memoranda (latest M-27-01) or AI bills signed 4-11 Nov 2026. FTC press-release listing returned 404 and fcc.gov/cisa.gov returned 403 to curl; web search found no new FTC/FCC AI action. Federal Register HTML pages show a CAPTCHA to curl; API and govinfo PDFs work. No state governor AI executive order found in the window.\n\nChange check 2026-11-18: Federal Register API 11-18 Nov (AI/SI/ML terms): only passing mentions (NIH draft Data and Safety Monitoring policy 2026-23300 asks about LLM/SI use in monitoring; DOJ English-language guidance 2026-22966 lists 'super intelligence tools'; DOL PERM NPRM 2026-23370 cites EO 14110; ED IDEA RFI 2026-23155) plus NHTSA FMVSS 108 ADS NPRM comment extension 2026-23239 (lead). No AI/SI presidential documents (to 2026-11-16), no new OMB memo (latest M-27-01), no AI public law (latest P.L. 119-142, 10 Nov). Added i-a9c2323553fd AG memorandum of 13 Oct 2026 establishing DOJ Super Intelligence Task Force (announced 5 Nov; older, missing); justice.gov listing pages serve a bot challenge to curl but the PDF and press-release URLs load. Leads: SI Force inventory of laws for AI labs (announced, not published), FMVSS 108 ADS NPRM, Quad SI Accelerator. Nothing AI-related 11-18 Nov on NIST/CAISI, FTC, SEC, CFTC, OCC, EEOC, FDA, CISA (via WebFetch, latest item 9 Nov). Ruled out: claim of an OCC 'AI examiner framework' on 4 Nov 2026 - not on OCC news-release or bulletin listings. FCC headlines returned 403 to both curl and WebFetch (could not verify). State check: CA governor newsroom/EOs, CO, IL, TX, PA, VA newsrooms - no AI signing or EO in window; NY, MA governor sites returned 403.\n\nChange check 2026-11-25: Federal Register API 18-25 Nov (AI/SI/ML/chatbot/deepfake terms). Added i-f1c413503a44 BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (91 FR 74970, effective 19 Nov 2026), which formally rescinds the AI Diffusion Rule (i-e3389a2fb436 set to repealed, world event c-3b7e91d40a2c); i-cfee5a6acb51 ACUS request for comments on generative SI in agency adjudication (91 FR 74534, comments to 19 Jan 2027; API comments_close_on shows 2026-01-19 in error, PDF says January 19, 2027); i-9d84a7ce07ce California GovOps report 'AI Safety in 2026 and Beyond' (16 Nov 2026, released 18 Nov). Passing mentions only: BLS ATUS SI questions ICR 2026-23506, SEC exchange rule filings, SEC executive compensation and CAT proposals, DOL independent-contractor rule 2026-23777, HHS HIPAA privacy final rule 2026-23429, Census ICR 2026-23717. Lead: DOL OALJ AI standing order 2026-MIS-0004 (cited by ACUS). No AI/SI presidential documents (latest 16 Nov), no new OMB memo (latest M-27-01), bills signed in Nov (H.R. 1550, 4930, 8552, 5284, 8352, 10159) not AI. NIST news, FDA press, CFTC press (latest SI item 20 Oct Frontier Forum agenda), FTC press (via WebFetch; 20 and 24 Nov items not AI): nothing AI-related in window. sec.gov press-release listing returned 403 (could not verify). federalregister.gov full-text pages show a CAPTCHA to curl; govinfo PDFs used. State pass limited to searches plus gov.ca.gov: NY AG reported (news only) to have created an AI unit on 17 Nov 2026 - no official document read; no other governor AI EO or signing found in window.",
-    "last_sweep": "2026-11-25"
+    "technical_note": "Method note (original): Deep review completed on 7 October 2026, covering federal executive actions and statutes, federal standards, security, procurement and defence bodies, federal sector regulators, all 50 states, the District of Columbia and six cities. State coverage focuses on enacted AI laws, governors' orders, statewide agency AI policies, privacy laws with profiling rights and insurance regulators' AI bulletins; pending bills are listed as leads. Several official websites could not be read automatically, including the NSA, CISA, Defense Department, intelligence community, Congress, the California and West Virginia legislatures and some governors' sites; records from those sites are marked as located but not fully read. Still pending: other California cities and counties and state sector regulators, the federal banking and commodities regulators, agency follow-up to the December 2025 executive order on state AI laws, and earlier defence-bill AI sections. On 7 October 2026 all federal executive orders, OMB AI memoranda, strategy documents and the 2024 national security memorandum were re-read against their official texts, and six summaries were corrected.\n\nCoverage note (original): index-readiness: no official federal or state AI readiness index or maturity assessment found; federal agency AI use-case inventories are recorded as a lead. Technical review notes: Deep review 2026-10-07 (backfill run, tier A), split across nine parts: federal executive actions and statutes; federal standards, security, procurement and defence; federal sector regulators; and six state groups covering all 50 states, the District of Columbia and six cities (New York City, San Francisco, Los Angeles, San Jose, San Diego, Seattle). State coverage prioritised enacted AI statutes, governor orders, statewide agency AI policies, privacy-law profiling provisions and insurance adoptions of the NAIC AI bulletin; pending bills are leads, not records. Sites that blocked automated reading (nsa.gov, cisa.gov, defense.gov, dni.gov, leginfo.legislature.ca.gov, congress.gov, wvlegislature.gov after its certificate expired, mass.gov, several governor sites) are marked inaccessible or not_checked and those records are primary_source_located where the text was not read. Known depth gaps: other California cities and counties and California sector regulators; OCC, FDIC, NCUA, CFTC and FHFA; agency follow-up to EO 14365; earlier NDAA AI sections. Post-merge check 2026-10-07: the summaries of all 15 federal executive orders, 5 OMB AI memoranda, 4 strategy documents and NSM-25 were re-read against freshly downloaded official texts; six summaries were corrected (EO 14365, M-25-21, M-25-22, M-26-04, AI Action Plan, NSM-25). Agency-level pass (2026-10-11, PROTOCOL §2 ministry-level rule): the 24 CFO Act agencies' AI strategies and compliance plans under OMB M-25-21 (and superseded M-24-10 plans still online) and agency-wide generative AI policies and playbooks were searched on each agency's own site; 76 records added, including the State Department Generative AI Playbook (July 2026). Not published as of 2026-10-11: SBA M-25-21 strategy and compliance plan (SBA OIG Report 26-15), Education and NASA M-25-21 documents, DoD and DOJ M-25-21 documents. Access: ssa.gov, Defense hosts (media.defense.gov, ai.mil, war.gov), commerce.gov and usaid.gov blocked curl, WebFetch and a Firefox user agent, so their records are primary_source_located. hhs.gov, dol.gov and transportation.gov were blocked too; their records were checked against Internet Archive copies of the exact official URLs and stay primary_source_located, and world events based only on those copies were not logged. USDA documents were read from usda.azureedge.us, USDA's own content host serving the same paths as www.usda.gov (which returned 403). Several agency AI pages now say 'Super Intelligence' following the September 2026 executive order; document titles are kept as printed.\nWording note 2026-10-19 (i-06b1c0ef619c current_status): the original 2023 enrolled text could not be retrieved from the Legislature's site.\nWording note 2026-10-19 (narrative.review_notes): records from official sites that were unavailable (including\nWording note 2026-10-19 (coverage_audit.no_material_found_note): Some official sites were unavailable, so records from them are marked\n\nCatch-up sweep 2026-10-19: checked Federal Register API (all documents matching 'artificial intelligence' 2026-10-06 to 2026-10-19, and presidential documents since 2026-09-25), NIST/CAISI, FDA, White House, gov.ca.gov executive orders, leginfo, illinois.gov executive orders, and searches for New York, Texas, Florida and Pennsylvania governor actions and bill signings. Found: i-59259ce125fc California Executive Order N-9-26 on accelerating independent AI oversight and frontier-model safety recommendations; i-0c78e0e3152d California Executive Order N-6-26 on preparing workers and businesses for AI-driven workforce disruption; i-c26e8b4c09dc Illinois Executive Order 2026-07 creating the Illinois Artificial Intelligence Cabinet; i-970329a932e4 California SB 813 (2026): Independent verification organizations; i-eab49db47c11 FDA discussion paper: considerations for the regulation of generative AI-enabled medical devices (2026) (all older, missing; the FDA paper's feedback window closes 2026-10-19); lead Illinois SB 315 AI Safety Measures Act. Nothing AI-specific in the Federal Register or presidential documents in the window (EO 14434 already recorded). Ruled out: claim that NIST CAISI, NSA and CISA published ten voluntary practices for frontier AI training and evaluation on 16 October 2026 - not found in official sources (checked: nist.gov, cisa.gov, nsa.gov, whitehouse.gov). No NY, TX, FL or PA AI bill signing or executive order found in the window. Not reached: ilga.gov (connection timeout). Link check 2026-10-19 (i-ad59c1e2d9ab): https://www.dol.gov/sites/dolgov/files/general/ai/DOL-AI-Compliance-Plan.pdf no longer available; no official replacement found. Change check 2026-11-11: added ED proposed supplemental priorities (FR 2026-22615, AI->SI renaming, comments to 2026-12-07); lead FDA classification order FR 2026-22593. Since EO 14434 federal agencies use 'Super Intelligence'/'SI' - future Federal Register and agency searches must include that term. No AI/SI presidential documents, OMB memoranda (latest M-27-01) or AI bills signed 4-11 Nov 2026. FTC press-release listing returned 404 and fcc.gov/cisa.gov returned 403 to curl; web search found no new FTC/FCC AI action. Federal Register HTML pages show a CAPTCHA to curl; API and govinfo PDFs work. No state governor AI executive order found in the window.\n\nChange check 2026-11-18: Federal Register API 11-18 Nov (AI/SI/ML terms): only passing mentions (NIH draft Data and Safety Monitoring policy 2026-23300 asks about LLM/SI use in monitoring; DOJ English-language guidance 2026-22966 lists 'super intelligence tools'; DOL PERM NPRM 2026-23370 cites EO 14110; ED IDEA RFI 2026-23155) plus NHTSA FMVSS 108 ADS NPRM comment extension 2026-23239 (lead). No AI/SI presidential documents (to 2026-11-16), no new OMB memo (latest M-27-01), no AI public law (latest P.L. 119-142, 10 Nov). Added i-a9c2323553fd AG memorandum of 13 Oct 2026 establishing DOJ Super Intelligence Task Force (announced 5 Nov; older, missing); justice.gov listing pages serve a bot challenge to curl but the PDF and press-release URLs load. Leads: SI Force inventory of laws for AI labs (announced, not published), FMVSS 108 ADS NPRM, Quad SI Accelerator. Nothing AI-related 11-18 Nov on NIST/CAISI, FTC, SEC, CFTC, OCC, EEOC, FDA, CISA (via WebFetch, latest item 9 Nov). Ruled out: claim of an OCC 'AI examiner framework' on 4 Nov 2026 - not on OCC news-release or bulletin listings. FCC headlines returned 403 to both curl and WebFetch (could not verify). State check: CA governor newsroom/EOs, CO, IL, TX, PA, VA newsrooms - no AI signing or EO in window; NY, MA governor sites returned 403.\n\nChange check 2026-11-25: Federal Register API 18-25 Nov (AI/SI/ML/chatbot/deepfake terms). Added i-f1c413503a44 BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (91 FR 74970, effective 19 Nov 2026), which formally rescinds the AI Diffusion Rule (i-e3389a2fb436 set to repealed, world event c-3b7e91d40a2c); i-cfee5a6acb51 ACUS request for comments on generative SI in agency adjudication (91 FR 74534, comments to 19 Jan 2027; API comments_close_on shows 2026-01-19 in error, PDF says January 19, 2027); i-9d84a7ce07ce California GovOps report 'AI Safety in 2026 and Beyond' (16 Nov 2026, released 18 Nov). Passing mentions only: BLS ATUS SI questions ICR 2026-23506, SEC exchange rule filings, SEC executive compensation and CAT proposals, DOL independent-contractor rule 2026-23777, HHS HIPAA privacy final rule 2026-23429, Census ICR 2026-23717. Lead: DOL OALJ AI standing order 2026-MIS-0004 (cited by ACUS). No AI/SI presidential documents (latest 16 Nov), no new OMB memo (latest M-27-01), bills signed in Nov (H.R. 1550, 4930, 8552, 5284, 8352, 10159) not AI. NIST news, FDA press, CFTC press (latest SI item 20 Oct Frontier Forum agenda), FTC press (via WebFetch; 20 and 24 Nov items not AI): nothing AI-related in window. sec.gov press-release listing returned 403 (could not verify). federalregister.gov full-text pages show a CAPTCHA to curl; govinfo PDFs used. State pass limited to searches plus gov.ca.gov: NY AG reported (news only) to have created an AI unit on 17 Nov 2026 - no official document read; no other governor AI EO or signing found in window. Change check 2026-12-09 (W50 Day 3): Federal Register API 2-9 Dec (AI/SI/ML/chatbot/deepfake/automated-decision/frontier/algorithmic/generative/LLM/agentic terms) and public inspection list. Added i-aedce6e47517 NIST Privacy Framework 1.1 (CSWP 40, 8 Dec 2026; PDF read via curl; section 1.2.2 on ML/LLM/ADMT privacy risk). Leads: ED OCR AI guide rescinded by 91 FR 79690 (4 Dec; ed.gov PDF returns 403 to curl and WebFetch); LTSE Long TAIL proposed rule SR-LTSE-2026-33 (91 FR 80009); ONCD/NSA/CISA joint statement 2 Dec on SI and cryptography (cisa.gov 403 to curl, read via WebFetch); S. 4407 CHATBOT Act and S. 5171 reported in Senate (govinfo). Passing mentions only: HUD HUGS SORN 2026-24516, FDA radiology software classification 2026-24391, SEC SRO algorithmic-order filings, enrolled H.R. 2347 (AI mentions in grant/workforce provisions; not yet signed). No AI presidential documents (latest signed 2 Dec), no new OMB memo (latest M-26/M-27 series unchanged). NIST, FTC (via WebFetch), SEC (403 to curl; via WebFetch), CFTC, OCC, FDIC, Fed, FDA, GSA, CISA, Copyright Office: nothing else AI in window. War Department 3 Dec Project Agincourt release (Autonomous Warfare Command roadmap) is an announcement without a published document. hhs.gov, dol.gov, ed.gov news listings returned 403 (not checked). State pass: CA governor, CPPA, CO governor and AG AI rulemaking page (rules still awaiting AG opinion and SoS filing), TX governor/AG, NY AG, IL and VA governors: no AI signing, order or rule in window; governor.ny.gov, mass.gov, governor.wa.gov returned 403.",
+    "last_sweep": "2026-12-09"
   },
   "changes": [
     {
@@ -55827,6 +55916,81 @@
       "from": null,
       "to": null,
       "source_url": "https://www.legis.iowa.gov/docs/publications/LGE/91/SF2417.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-0c1a168602cc",
+      "date": "2026-12-09",
+      "recorded": "2026-12-09",
+      "kind": "radar",
+      "type": "corrected",
+      "jurisdiction_id": "USA",
+      "instrument_id": "i-aedce6e47517",
+      "title": "NIST Privacy Framework 1.1 (CSWP 40), with a section on privacy risk in machine learning and SI systems",
+      "detail": "Lifecycle recorded as published when added.",
+      "from": null,
+      "to": "published",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-7208201226ee",
+      "date": "2026-12-09",
+      "recorded": "2026-12-09",
+      "kind": "radar",
+      "type": "added",
+      "jurisdiction_id": "USA",
+      "instrument_id": "i-aedce6e47517",
+      "title": "NIST Privacy Framework 1.1 (CSWP 40), with a section on privacy risk in machine learning and SI systems",
+      "detail": "Added to the radar (published 2026-12-08).",
+      "from": null,
+      "to": null,
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-109b03987b55",
+      "date": "2026-12-08",
+      "recorded": "2026-12-09",
+      "kind": "world",
+      "type": "published",
+      "jurisdiction_id": "USA",
+      "instrument_id": "i-aedce6e47517",
+      "title": "NIST Privacy Framework 1.1 (CSWP 40), with a section on privacy risk in machine learning and SI systems",
+      "detail": "Published by National Institute of Standards and Technology.",
+      "from": null,
+      "to": null,
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-357b642aaf29",
+      "date": "2026-12-08",
+      "recorded": "2026-12-08",
+      "kind": "radar",
+      "type": "corrected",
+      "jurisdiction_id": "USA",
+      "instrument_id": "i-036b94821fa9",
+      "title": "Department of Education proposed amendments to the Secretary's Supplemental Priorities, incl. renaming the AI in Education priority 'Advancing Super Intelligence in Education' (2026)",
+      "detail": "Record updated: lifecycle.",
+      "from": null,
+      "to": null,
+      "source_url": null,
+      "needs_review": false
+    },
+    {
+      "id": "c-3304bdbee072",
+      "date": "2026-12-08",
+      "recorded": "2026-12-08",
+      "kind": "radar",
+      "type": "corrected",
+      "jurisdiction_id": "USA",
+      "instrument_id": "i-93c73a8c54ee",
+      "title": "Treasury proposed rule: Outbound Investment Security Program Regulations implementing the COINS Act (AI systems sector)",
+      "detail": "Record updated: lifecycle.",
+      "from": null,
+      "to": null,
+      "source_url": null,
       "needs_review": false
     },
     {
@@ -83896,6 +84060,46 @@
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23539.pdf",
       "note": "Moved to leads (Faisal 29 Nov 2026): ACUS request for comments asks questions but carries no draft text; record any draft policy or recommendation ACUS adopts after comments close (19 Jan 2027).",
       "found": "2026-11-25"
+    },
+    {
+      "title": "Avoiding the Discriminatory Use of Artificial Intelligence (2024 Guide)",
+      "english_title": "Department of Education Office for Civil Rights guide: Avoiding the Discriminatory Use of Artificial Intelligence (November 2024), rescinded 4 December 2026",
+      "issuing_authority": "U.S. Department of Education, Office for Civil Rights",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24677.pdf",
+      "note": "The Department's Notice of the Rescission of Guidance Documents (91 FR 79690, 4 December 2026, Table 2: guidance rescinded in this notice) rescinds the November 2024 OCR guide, citing the revocation of EO 14110. The guide itself (ed.gov PDF) could not be opened, so it is held here; if read, it can be recorded as a historical record with lifecycle repealed (rescinded 4 December 2026).",
+      "found": "2026-12-09"
+    },
+    {
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "english_title": "SEC notice of LTSE proposed Rule 14.430 (Long-Term AI Leaders, 'Long TAIL' listing segment) for companies developing or relying on frontier AI (SR-LTSE-2026-33, 91 FR 80009)",
+      "issuing_authority": "Securities and Exchange Commission (notice of a self-regulatory organization filing by Long-Term Stock Exchange, Inc.)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24702.pdf",
+      "note": "Notice dated 2 December 2026, published 7 December 2026 (Release No. 34-107036); LTSE filed the proposal on 19 November 2026; comments due 28 December 2026. A private exchange's proposed listing rule awaiting SEC action; record only if the SEC approves it.",
+      "found": "2026-12-09"
+    },
+    {
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "english_title": "ONCD, NSA and CISA joint statement on Super Intelligence (SI) advances and cryptography (2 December 2026)",
+      "issuing_authority": "Office of the National Cyber Director; National Security Agency; Cybersecurity and Infrastructure Security Agency",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "note": "Press statement released 2 December 2026: assesses, with US frontier SI developers, that recent SI advances do not pose an immediate and widespread threat to cryptography in use, and urges organisations to upgrade digital infrastructure (citing EO 14412 on post-quantum readiness). A statement with no guidance document; held as a lead.",
+      "found": "2026-12-09"
+    },
+    {
+      "title": "S. 4407 — CHATBOT Act (119th Congress), reported in Senate",
+      "english_title": "S. 4407 Children's Health, Advancement, Trust, Boundaries, and Oversight in Technology Act (CHATBOT Act): family accounts and parental consent for minors' use of AI chatbots",
+      "issuing_authority": "United States Senate (Committee on Commerce, Science, and Transportation)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4407rs/html/BILLS-119s4407rs.htm",
+      "note": "Introduced 28 April 2026; reported with an amendment by the Commerce Committee on 3 December 2026 (Report No. 119-179, Calendar No. 754). Pending; not enacted.",
+      "found": "2026-12-09"
+    },
+    {
+      "title": "S. 5171 — Children's Artificial Intelligence Toy Safety Act of 2026 (119th Congress), reported in Senate",
+      "english_title": "S. 5171 Children's Artificial Intelligence Toy Safety Act of 2026: study and joint action plan on the marketing and sale of AI-enabled toys",
+      "issuing_authority": "United States Senate (Committee on Commerce, Science, and Transportation)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171rs/html/BILLS-119s5171rs.htm",
+      "note": "Introduced 29 July 2026; reported with an amendment by the Commerce Committee on 30 November 2026 (Report No. 119-170, Calendar No. 737). Pending; not enacted.",
+      "found": "2026-12-09"
     }
   ]
 }

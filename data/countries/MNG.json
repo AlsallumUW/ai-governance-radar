@@ -176,6 +176,58 @@
       "id": "i-1b69b2c38302",
       "category": "binding-law",
       "source_id": "s-d3b014e22c5e"
+    },
+    {
+      "jurisdiction_id": "MNG",
+      "government_level": "national",
+      "subnational_unit": null,
+      "subcategory": null,
+      "last_amended_date": null,
+      "scope": "Mongolia (national)",
+      "technology_scope": [
+        "AI"
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "metadata_gaps": [],
+      "verification_date": "2026-12-10",
+      "first_recorded": "2026-12-10",
+      "last_changed": null,
+      "sectors": [
+        "justice"
+      ],
+      "official_title": "Эрүүгийн хуульд нэмэлт оруулах тухай (хуулийн төсөл)",
+      "english_title": "Draft Law amending the Criminal Code (defamation and false information against national security, with AI-generated deepfakes as an aggravating element)",
+      "issuing_authority": "Ministry of Justice and Home Affairs of Mongolia",
+      "authority_type": "government",
+      "publisher_name": "Ministry of Justice and Home Affairs",
+      "organization_id": "o-01ca20c991e5",
+      "categories": [
+        "drafts",
+        "generative-ai"
+      ],
+      "legal_status": "consultation_draft",
+      "lifecycle": "consultation",
+      "publication_date": "2026-12-03",
+      "effective_date": null,
+      "summary": "Government draft law, prepared by the Ministry of Justice and Home Affairs after Parliament repealed Criminal Code art. 13.14, that would add art. 14.10 (defamation) and art. 19.18 (spreading false information against national security) to the Criminal Code. In both offences, using false images, audio or video made with AI-based technology to imitate, alter or create a person's appearance, voice or actions, or a real situation, so that it looks real is an aggravating element carrying heavier fines, restriction of movement or imprisonment. Companion drafts amend the Criminal Procedure Law, the Law on Infringements Procedure and the Law on Forensic Examination.",
+      "ai_governance_relevance": "Proposed criminal-law rule on AI-generated deepfakes used for defamation or disinformation.",
+      "current_status": "Published for public comment on the legalinfo.mn consultation portal (Legal Research Institute) on 3 December 2026; comments close 18 December 2026. The brief explanatory note is issued in the name of the Ministry of Justice and Home Affairs. Not yet submitted to Parliament; the commencement date in the draft is left blank.",
+      "language": "mn",
+      "source_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "official_pdf_url": null,
+      "official_webpage_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "source_kind": "consultation_portal",
+      "verification_level": "reviewed_primary_metadata",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "evidence_reference": "curl (browser user agent, --max-time 60): legalinfo.mn consultation page with the full draft text, publication date and closing date read; attached brief explanatory note (ТОВЧ Танилцуулга) PDF read with pdftotext",
+      "id": "i-371586a6a079",
+      "category": "drafts",
+      "source_id": "s-a30335d26b8c",
+      "consultation_closes": "2026-12-18"
     }
   ],
   "organizations": [
@@ -196,6 +248,16 @@
       "publisher_name_verified": true,
       "ai_governance_role": "Ministry responsible for digital development and AI policy; led preparation of the National Big Data and AI Strategy and the draft Law on Data; proposes the personal-data assessment methodology under art. 23.3 of the personal data law.",
       "source_url": "https://mddic.gov.mn/",
+      "authority_type": "government",
+      "government_level": "national"
+    },
+    {
+      "id": "o-01ca20c991e5",
+      "jurisdiction_id": "MNG",
+      "name": "Ministry of Justice and Home Affairs",
+      "publisher_name_verified": true,
+      "ai_governance_role": "Ministry of justice; prepared the December 2026 draft amendment to the Criminal Code that treats AI-generated deepfake material as an aggravating element of defamation and of spreading false information against national security.",
+      "source_url": "https://legalinfo.mn/",
       "authority_type": "government",
       "government_level": "national"
     }
@@ -287,6 +349,34 @@
       "error": null,
       "content_type": "text/html",
       "fail_streak": 0
+    },
+    {
+      "id": "s-a30335d26b8c",
+      "url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "jurisdiction_ids": [
+        "MNG"
+      ],
+      "source_institutions": [
+        "Ministry of Justice and Home Affairs"
+      ],
+      "instrument_ids": [
+        "i-371586a6a079"
+      ],
+      "categories_reviewed": [
+        "drafts",
+        "generative-ai"
+      ],
+      "date_reviewed": "2026-12-10",
+      "checked_date": "2026-12-10",
+      "check_method": "curl GET; browser user agent; 60-second timeout; full page read",
+      "http_status": 200,
+      "final_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "mn",
+      "error": null,
+      "content_type": "text/html",
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -313,7 +403,9 @@
       "public-sector",
       "risk-assurance",
       "sandbox",
-      "strategy"
+      "strategy",
+      "drafts",
+      "generative-ai"
     ],
     "categories_where_no_material_was_found": [
       "procurement",
@@ -322,10 +414,8 @@
       "standards",
       "index-readiness",
       "sectoral",
-      "generative-ai",
       "international",
-      "historical",
-      "drafts"
+      "historical"
     ],
     "categories_requiring_review": [],
     "search_queries": [
@@ -366,9 +456,14 @@
       "хиймэл оюун хууль журам 2026 оны 11 сар",
       "mddic.gov.mn home news list (2026-11-26)",
       "Mongolia artificial intelligence November 2026",
-      "хиймэл оюун хуулийн төсөл журам 2026 оны 11 сар"
+      "хиймэл оюун хуулийн төсөл журам 2026 оны 11 сар",
+      "legalinfo.mn law-draft discussions list (2026-12-10)",
+      "legalinfo.mn administrative-act draft discussions list (2026-12-10)",
+      "mddic.gov.mn RSS feed (2026-12-10)",
+      "хиймэл оюун хуулийн төсөл журам 2026 оны 12 сар",
+      "Mongolia artificial intelligence December 2026"
     ],
-    "last_sweep": "2026-11-26",
+    "last_sweep": "2026-12-10",
     "review_date": "2026-10-12",
     "passes": {
       "institutions": "COMPLETE",
@@ -386,12 +481,57 @@
       "regional_inheritance": "COMPLETE",
       "gap_check": "COMPLETE"
     },
-    "no_material_found_note": "Mongolia's legislation portal, the digital ministry, the Cabinet, other ministries and regulators were searched. Records include the personal information law, the IT industry law and the national big data and AI strategy, while the draft data law before parliament is not counted until it is adopted; there was no material for procurement, cybersecurity, transparency, standards, indices, specific sectors, generative AI, international instruments or older publications. Parliament's own bill search was not used, some ministry sites were checked by web search only, and a ministerial order on automated processing and the AI content of a scanned policy recommendation remain to be checked.",
+    "no_material_found_note": "Mongolia's legislation portal, the digital ministry, the Cabinet, other ministries and regulators were searched. Records include the personal information law, the IT industry law and the national big data and AI strategy, while the draft data law before parliament is not counted until it is adopted; there was no material for procurement, cybersecurity, transparency, standards, indices, specific sectors, international instruments or older publications. Parliament's own bill search was not used, some ministry sites were checked by web search only, and a ministerial order on automated processing and the AI content of a scanned policy recommendation remain to be checked.",
     "discovery_result_count": 12,
     "focused_result_count": 13,
-    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. parliament.mn bill search not queried; legalinfo.mn advanced title search returned empty responses (site-restricted web searches used); education and health ministries web search only. Strategy approval date from the ministry register (Cabinet news describes the draft as discussed). IT-industry law effective date not stated. Digital First Resolution 108 is a scan without text. Not a party to Convention 108. Units covered: Law: legalinfo.mn (official legislation portal) read directly: Law on Protection of Personal Information (2021, art. 23 automated processing) and Law on Supporting the IT Industry (2024, AI sandbox and grants) recorded; draft Law on Data (consultation June 2026) recorded. No AI-specific law or AI bill found; parliament.mn not searched by its own engine (portal search via web only). Five-Year Development Guidelines 2026-2030 (Parliament resolution No. 109 of 2025) read: 'Science, technology and AI' is one of eight policy directions but its only target (8.1) is a knowledge-index goal, so not recorded. Forensic e-technology analysis procedure (joint order A/315, A/91 of 13 Sept 2023) lists AI/IoT analysis as one forensic type; judged marginal, not recorded.; Government: Ministry of Digital Development, Innovation and Communications (mddic.gov.mn) legal-framework register, news and media searched: National Big Data and AI Strategy (approved 24 Sept 2025) recorded; 'Digital First' recommendation (Resolution 108) held as lead (scanned). Cabinet (cabinet.gov.mn) English news page and Cabinet Secretariat 2025 annual report checked (AI use in 11-11 call centre and AI model/server procurement are operational, no governance document). No public-sector AI/GenAI guideline found.; Ministries: Searched (web) education, health, justice: no AI-specific guidance found. Health digital-transformation plan (A/201, A/81 of 2025) and the joint forensic procedure not recorded as AI instruments. Defence, finance/tax, labour, interior: searched, nothing found.; Regulators: Data protection oversight sits with the National Human Rights Commission (no AI guidance or decision found). Bank of Mongolia: searched, nothing AI-specific (only a research brochure). Financial Regulatory Commission: only an ADB-consultant FinTech Innovation Roadmap draft (Mar 2025) with a passing AI mention, not an FRC AI document, not recorded. Communications Regulatory Commission: only a 2024 conference presentation on big data/AI regulation, not a regulatory document. National cyber authority: cyber risk assessment procedure exists but not AI-specific. Standards: no Mongolian adoption of ISO/IEC 42001 found. Convention 108: Mongolia is not a party (not a Council of Europe member; no accession act found).. Not reached: parliament.mn own bill search (not queried directly; draft Law on Data bill page not located); legalinfo.mn advanced title search (POST endpoint returned empty responses; site-restricted web search used instead); mecs.gov.mn / moh.gov.mn own sites (web searches only). Could not verify: Ministerial order A/81 (1 Sept 2023) on assessment of automated processing under PDP law art. 23.3 (only a search snippet; not located on official sites).; AI content of the 'Digital First' policy recommendation (Government Resolution No. 108, 24 Sept 2025) - scanned PDF without text layer.. procurement, cyber-security, transparency, standards, index-readiness, sectoral, generative-ai, international, historical: no material found. Weekly change check 2026-11-12: legalinfo.mn connection reset to curl and 503 to WebFetch (search and discussion pages not checked); www.mddic.gov.mn 502, mddic.gov.mn loads - latest AI news item (12 Oct 2026, Istanbul conference on responsible AI in public bodies) mentions no document. Web searches found no AI law draft or new AI regulation; Transparency-law amendment lead unchanged. Weekly change check 2026-11-19: legalinfo.mn and its discussions list loaded (new drafts 11 Nov 2026 on petroleum and common minerals; draft Law on Preventing Online Fraud and Protecting Victims, published 30 Oct 2026, comments to 29 Nov 2026, read: no AI provision). mddic.gov.mn news list loads; latest AI items 12 and 15 Oct 2026 (events, no document). parliament.mn home returned a 967-byte shell. Searches found no new AI law, regulation or strategy. Weekly change check 2026-11-26: legalinfo.mn failed to connect by curl (TLS/connection error, twice) and returned 503 to WebFetch; discussions list not checked this week. mddic.gov.mn loads: news 19-24 Nov (cybercrime cooperation, EGDI ranking, school internet), latest AI items still 12 and 15 Oct 2026. Web searches found no new AI law, draft or regulation. No changes recorded."
+    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. parliament.mn bill search not queried; legalinfo.mn advanced title search returned empty responses (site-restricted web searches used); education and health ministries web search only. Strategy approval date from the ministry register (Cabinet news describes the draft as discussed). IT-industry law effective date not stated. Digital First Resolution 108 is a scan without text. Not a party to Convention 108. Units covered: Law: legalinfo.mn (official legislation portal) read directly: Law on Protection of Personal Information (2021, art. 23 automated processing) and Law on Supporting the IT Industry (2024, AI sandbox and grants) recorded; draft Law on Data (consultation June 2026) recorded. No AI-specific law or AI bill found; parliament.mn not searched by its own engine (portal search via web only). Five-Year Development Guidelines 2026-2030 (Parliament resolution No. 109 of 2025) read: 'Science, technology and AI' is one of eight policy directions but its only target (8.1) is a knowledge-index goal, so not recorded. Forensic e-technology analysis procedure (joint order A/315, A/91 of 13 Sept 2023) lists AI/IoT analysis as one forensic type; judged marginal, not recorded.; Government: Ministry of Digital Development, Innovation and Communications (mddic.gov.mn) legal-framework register, news and media searched: National Big Data and AI Strategy (approved 24 Sept 2025) recorded; 'Digital First' recommendation (Resolution 108) held as lead (scanned). Cabinet (cabinet.gov.mn) English news page and Cabinet Secretariat 2025 annual report checked (AI use in 11-11 call centre and AI model/server procurement are operational, no governance document). No public-sector AI/GenAI guideline found.; Ministries: Searched (web) education, health, justice: no AI-specific guidance found. Health digital-transformation plan (A/201, A/81 of 2025) and the joint forensic procedure not recorded as AI instruments. Defence, finance/tax, labour, interior: searched, nothing found.; Regulators: Data protection oversight sits with the National Human Rights Commission (no AI guidance or decision found). Bank of Mongolia: searched, nothing AI-specific (only a research brochure). Financial Regulatory Commission: only an ADB-consultant FinTech Innovation Roadmap draft (Mar 2025) with a passing AI mention, not an FRC AI document, not recorded. Communications Regulatory Commission: only a 2024 conference presentation on big data/AI regulation, not a regulatory document. National cyber authority: cyber risk assessment procedure exists but not AI-specific. Standards: no Mongolian adoption of ISO/IEC 42001 found. Convention 108: Mongolia is not a party (not a Council of Europe member; no accession act found).. Not reached: parliament.mn own bill search (not queried directly; draft Law on Data bill page not located); legalinfo.mn advanced title search (POST endpoint returned empty responses; site-restricted web search used instead); mecs.gov.mn / moh.gov.mn own sites (web searches only). Could not verify: Ministerial order A/81 (1 Sept 2023) on assessment of automated processing under PDP law art. 23.3 (only a search snippet; not located on official sites).; AI content of the 'Digital First' policy recommendation (Government Resolution No. 108, 24 Sept 2025) - scanned PDF without text layer.. procurement, cyber-security, transparency, standards, index-readiness, sectoral, generative-ai, international, historical: no material found. Weekly change check 2026-11-12: legalinfo.mn connection reset to curl and 503 to WebFetch (search and discussion pages not checked); www.mddic.gov.mn 502, mddic.gov.mn loads - latest AI news item (12 Oct 2026, Istanbul conference on responsible AI in public bodies) mentions no document. Web searches found no AI law draft or new AI regulation; Transparency-law amendment lead unchanged. Weekly change check 2026-11-19: legalinfo.mn and its discussions list loaded (new drafts 11 Nov 2026 on petroleum and common minerals; draft Law on Preventing Online Fraud and Protecting Victims, published 30 Oct 2026, comments to 29 Nov 2026, read: no AI provision). mddic.gov.mn news list loads; latest AI items 12 and 15 Oct 2026 (events, no document). parliament.mn home returned a 967-byte shell. Searches found no new AI law, regulation or strategy. Weekly change check 2026-11-26: legalinfo.mn failed to connect by curl (TLS/connection error, twice) and returned 503 to WebFetch; discussions list not checked this week. mddic.gov.mn loads: news 19-24 Nov (cybercrime cooperation, EGDI ranking, school internet), latest AI items still 12 and 15 Oct 2026. Web searches found no new AI law, draft or regulation. No changes recorded. Weekly change check 2026-12-10: legalinfo.mn loaded by curl again. Law-draft discussions list read: new draft 'Эрүүгийн хуульд нэмэлт оруулах тухай' (posted 3 Dec 2026, comments to 18 Dec 2026; Ministry of Justice and Home Affairs per its brief note) adds defamation (art. 14.10) and false information against national security (art. 19.18) with AI deepfakes as an aggravating element - recorded as consultation_draft i-371586a6a079 from the portal page and the brief note PDF (concept PDF is a scan without text layer; companion-law drafts not read). Petroleum drafts (11 and 23 Nov) not AI. Administrative-act drafts list: nothing new since 3 Nov. legalinfo.mn latest-acts page is script-driven (no list returned). mddic.gov.mn RSS (19 Nov - 9 Dec 2026): ICT project indicators, triple service, anti-corruption day, licensing transfer discussion; no AI document. parliament.mn not queried. Web searches: no other new AI law, draft or regulation."
   },
   "changes": [
+    {
+      "id": "c-ef62dda46569",
+      "date": "2026-12-10",
+      "recorded": "2026-12-10",
+      "kind": "radar",
+      "type": "corrected",
+      "jurisdiction_id": "MNG",
+      "instrument_id": "i-371586a6a079",
+      "title": "Draft Law amending the Criminal Code (defamation and false information against national security, with AI-generated deepfakes as an aggravating element)",
+      "detail": "Lifecycle recorded as consultation when added.",
+      "from": null,
+      "to": "consultation",
+      "source_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "needs_review": false
+    },
+    {
+      "id": "c-859f6d124b2c",
+      "date": "2026-12-10",
+      "recorded": "2026-12-10",
+      "kind": "radar",
+      "type": "added",
+      "jurisdiction_id": "MNG",
+      "instrument_id": "i-371586a6a079",
+      "title": "Draft Law amending the Criminal Code (defamation and false information against national security, with AI-generated deepfakes as an aggravating element)",
+      "detail": "Added to the radar (published 2026-12-03).",
+      "from": null,
+      "to": null,
+      "source_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "needs_review": false
+    },
+    {
+      "id": "c-4f3d0c4a1248",
+      "date": "2026-12-03",
+      "recorded": "2026-12-10",
+      "kind": "world",
+      "type": "consultation",
+      "jurisdiction_id": "MNG",
+      "instrument_id": "i-371586a6a079",
+      "title": "Draft Law amending the Criminal Code (defamation and false information against national security, with AI-generated deepfakes as an aggravating element)",
+      "detail": "Published for consultation by Ministry of Justice and Home Affairs of Mongolia.",
+      "from": null,
+      "to": null,
+      "source_url": "https://legalinfo.mn/mn/discussiondetail/17944840965122?type=LIS_LAW&page=1",
+      "needs_review": false
+    },
     {
       "id": "c-06da0df62c41",
       "date": "2026-11-08",
