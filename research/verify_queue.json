@@ -1055,6 +1055,14 @@
       "corrected": 38,
       "checked": 77,
       "note": "SGP (87 records; 10 carry a verification date from the campaign period, so 77 need checking), verified in one run on 2026-11-29. Agency pages and PDFs (MAS, PDPC, IMDA, CSA, Smart Nation and other gov.sg file hosts, MinLaw, MOH, HSA, CCCS, SCAI, Singapore Standards eShop, SAC) read from the cloud; Singapore Statutes Online (Acts Supplement pages, act timelines and provision views) and the SCAI, HSA, MOH and CCCS pages read in the desktop browser. 77 checked, 38 corrected, none unreachable. Corrections: Veritas Document 1 is extended, not superseded, by the Phase 2 methodology (lifecycle published, historical category and supersession link removed); MAS AI risk management guidelines: the separate agentic-AI consultation has no stated year (response to feedback para 12.9), basic-governance items follow para 2.5; MAS fairness, deepfake, model-risk and SAFR papers' wording follows the texts; PDPC Grab and Ant International guidance no longer say views are confined to the case; Grab anonymisation finding, synthetic-data risk list and federated-learning scope corrected; IMDA agentic framework no longer called voluntary guidance, sandbox participant count 16, pilot '10 geographies and industries', sandbox and legal-responsibility paper wording follow the texts; CSA agentic addendum case study is a web application development system; AI Verify principle 11 name corrected and release dated from the AI Verify Foundation timeline (29 May 2025); Job Redesign guide date cut to 2020 and MOH AIHGle 2.0 to March 2026 (day-level dates not in the official texts); AV Rules end date has no 'unless extended'; AIHGle 2.0 builds on, not replaces, the 2021 guidelines; issuing_authority cleaned for 8 records; PDPA, Copyright Act and OSRAA amended by Act 2 of 2026 from 16 October 2026 (last_amended_date set); OSRAA ss 15-16 and 85-86 still not in operation in the current version; Criminal Law (Miscellaneous Amendments) Act 2025 commencement tranches taken from the Act's own commencement notes (30 Dec 2025, 17 Aug 2026, 21 Sep 2026); SSO Acts Supplement dates kept as publication dates, with the Gazette issue date noted where it differs. Unsupported points (PDPC consultation dates, HSA consultation details, IPOS 'technology-neutral', several IMDA page listings, TR 68 LTA use) marked not yet verified."
+    },
+    {
+      "id": "BRA",
+      "date": "2026-12-16",
+      "records": 90,
+      "checked": 65,
+      "corrected": 41,
+      "note": "BRA (109 records; 19 added or re-checked since the campaign began carry their own verification date, so 90 need checking) is verified in parts across runs. Part 1 (2026-11-30): the 41 state and municipal records (Bahia, Belo Horizonte, Ceará, Curitiba, Goiás, Minas Gerais, São Paulo city, Rio de Janeiro city, Paraná, Pernambuco, Porto Alegre, Recife, Rio Grande do Sul, Santa Catarina, São Paulo state) and 19 federal records on planalto.gov.br and the CNJ, TSE, CVM, CGU, BCB, Anatel and CADE sites, read from the cloud and, for leis.alesc.sc.gov.br, diariooficial.rs.gov.br, legisladocexterno.curitiba.pr.gov.br, the CMBH document server and informacoes.anatel.gov.br, in the desktop browser; 51 checked, 29 corrected, 9 unreachable (the Bahia decree on legislabahia.ba.gov.br, the Pernambuco law on legis.alepe.pe.gov.br, the Recife decree in the DOME gazette and the São Paulo state decree 68.828/2024 on al.sp.gov.br, which fail to load in the desktop browser too; and five Rio de Janeiro city records whose gazette (doweb.rio.rj.gov.br) and LGPD portal (lgpd.prefeitura.rio) return 'Request Rejected' to the cloud and the desktop browser). Next: the remaining 30 federal records (in.gov.br and gov.br pages); add BRA to done only when every record is checked. Part 2 (2026-12-13): 30 federal records attempted; 10 checked and 10 corrected (ANPD, ANVISA and MEC documents on gov.br, read in the desktop browser). 20 unreachable: the 16 Diário Oficial da União pages on in.gov.br (refused by the desktop browser and not readable from the cloud), the Participa + Brasil consultation page (does not finish loading), the Governo Digital transparency-design guide (gov.br section under maintenance), and the MGI E-IA PDF and MCTI PBIA page (the desktop computer disconnected during the run). The issuing_authority of 12 of the unreachable records was trimmed to the issuing body (signatory notes removed, PROTOCOL rule 6) without setting a verification date. Next: retry the 20 unreachable federal records (in.gov.br first) and the 9 state and municipal records from part 1; add BRA to done only when every record is checked. Part 3 (2026-12-16): the 29 unreachable records retried in the desktop browser and from the cloud; 4 checked, 2 corrected. Read: the MGI E-IA strategy (page and PDF; the third and sixth principles' full names corrected to 'security, resilience and non-maleficence' and 'socio-environmental sustainability and well-being'), the MCTI PBIA page (five axes, objectives, R$ 23 billion and the link to pbia.cgee.org.br confirmed; a research-wording sentence removed from the status), the Governo Digital transparency-design guide (page and PDF; no correction) and São Paulo Decree 68.828/2024 on al.sp.gov.br with its ALESP record (DOESP Executivo Seção 1, 5 September 2024, p. 9; no correction). Still unreachable (25): the 16 Diário Oficial da União pages on in.gov.br (navigation refused in the desktop browser, twice), the Participa + Brasil consultation page (gov.br 'Estamos em manutenção', HTTP 503), the Bahia decree (legislabahia.ba.gov.br), the Pernambuco law (legis.alepe.pe.gov.br), the Recife DOME gazette PDF (navigation refused in the desktop browser; cloud fetch not approved) and the five Rio de Janeiro city records. BRA closed on 2026-12-16: 90 records needed checking; 65 checked (41 corrected), 25 unreachable after repeated attempts across three runs."
     }
   ],
   "unreachable": [
@@ -1416,7 +1424,7 @@
       "id": "BRA",
       "instrument_id": "i-b8a1c0fa6d1d",
       "url": "https://www.legislabahia.ba.gov.br/documentos/decreto-no-23792-de-17-de-junho-de-2025",
-      "date": "2026-11-30"
+      "date": "2026-12-16"
     },
     {
       "id": "BRA",
@@ -1452,25 +1460,19 @@
       "id": "BRA",
       "instrument_id": "i-ff3d16f076d3",
       "url": "https://legis.alepe.pe.gov.br/texto.aspx?id=80008&tipo=TEXTOORIGINAL",
-      "date": "2026-11-30"
+      "date": "2026-12-16"
     },
     {
       "id": "BRA",
       "instrument_id": "i-bc311075eb91",
       "url": "https://dome.recife.pe.gov.br/upload_dome/DO_036_28.03.26-assinado.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "BRA",
-      "instrument_id": "i-f1c9e314d315",
-      "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-68828-04.09.2024.html",
-      "date": "2026-11-30"
+      "date": "2026-12-16"
     },
     {
       "id": "BRA",
       "instrument_id": "i-7002960326a6",
       "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm-n-4.617-de-6-de-abril-de-2021-*-313212172",
-      "date": "2026-12-13"
+      "date": "2026-12-16"
     },
     {
       "id": "BRA",
@@ -1566,34 +1568,8 @@
       "id": "BRA",
       "instrument_id": "i-790cae4c2b02",
       "url": "https://www.gov.br/participamaisbrasil/tomada-de-subsidios-inteligencia-artificial-e-revisao-de-decisoes-automatizadas",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "BRA",
-      "instrument_id": "i-9847dc121610",
-      "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/guia-de-design-de-transparencia",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "BRA",
-      "instrument_id": "i-4386a07f2ada",
-      "url": "https://www.gov.br/gestao/pt-br/central-de-conteudo/publicacoes/planos/e-ia/",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "BRA",
-      "instrument_id": "i-2a08a4f26f21",
-      "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/plano-brasileiro-de-inteligencia-artificial",
-      "date": "2026-12-13"
+      "date": "2026-12-16"
     }
   ],
-  "in_progress": [
-    {
-      "id": "BRA",
-      "started": "2026-11-30",
-      "records_checked": 61,
-      "corrected": 39,
-      "note": "BRA (109 records; 19 added or re-checked since the campaign began carry their own verification date, so 90 need checking) is verified in parts across runs. Part 1 (2026-11-30): the 41 state and municipal records (Bahia, Belo Horizonte, Ceará, Curitiba, Goiás, Minas Gerais, São Paulo city, Rio de Janeiro city, Paraná, Pernambuco, Porto Alegre, Recife, Rio Grande do Sul, Santa Catarina, São Paulo state) and 19 federal records on planalto.gov.br and the CNJ, TSE, CVM, CGU, BCB, Anatel and CADE sites, read from the cloud and, for leis.alesc.sc.gov.br, diariooficial.rs.gov.br, legisladocexterno.curitiba.pr.gov.br, the CMBH document server and informacoes.anatel.gov.br, in the desktop browser; 51 checked, 29 corrected, 9 unreachable (the Bahia decree on legislabahia.ba.gov.br, the Pernambuco law on legis.alepe.pe.gov.br, the Recife decree in the DOME gazette and the São Paulo state decree 68.828/2024 on al.sp.gov.br, which fail to load in the desktop browser too; and five Rio de Janeiro city records whose gazette (doweb.rio.rj.gov.br) and LGPD portal (lgpd.prefeitura.rio) return 'Request Rejected' to the cloud and the desktop browser). Next: the remaining 30 federal records (in.gov.br and gov.br pages); add BRA to done only when every record is checked. Part 2 (2026-12-13): 30 federal records attempted; 10 checked and 10 corrected (ANPD, ANVISA and MEC documents on gov.br, read in the desktop browser). 20 unreachable: the 16 Diário Oficial da União pages on in.gov.br (refused by the desktop browser and not readable from the cloud), the Participa + Brasil consultation page (does not finish loading), the Governo Digital transparency-design guide (gov.br section under maintenance), and the MGI E-IA PDF and MCTI PBIA page (the desktop computer disconnected during the run). The issuing_authority of 12 of the unreachable records was trimmed to the issuing body (signatory notes removed, PROTOCOL rule 6) without setting a verification date. Next: retry the 20 unreachable federal records (in.gov.br first) and the 9 state and municipal records from part 1; add BRA to done only when every record is checked."
-    }
-  ]
+  "in_progress": []
 }
