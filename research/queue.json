@@ -707,7 +707,7 @@
     "MDG": "2026-12-06: cmil.mg and legislation.mg still not resolved; mndpt.gov.mg and cnlegis.gov.mg load (no new AI text). Stays on retry. 2026-12-13: cmil.mg and legislation.mg still blocked (proxy 502; not resolved); mndpt.gov.mg did not load this time (reset; WebFetch 503); cnlegis.gov.mg loads but its search results are script-built. Stays on retry. 2026-12-20: cmil.mg and legislation.mg still blocked (proxy 502; not resolved); mndpt.gov.mg not loaded (reset; WebFetch 503); cnlegis.gov.mg curl reset (WebFetch home page only); assemblee-nationale.mg loads (WAICO accession Bill 44/2026 adopted, held as lead). Stays on retry.",
     "NAM": "2026-12-06: mict.gov.na, gov.na, opm.gov.na still blocked (curl no connection; WebFetch 503); ncrst.na loads (www), no new document. Stays on retry. 2026-12-13: mict.gov.na, gov.na, opm.gov.na and parliament.na (curl exit 35; WebFetch 503), laws.parliament.na and npc.gov.na still blocked; ncrst.na, cran.na and bon.com.na load (no AI item). Stays on retry. 2026-12-20: mict.gov.na, opm.gov.na (curl exit 35; WebFetch 503), gov.na, parliament.na, laws.parliament.na (exit 35), npc.gov.na (exit 60) still blocked; ncrst.na loads (no upload after 12 Nov 2026). Stays on retry.",
     "NER": "2026-12-06: mcnti.gouv.ne loads; gouv.ne responds with a maintenance page only; sgg.gouv.ne, assemblee.ne, hapdp.ne, anadin.ne, anspa.ne still blocked. 1 readable record. Stays on retry. 2026-12-13: sgg.gouv.ne (proxy 502; not resolved), hapdp.ne, assemblee.ne, anadin.ne and anspa.ne still blocked; gouv.ne maintenance page only; mcnti.gouv.ne loads (posts to 12 Dec, no AI instrument). Stays on retry. 2026-12-20: sgg.gouv.ne (no connection; WebFetch DNS EAI_AGAIN), hapdp.ne and assemblee.ne (no connection; WebFetch 503), anadin.ne and anspa.ne (no connection; host not resolved) still blocked; gouv.ne maintenance page only; mcnti.gouv.ne loads (posts to 17 Dec 2026, no AI instrument). 1 readable record. Stays on retry.",
-    "IRN": "2026-12-14: still blocked: all 14 official hosts (sccr, majlis, rc.majlis, qavanin, rrk, isti, ai.gov.ir, ict, president, cra, parliran, dolat, cbi, shora-gc .ir) reset the TLS handshake (curl exit 35), WebFetch 503; retry next week.",
+    "IRN": "2026-12-21: still blocked: all 14 official hosts (sccr, majlis, rc.majlis, qavanin, rrk, isti, ai.gov.ir, ict, president, cra, parliran, dolat, cbi, shora-gc .ir) reset the TLS handshake (curl exit 35), WebFetch 503; retry next week.",
     "PRY": "2026-12-01: silpy.congreso.gov.py now loads (bill search works; S-2603236 added as a lead). mec.gov.py (connection reset) and bcp.gov.py (Cloudflare check) still blocked; gacetaoficial.gov.py, which loaded on 2026-11-24, timed out again. 2 readable records; stays on retry. 2026-12-15: gacetaoficial.gov.py loads and its search returns no AI item; SILpy loads (AI bills unchanged); mec.gov.py and bcp.gov.py still blocked. 2 readable records; stays on retry.",
     "ATG": "2026-12-01: gazette.laws.gov.ag now loads over http with a working search (no AI hit). ict.gov.ag, foi.gov.ag and parliament.gov.ag still unreachable (proxy CONNECT 502; host not resolved to WebFetch). 2026-12-15: gazette.laws.gov.ag loads again over http (last week HTTP 500); ict.gov.ag, foi.gov.ag and parliament.gov.ag still unreachable.",
     "VCT": "2026-12-01: laws.gov.vc and attorneygeneral.gov.vc still unreachable; gov.vc, assembly.gov.vc and education.gov.vc now fail too (incomplete certificate chain; 503 to WebFetch). 2026-12-15: gov.vc loads via WebFetch (curl still fails on the certificate chain); laws.gov.vc, attorneygeneral.gov.vc, assembly.gov.vc and education.gov.vc still unreachable.",
@@ -997,7 +997,31 @@
           "body": "LAS",
           "lead": "League of Arab States AI texts: Arab AI Strategy and Arab Ethical Charter for AI (Council of Arab Ministers of Communications and Information)",
           "where": "las.int",
-          "why_pending": "2026-12-14 retry: las.int and www.las.int unreachable (proxy CONNECT 502; host not resolvable for WebFetch); lasportal.org https connection reset, http now serves a CAPTCHA bot-defence page (not bypassed); no official AI text readable"
+          "why_pending": "2026-12-21 retry: www.las.int and las.int unreachable (proxy CONNECT 502; host not resolvable for WebFetch); lasportal.org https no connection, http serves a CAPTCHA bot-defence page (not bypassed); no official AI text readable; Arabic search found only press reports already held."
+        },
+        {
+          "body": "UN",
+          "lead": "UN GA 81st session AI resolutions: A/RES/81/... texts for the First Committee AI resolutions (adopted 3 Dec 2026, GA/12813) and the Second Committee AI governance resolution (adopted 17 Dec 2026, GA/12820)",
+          "where": "public.e-delegate.un.org/reports/ga81_resolutions.html or docs.un.org",
+          "why_pending": "2026-12-21: adopted texts not yet in e-deleGATE (latest 81/115 of 14 Dec 2026); no A/RES numbers yet"
+        },
+        {
+          "body": "COE",
+          "lead": "CETS 225 Albania: confirm Law No. 93/2026 publication in the Fletorja Zyrtare and the CoE Treaty Office chart, then set ALB to ratified with the gazette act as source",
+          "where": "qbz.gov.al; coe.int Treaty Office chart for CETS 225",
+          "why_pending": "2026-12-21: Netherlands Treaty Database (discovery only) lists Albania's ratification as 11 Dec 2026; coe.int returns 403 and qbz.gov.al an error page; ALB kept signed"
+        },
+        {
+          "body": "UNESCO",
+          "lead": "6th Extraordinary General Conference (29 Jan 2027): decision on preparing a Recommendation on young people and digital environments in the age of AI",
+          "where": "unesco.org General Conference documents",
+          "why_pending": "2026-12-21: press invitation of 18 Dec 2026 only; the conference has not yet met"
+        },
+        {
+          "body": "ITU",
+          "lead": "PP-26 revised Resolution 214 (AI): public release of the PP-26 Final Acts or the revised Res. 214 text",
+          "where": "itu.int PP-26 Final Acts; circular letters",
+          "why_pending": "2026-12-21: CL-26/57 and DM-26/1014/1015 report a strengthened AI framework adopted at PP-26 without the text; Final Acts restricted to registered users"
         }
       ]
     }
@@ -1332,7 +1356,7 @@
       "look_for": "AI Cybersecurity Guidelines (AICG-1:2026), final version",
       "where": "NCA Regulatory Documents page on nca.gov.sa",
       "added": "2026-10-20",
-      "why": "Consultation closed 5 Aug 2026; the consultation page now redirects to NCA's Public Consultations list (status Closed, no detail page); no final version on the regulatory documents page as of 20 Oct 2026. 2026-11-09: the draft record was moved to leads (no working official link); record the final version as a new record when published. 2026-11-30: NCA Regulatory Documents (EN/AR) and sitemap checked; no AI cybersecurity document; consultation still listed as Closed. 2026-12-14: NCA Regulatory Documents (EN 16 / AR 19 items), sitemap.xml and news checked; no AI cybersecurity document; consultation still listed as Closed."
+      "why": "Consultation closed 5 Aug 2026; the consultation page now redirects to NCA's Public Consultations list (status Closed, no detail page); no final version on the regulatory documents page as of 20 Oct 2026. 2026-11-09: the draft record was moved to leads (no working official link); record the final version as a new record when published. 2026-11-30: NCA Regulatory Documents (EN/AR) and sitemap checked; no AI cybersecurity document; consultation still listed as Closed. 2026-12-14: NCA Regulatory Documents (EN 16 / AR 19 items), sitemap.xml and news checked; no AI cybersecurity document; consultation still listed as Closed. 2026-12-21: NCA Regulatory Documents (EN/AR), guidelines/controls/frameworks lists, sitemap.xml (19 regulatory document pages, none on AI) and AR news (latest 26 Nov 2026) checked; no AI cybersecurity document; consultation still listed as Closed."
     },
     {
       "jurisdiction_id": "GCC",
@@ -1340,7 +1364,7 @@
       "look_for": "Approval outcome of the GCC Artificial Intelligence Strategy (2026-2030): the Ministerial Committee for Digital Government's final statement or decision, or the strategy text itself",
       "where": "GCC General Secretariat Media Center news (gcc-sg.org, Arabic and English); any statement from the 10th Ministerial Committee for Digital Government (Manama, 28 Oct 2026) or a later Ministerial Council or Supreme Council statement",
       "added": "2026-11-04",
-      "why": "GCC-SG news item of 28 Oct 2026 (news2026-10-28-9) says the strategy was presented to the committee that day for approval. No outcome statement or text found as of 2 Nov 2026. Held as two GCC leads (the 2025 'Unified Gulf Guiding Strategy' item and the 2026-2030 strategy); there is no draft record, so when an official text or approval appears, add a new record under PROTOCOL.md, update both leads, and remove this item. 2026-11-30: gcc-sg.org news items 22-30 Nov 2026 (AR/EN) carry no outcome statement or strategy text; 47th Supreme Council session not yet held. 2026-12-14: gcc-sg.org news 7-14 Dec 2026 (AR/EN) carry no outcome statement or strategy text."
+      "why": "GCC-SG news item of 28 Oct 2026 (news2026-10-28-9) says the strategy was presented to the committee that day for approval. No outcome statement or text found as of 2 Nov 2026. Held as two GCC leads (the 2025 'Unified Gulf Guiding Strategy' item and the 2026-2030 strategy); there is no draft record, so when an official text or approval appears, add a new record under PROTOCOL.md, update both leads, and remove this item. 2026-11-30: gcc-sg.org news items 22-30 Nov 2026 (AR/EN) carry no outcome statement or strategy text; 47th Supreme Council session not yet held. 2026-12-14: gcc-sg.org news 7-14 Dec 2026 (AR/EN) carry no outcome statement or strategy text. 2026-12-21: gcc-sg.org news 14-20 Dec 2026 (AR/EN, both URL patterns) carry no outcome statement, strategy text or 47th Supreme Council final statement."
     },
     {
       "jurisdiction_id": "KOR",
@@ -1348,7 +1372,7 @@
       "look_for": "Final 인공지능(AI) 관련 표시·광고 가이드라인 (Guidelines on AI-related labelling and advertising)",
       "where": "KFTC press releases (보도자료) on ftc.go.kr, search 인공지능; also 행정규칙 제·개정 → 지침",
       "added": "2026-11-04",
-      "why": "Draft released for comments 22 Oct 2026 (nttSn=48140); comments close 11 Nov 2026; KFTC says it will finalise after comments and inter-ministry consultation. The record is on the 2026-W45 weekly branch (PR #178). 2026-11-30: KFTC press releases 19-30 Nov 2026 checked; no final guidelines (30 Nov items: consumer AI-literacy survey results; environmental labelling guidelines). 2026-12-14: KFTC press releases 30 Nov-14 Dec 2026 (to item 11025) and keyword search checked; no final guidelines."
+      "why": "Draft released for comments 22 Oct 2026 (nttSn=48140); comments close 11 Nov 2026; KFTC says it will finalise after comments and inter-ministry consultation. The record is on the 2026-W45 weekly branch (PR #178). 2026-11-30: KFTC press releases 19-30 Nov 2026 checked; no final guidelines (30 Nov items: consumer AI-literacy survey results; environmental labelling guidelines). 2026-12-14: KFTC press releases 30 Nov-14 Dec 2026 (to item 11025) and keyword search checked; no final guidelines. 2026-12-21: KFTC press releases 14-18 Dec 2026 (items 11026-11035, to nttSn 48369) and keyword search 인공지능 checked; no final guidelines (only the 22 Oct draft, nttSn 48140)."
     }
   ]
 }
