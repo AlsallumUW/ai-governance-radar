@@ -78,7 +78,7 @@
       "first_recorded": "2026-10-12",
       "last_changed": "2026-10-19",
       "verification_level": "reviewed_primary_metadata",
-      "link_status": "reachable",
+      "link_status": "broken",
       "document_access_type": "original_government_document",
       "source_id": "s-137e1321fb5d",
       "evidence_reference": "Ministry of Justice legal database page (official_webpage_url) returned 503 to WebFetch and reset curl connections; full text read via curl (browser user agent, --max-time 60) from the official copy published by the State Agency for Personal Data Protection under the Cabinet of Ministers (reestr.dpa.gov.kg/ru/npa/59): header (No. 178, 31 July 2025, entry-into-force note) and Chapter 23 Articles 191-197, Article 1 definitions, Article 126, Chapter 3 (special regulation regime, Articles 15-18) and Chapter 11 (personal data, Articles 77-91) headings read; Law No. 179 (entry into force, repeals, Erkin-Too 5 August 2025 No. 58) read at reestr.dpa.gov.kg/ru/npa/60. local-retry-2026-10-18: Ministry of Justice central legal database opened (document page rendered in a headless browser; document record and edition text read through the database's own public data service): title, No. 178, adoption 31.07.2025, publication Erkin-Too 08.08.2025 No. 59, status 'in force' checked; Law No. 179 record read there (publication 05.08.2025 No. 58 (3714), entry-into-force date 06.02.2026 in the register); list of referring documents used to locate Resolution No. 770 and Order No. 1181-t. Issuing act details: Jogorku Kenesh of the Kyrgyz Republic (Code of 31 July 2025 No. 178, signed by the President)."
@@ -132,7 +132,7 @@
       "first_recorded": "2026-10-12",
       "last_changed": "2026-10-19",
       "verification_level": "reviewed_primary_metadata",
-      "link_status": "reachable",
+      "link_status": "broken",
       "document_access_type": "original_government_document",
       "source_id": "s-3b296fcac420",
       "evidence_reference": "curl (browser user agent, --max-time 60): full text read on the State Agency for Personal Data Protection page (reestr.dpa.gov.kg/ru/npa/4), including the repeal note and amendment history (2017 No. 129, 2021 No. 142); repeal confirmed in Law No. 179 Article 2(7) (reestr.dpa.gov.kg/ru/npa/60). local-retry-2026-10-18: page re-checked, HTTP 200, repeal note unchanged. Issuing act details: Jogorku Kenesh of the Kyrgyz Republic (Law of 14 April 2008 No. 58)."
@@ -461,14 +461,14 @@
         "sandbox"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 200,
+      "http_status": 404,
       "final_url": "https://reestr.dpa.gov.kg/ru/npa/59",
-      "link_status": "reachable",
+      "link_status": "broken",
       "page_title": null,
       "document_language": "ru",
-      "error": null,
+      "error": "HTTP Error 404: Not Found",
       "content_type": "text/html",
       "fail_streak": 0
     },
@@ -489,14 +489,14 @@
         "historical"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 200,
+      "http_status": 404,
       "final_url": "https://reestr.dpa.gov.kg/ru/npa/4",
-      "link_status": "reachable",
+      "link_status": "broken",
       "page_title": null,
       "document_language": "ru",
-      "error": null,
+      "error": "HTTP Error 404: Not Found",
       "content_type": "text/html",
       "fail_streak": 0
     },
@@ -518,7 +518,7 @@
         "transparency"
       ],
       "date_reviewed": "2026-10-18",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://cbd.minjust.gov.kg/230036451/edition/42741/ru",
@@ -547,7 +547,7 @@
         "transparency"
       ],
       "date_reviewed": "2026-10-18",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://cbd.minjust.gov.kg/230039502/edition/45932/ru",
@@ -575,7 +575,7 @@
         "public-sector"
       ],
       "date_reviewed": "2026-10-22",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://cbd.minjust.gov.kg/230004645/edition/6414/ru",
@@ -604,7 +604,7 @@
         "ethics"
       ],
       "date_reviewed": "2026-10-22",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://cbd.minjust.gov.kg/230021243/edition/25519/ru",
@@ -632,7 +632,7 @@
         "public-sector"
       ],
       "date_reviewed": "2026-10-22",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://cbd.minjust.gov.kg/230045590/edition/52497/ru",
@@ -754,6 +754,36 @@
     "last_sweep": "2026-12-17"
   },
   "changes": [
+    {
+      "id": "c-628144312116",
+      "date": "2026-12-21",
+      "recorded": "2026-12-21",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "KGZ",
+      "instrument_id": "i-f9415a311ffc",
+      "title": "Digital Code of the Kyrgyz Republic",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "broken",
+      "source_url": "https://reestr.dpa.gov.kg/ru/npa/59",
+      "needs_review": false
+    },
+    {
+      "id": "c-d84118b51a04",
+      "date": "2026-12-21",
+      "recorded": "2026-12-21",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "KGZ",
+      "instrument_id": "i-c4727c78fc76",
+      "title": "Law of the Kyrgyz Republic \"On Personal Information\"",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "broken",
+      "source_url": "https://reestr.dpa.gov.kg/ru/npa/4",
+      "needs_review": false
+    },
     {
       "id": "c-ae1be9427e10",
       "date": "2026-10-22",
