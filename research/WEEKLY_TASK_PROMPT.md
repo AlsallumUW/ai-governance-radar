@@ -28,6 +28,7 @@ You are running today's part of the weekly update of the AI Governance Radar rep
    - Run `python3 scripts/due_consultations.py --apply`.
    - Check every item in `research/queue.json` → `daily_watch` once, today, even if its country belongs to another day's group (for example SAU on a Wednesday). Follow the item's `look_for` and `where`.
    - In today's PR section, always include a line `**Daily watch:** <id> checked <date>: <what was found, or "no final version yet">`. Never write that an item was skipped because of the day.
+6c. **Every day, whatever today's group: owner promotions.** For each item in `research/queue.json` → `owner_promotions`, read the official text at `where` (cloud first, then the built-in browser) and apply the owner's `decision`: turn the lead into a full record under PROTOCOL.md (or, for a check item, record the outcome). Remove the matching lead and the item from `owner_promotions` once done. If the official text cannot be read, keep the item and say so under "Could not verify". Report each item in today's PR section under **Owner promotions**.
 7. **Commit each country** to the branch as soon as its sub-agent finishes, and push.
 8. **Log, translate, validate** (WEEKLY.md step 8).
    - Run `python3 scripts/log_changes.py`.
@@ -55,7 +56,12 @@ Rules (full text in PROTOCOL.md and WEEKLY.md):
   - single institutions' internal policies
   - pending bills
   - announcements without a document
+  - general government plans, industrial strategies and data strategies whose AI content is only a pillar or action line (owner, 22 Dec 2026; digital strategies with an AI pillar are unchanged)
+  - studies and reports, even when they make recommendations (owner, 22 Dec 2026)
+  - alerts, warnings and threat bulletins, e.g. a cyber agency's AI warning or CSIRT bulletin (owner, 22 Dec 2026)
 - Sector-wide rules from a regulator or ministry are records.
+- General laws are records for their explicit AI provisions. Provisions on computer-generated, digitally generated or manipulated likenesses of real people (deepfakes) count even without the word "AI" (owner, 22 Dec 2026: Denmark, Malaysia).
+- AI funding or grant schemes adopted as legal acts (e.g. a regulation on grants for AI adoption) are records (owner, 22 Dec 2026: Estonia).
 - National skills, training, education and curriculum frameworks issued by a national authority are records only if they are specifically about AI (or "data and AI"). General digital or ICT skills frameworks are leads.
 
 **Court rules**
@@ -85,6 +91,7 @@ Rules (full text in PROTOCOL.md and WEEKLY.md):
 - Spend at most 5 minutes per country in the sweep, and never more than 10 minutes on one site.
 - Never download more than 100 gazette issues in one run.
 - If a site blocks automated access, try the issuer's other official channels. If none works, leave the field null and list it under "Could not verify".
+- Respect sites that refuse automated access in robots.txt or in a stated notice. Do not fetch them at all (no curl, WebFetch or browser) and do not work around them. Current list: moc.gov.iq (page source prohibits automated crawling; owner, 22 Dec 2026) and the Official Gazette of Guyana site (robots.txt disallows Anthropic's crawlers; use parliament.gov.gy for bills and acts). List what could only be read there under "Could not verify" (note "site does not allow automated access"); it is checked by hand when the owner asks. Add any new such site to this list in the PR's Needs review section.
 
 **Repository**
 - Keep instrument ids stable.
