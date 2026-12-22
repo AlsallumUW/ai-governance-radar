@@ -28,6 +28,7 @@ You are running today's part of the weekly update of the AI Governance Radar rep
    - Run `python3 scripts/due_consultations.py --apply`.
    - Check every item in `research/queue.json` → `daily_watch` once, today, even if its country belongs to another day's group (for example SAU on a Wednesday). Follow the item's `look_for` and `where`.
    - In today's PR section, always include a line `**Daily watch:** <id> checked <date>: <what was found, or "no final version yet">`. Never write that an item was skipped because of the day.
+6c. **Every day, whatever today's group: owner promotions.** For each item in `research/queue.json` → `owner_promotions`, read the official text at `where` (cloud first, then the built-in browser) and apply the owner's `decision`: turn the lead into a full record under PROTOCOL.md (or, for a check item, record the outcome). Remove the matching lead and the item from `owner_promotions` once done. If the official text cannot be read, keep the item and say so under "Could not verify". Report each item in today's PR section under **Owner promotions**.
 7. **Commit each country** to the branch as soon as its sub-agent finishes, and push.
 8. **Log, translate, validate** (WEEKLY.md step 8).
    - Run `python3 scripts/log_changes.py`.
