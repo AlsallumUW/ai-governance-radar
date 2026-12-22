@@ -103,7 +103,7 @@
         "public-sector"
       ],
       "date_reviewed": "2026-10-18",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 403,
       "final_url": "https://agetic.gob.bo/sites/default/files/2025-06/Anexo%20D.S%20N%C2%B0%205367%20-%20Agenda%20Digital%202030-firmado.pdf",
@@ -112,7 +112,7 @@
       "document_language": "es",
       "error": "HTTP Error 403: Forbidden",
       "content_type": "application/pdf",
-      "fail_streak": 1
+      "fail_streak": 2
     },
     {
       "id": "s-3b675a5fe059",
@@ -131,14 +131,14 @@
         "public-sector"
       ],
       "date_reviewed": "2026-10-18",
-      "checked_date": "2026-11-15",
+      "checked_date": "2026-12-21",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 200,
+      "http_status": 404,
       "final_url": "http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280669",
-      "link_status": "reachable",
+      "link_status": "broken",
       "page_title": "Gaceta Oficial del Estado Plurinacional de Bolivia",
       "document_language": "es",
-      "error": null,
+      "error": "HTTP Error 404: Not Found",
       "content_type": "text/html",
       "fail_streak": 0
     }
@@ -249,6 +249,21 @@
     "last_sweep": "2026-12-15"
   },
   "changes": [
+    {
+      "id": "c-712dcc811f9e",
+      "date": "2026-12-21",
+      "recorded": "2026-12-21",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "BOL",
+      "instrument_id": "i-b631048ee80f",
+      "title": "Digital Agenda 2030 (approved by Supreme Decree No. 5367)",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "broken",
+      "source_url": "http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280669",
+      "needs_review": false
+    },
     {
       "id": "c-8d12818a5aa5",
       "date": "2026-10-27",
