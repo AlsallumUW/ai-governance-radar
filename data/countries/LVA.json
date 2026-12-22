@@ -897,60 +897,6 @@
       "organization_id": "o-e56aae17a5d7",
       "first_recorded": "2026-12-05",
       "last_changed": null
-    },
-    {
-      "jurisdiction_id": "LVA",
-      "government_level": "national",
-      "subnational_unit": null,
-      "subcategory": null,
-      "last_amended_date": null,
-      "scope": "Latvia (national)",
-      "technology_scope": [
-        "AI"
-      ],
-      "related_instruments": [
-        "i-3083518aa4a0"
-      ],
-      "regional_applicability": [],
-      "verification_date": "2026-12-19",
-      "first_recorded": "2026-12-19",
-      "last_changed": null,
-      "link_status": "reachable",
-      "metadata_gaps": [],
-      "verification_level": "reviewed_primary_metadata",
-      "supersedes": [],
-      "superseded_by": [],
-      "sectors": [
-        "cross-sector"
-      ],
-      "official_pdf_url": null,
-      "effective_date": null,
-      "official_title": "Datu pārvaldības stratēģija 2026.–2030. gadam (Ministru kabineta 2026. gada 16. decembra rīkojums Nr. 823)",
-      "english_title": "Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 December 2026)",
-      "issuing_authority": "Cabinet of Ministers (responsible institution: Ministry of Smart Administration and Regional Development, VARAM)",
-      "publisher_name": "Cabinet of Ministers",
-      "authority_type": "government",
-      "categories": [
-        "strategy",
-        "public-sector",
-        "government-governance"
-      ],
-      "legal_status": "national_strategy",
-      "lifecycle": "adopted",
-      "publication_date": "2026-12-18",
-      "language": "lv",
-      "summary": "Latvia's public-administration data governance strategy for 2026-2030, approved by Cabinet Order No. 823 under the Digital Transformation Guidelines 2021-2027. One of its five action lines, 'Data analytics and AI', sets tasks to build a secure, controlled data-processing environment for testing and developing AI, to harmonise legal rules on data sharing and AI use, and to preserve enriched public datasets at the National Library for reuse in AI development; other lines cover data governance in state administration, shared data-exchange solutions (the DAGR platform), data skills and open data. VARAM coordinates the action plan, with yearly reporting by responsible institutions from 1 July 2027.",
-      "ai_governance_relevance": "National data strategy with a dedicated AI action line for public administration.",
-      "current_status": "Approved by Cabinet Order No. 823 of 16 December 2026 (protocol No. 68, para. 51); published in Latvijas Vēstnesis on 18 December 2026 (per the official publisher's newest-acts list on likumi.lv). VARAM's news of 15 December 2026 gives 15 December as the Cabinet approval date; the order itself is dated 16 December 2026, which is used here. Mid-term evaluation report due by 31 May 2028.",
-      "source_url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
-      "official_webpage_url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
-      "source_kind": "legislation_portal",
-      "document_access_type": "official_publication_or_full_text_page",
-      "id": "i-6f390c9a0701",
-      "category": "strategy",
-      "organization_id": "o-e359caa8b9f6",
-      "source_id": "s-9c4b38966f4d",
-      "evidence_reference": "curl (browser user agent, --max-time 60): likumi.lv full text of Cabinet Order No. 823 ('Rīgā 2026. gada 16. decembrī (prot. Nr. 68 51. §)') and strategy read, incl. action line 3 'Datu analītika un MI'; likumi.lv newest acts list for 18.12.2026 ('Ministru kabineta 16.12.2026. rīkojums Nr. 823 / LV, 18.12.2026.'); VARAM news 'Publicēts: 15.12.2026.' read."
     }
   ],
   "organizations": [
@@ -1507,35 +1453,6 @@
       "error": null,
       "content_type": "text/html",
       "fail_streak": 0
-    },
-    {
-      "id": "s-9c4b38966f4d",
-      "url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
-      "jurisdiction_ids": [
-        "LVA"
-      ],
-      "source_institutions": [
-        "Cabinet of Ministers"
-      ],
-      "instrument_ids": [
-        "i-6f390c9a0701"
-      ],
-      "categories_reviewed": [
-        "strategy",
-        "public-sector",
-        "government-governance"
-      ],
-      "date_reviewed": "2026-12-19",
-      "checked_date": "2026-12-21",
-      "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 200,
-      "final_url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
-      "link_status": "reachable",
-      "page_title": "Par Datu pārvaldības stratēģiju 2026.–2030. gadam",
-      "document_language": "lv",
-      "error": null,
-      "content_type": "text/html",
-      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -1652,6 +1569,21 @@
   },
   "changes": [
     {
+      "id": "c-2559c5bb89c0",
+      "date": "2026-12-22",
+      "recorded": "2026-12-22",
+      "kind": "radar",
+      "type": "removed",
+      "jurisdiction_id": "LVA",
+      "instrument_id": "i-6f390c9a0701",
+      "title": "Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 December 2026)",
+      "detail": "Moved to leads: a data governance strategy with an AI action line is not counted as an AI governance document.",
+      "from": null,
+      "to": null,
+      "source_url": null,
+      "needs_review": false
+    },
+    {
       "id": "c-b1016d309005",
       "date": "2026-12-21",
       "recorded": "2026-12-21",
@@ -1691,21 +1623,6 @@
       "instrument_id": "i-6f390c9a0701",
       "title": "Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 December 2026)",
       "detail": "Added to the radar (published 2026-12-18).",
-      "from": null,
-      "to": null,
-      "source_url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
-      "needs_review": false
-    },
-    {
-      "id": "c-d9016d402fca",
-      "date": "2026-12-18",
-      "recorded": "2026-12-19",
-      "kind": "world",
-      "type": "published",
-      "jurisdiction_id": "LVA",
-      "instrument_id": "i-6f390c9a0701",
-      "title": "Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 December 2026)",
-      "detail": "Published by Cabinet of Ministers.",
       "from": null,
       "to": null,
       "source_url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
@@ -2463,6 +2380,14 @@
       "note": "VARAM news of 15 December 2026 ('Publicēts: 15.12.2026.', https://www.varam.gov.lv/lv/jaunums/maksligo-intelektu-ikdienas-darba-izmanto-82-aptaujato-valsts-un-pasvaldibu-instituciju): 82% of responding institutions use AI; only 14% have an approved AI strategy or policy, 23% keep an inventory of AI systems; 42% use the practical guidelines for implementing AI (recorded as i-35327534dc9a). Survey results only, no report document linked; record only if a report sets expectations.",
       "found": "2026-12-19",
       "url": "https://www.varam.gov.lv/lv/jaunums/maksligo-intelektu-ikdienas-darba-izmanto-82-aptaujato-valsts-un-pasvaldibu-instituciju"
+    },
+    {
+      "title": "Datu pārvaldības stratēģija 2026.–2030. gadam (Ministru kabineta 2026. gada 16. decembra rīkojums Nr. 823)",
+      "english_title": "Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 December 2026)",
+      "issuing_authority": "Cabinet of Ministers (responsible institution: Ministry of Smart Administration and Regional Development, VARAM)",
+      "url": "https://likumi.lv/ta/id/373050-par-datu-parvaldibas-strategiju-20262030-gadam",
+      "note": "Owner decision 22 Dec 2026: Data Governance Strategy 2026-2030 (Cabinet Order No. 823 of 16 Dec 2026) is a data strategy with one AI action line; lead, not an AI strategy.",
+      "found": "2026-12-19"
     }
   ]
 }

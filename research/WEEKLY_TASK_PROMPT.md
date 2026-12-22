@@ -55,7 +55,12 @@ Rules (full text in PROTOCOL.md and WEEKLY.md):
   - single institutions' internal policies
   - pending bills
   - announcements without a document
+  - general government plans, industrial strategies and data strategies whose AI content is only a pillar or action line (owner, 22 Dec 2026; digital strategies with an AI pillar are unchanged)
+  - studies and reports, even when they make recommendations (owner, 22 Dec 2026)
+  - alerts, warnings and threat bulletins, e.g. a cyber agency's AI warning or CSIRT bulletin (owner, 22 Dec 2026)
 - Sector-wide rules from a regulator or ministry are records.
+- General laws are records for their explicit AI provisions. Provisions on computer-generated, digitally generated or manipulated likenesses of real people (deepfakes) count even without the word "AI" (owner, 22 Dec 2026: Denmark, Malaysia).
+- AI funding or grant schemes adopted as legal acts (e.g. a regulation on grants for AI adoption) are records (owner, 22 Dec 2026: Estonia).
 - National skills, training, education and curriculum frameworks issued by a national authority are records only if they are specifically about AI (or "data and AI"). General digital or ICT skills frameworks are leads.
 
 **Court rules**
@@ -85,6 +90,7 @@ Rules (full text in PROTOCOL.md and WEEKLY.md):
 - Spend at most 5 minutes per country in the sweep, and never more than 10 minutes on one site.
 - Never download more than 100 gazette issues in one run.
 - If a site blocks automated access, try the issuer's other official channels. If none works, leave the field null and list it under "Could not verify".
+- Respect sites that refuse automated access in robots.txt or in a stated notice. Do not fetch them at all (no curl, WebFetch or browser) and do not work around them. Current list: moc.gov.iq (page source prohibits automated crawling; owner, 22 Dec 2026) and the Official Gazette of Guyana site (robots.txt disallows Anthropic's crawlers; use parliament.gov.gy for bills and acts). List what could only be read there under "Could not verify" (note "site does not allow automated access"); it is checked by hand when the owner asks. Add any new such site to this list in the PR's Needs review section.
 
 **Repository**
 - Keep instrument ids stable.

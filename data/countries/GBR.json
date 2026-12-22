@@ -9416,61 +9416,6 @@
       "supersedes": [],
       "superseded_by": [],
       "related_instruments": [
-        "i-8c74d2914bd7"
-      ],
-      "regional_applicability": [],
-      "verification_date": "2026-12-18",
-      "verification_level": "reviewed_primary_metadata",
-      "metadata_gaps": [],
-      "link_status": "reachable",
-      "first_recorded": "2026-12-18",
-      "last_changed": null,
-      "language": "en",
-      "document_access_type": "official_publication_or_full_text_page",
-      "id": "i-b3f8ba492d2c",
-      "official_title": "Hope for Britain: A ten year plan to take back control",
-      "english_title": "Hope for Britain: A ten year plan to take back control (CP 1734)",
-      "issuing_authority": "Prime Minister's Office, 10 Downing Street",
-      "publisher_name": "Prime Minister's Office, 10 Downing Street",
-      "authority_type": "executive",
-      "organization_id": "o-08bab9f6e9c0",
-      "categories": [
-        "strategy",
-        "public-sector"
-      ],
-      "category": "strategy",
-      "legal_status": "national_strategy",
-      "lifecycle": "published",
-      "publication_date": "2026-12-17",
-      "scope": "United Kingdom (government-wide ten-year plan to 2036)",
-      "sectors": [
-        "economy",
-        "public services"
-      ],
-      "technology_scope": [
-        "AI",
-        "frontier AI"
-      ],
-      "current_status": "Presented to Parliament by the Prime Minister on 17 December 2026 as command paper CP 1734 (cover dated December 2026; ISBN 978-1-5286-6968-9). The plan states that the UK's AI Taskforce will bring forward an AI Strategy building on it.",
-      "summary": "The government's ten-year cross-government plan, with a section on 'Trusted Artificial Intelligence: public control and new opportunity' that treats AI as foundational to the economy and public services. It sets four guardrails for Trusted AI (human control, transparency with developers sharing risks and reporting incidents, independent verification, and keeping AI from those who would do harm), commits to securing UK control over AI models underpinning critical national functions and sufficient domestic data centre capacity, to AI chip manufacturing clusters in the north-east of England, Scotland, Wales and Northern Ireland, to a rising share of public procurement for UK AI products, and to AI growth plans in every region led in England by mayors. It also covers AI use in the Civil Service, policing and asylum casework with humans in control.",
-      "ai_governance_relevance": "National ten-year plan with a dedicated AI pillar and principles for Trusted AI.",
-      "source_url": "https://www.gov.uk/government/publications/hope-for-britain",
-      "official_pdf_url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf",
-      "official_webpage_url": "https://www.gov.uk/government/publications/hope-for-britain",
-      "source_kind": "official_publication",
-      "source_id": "s-b3f8ba492d2c",
-      "evidence_reference": "Read 2026-12-18: GOV.UK publication page (Prime Minister's Office, No 10; policy paper first published 17 December 2026: 'presented Hope for Britain to Parliament on 17 December 2026'; CP 1734) and the full PDF text, chapter 2 section 'Trusted Artificial Intelligence' (pp. 51-57) and other AI passages; also the No 10 press releases of 15 and 17 December 2026."
-    },
-    {
-      "jurisdiction_id": "GBR",
-      "government_level": "national",
-      "subnational_unit": null,
-      "subcategory": null,
-      "last_amended_date": null,
-      "effective_date": null,
-      "supersedes": [],
-      "superseded_by": [],
-      "related_instruments": [
         "i-35666537f6ec",
         "i-f41328fa172c"
       ],
@@ -10179,16 +10124,6 @@
       "ai_governance_role": "UK patents, trade marks and copyright office; issues guidance on the use of AI tools in patent applications.",
       "source_url": "https://www.gov.uk/government/organisations/intellectual-property-office",
       "authority_type": "agency",
-      "government_level": "national"
-    },
-    {
-      "id": "o-08bab9f6e9c0",
-      "jurisdiction_id": "GBR",
-      "name": "Prime Minister's Office, 10 Downing Street",
-      "publisher_name_verified": true,
-      "ai_governance_role": "Prime Minister's Office; published the Hope for Britain ten-year plan (CP 1734), which sets the government's 'Trusted AI' approach and AI growth commitments.",
-      "source_url": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
-      "authority_type": "executive",
       "government_level": "national"
     }
   ],
@@ -15338,34 +15273,6 @@
       "fail_streak": 0
     },
     {
-      "id": "s-b3f8ba492d2c",
-      "url": "https://www.gov.uk/government/publications/hope-for-britain",
-      "jurisdiction_ids": [
-        "GBR"
-      ],
-      "source_institutions": [
-        "Prime Minister's Office, 10 Downing Street"
-      ],
-      "instrument_ids": [
-        "i-b3f8ba492d2c"
-      ],
-      "categories_reviewed": [
-        "strategy",
-        "public-sector"
-      ],
-      "date_reviewed": "2026-12-18",
-      "checked_date": "2026-12-21",
-      "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 200,
-      "final_url": "https://www.gov.uk/government/publications/hope-for-britain",
-      "link_status": "reachable",
-      "page_title": "Hope for Britain - GOV.UK",
-      "document_language": "en",
-      "error": null,
-      "content_type": "text/html",
-      "fail_streak": 0
-    },
-    {
       "id": "s-f963413ce0d5",
       "url": "https://www.judiciary.uk/guidance-and-resources/use-of-ai-in-courts-and-tribunals-by-people-without-legal-representation/",
       "jurisdiction_ids": [
@@ -15621,6 +15528,21 @@
   },
   "changes": [
     {
+      "id": "c-23cdd81360f3",
+      "date": "2026-12-22",
+      "recorded": "2026-12-22",
+      "kind": "radar",
+      "type": "removed",
+      "jurisdiction_id": "GBR",
+      "instrument_id": "i-b3f8ba492d2c",
+      "title": "Hope for Britain: A ten year plan to take back control (CP 1734)",
+      "detail": "Moved to leads: a general government plan with an AI pillar is not counted as an AI governance document.",
+      "from": null,
+      "to": null,
+      "source_url": null,
+      "needs_review": false
+    },
+    {
       "id": "c-583ebdb8f734",
       "date": "2027-01-07",
       "recorded": "2026-10-07",
@@ -15813,21 +15735,6 @@
       "from": null,
       "to": null,
       "source_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/",
-      "needs_review": false
-    },
-    {
-      "id": "c-432502c653e8",
-      "date": "2026-12-17",
-      "recorded": "2026-12-18",
-      "kind": "world",
-      "type": "published",
-      "jurisdiction_id": "GBR",
-      "instrument_id": "i-b3f8ba492d2c",
-      "title": "Hope for Britain: A ten year plan to take back control (CP 1734)",
-      "detail": "Published by Prime Minister's Office, 10 Downing Street.",
-      "from": null,
-      "to": null,
-      "source_url": "https://www.gov.uk/government/publications/hope-for-britain",
       "needs_review": false
     },
     {
@@ -23694,6 +23601,14 @@
       "issuing_authority": "House of Commons (Private Member's Bill)",
       "url": "https://bills.parliament.uk/bills/4347",
       "note": "Bill 4347, 2026-27 session; first reading 15 December 2026, second reading listed for 5 February 2027. Long title: to make provision about international coordination relating to artificial superintelligence. Separate from Bill 4288 (Artificial Superintelligence Bill, same sponsor). Pending bill: lead only."
+    },
+    {
+      "title": "Hope for Britain: A ten year plan to take back control",
+      "english_title": "Hope for Britain: A ten year plan to take back control (CP 1734)",
+      "issuing_authority": "Prime Minister's Office, 10 Downing Street",
+      "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf",
+      "note": "Owner decision 22 Dec 2026: a general ten-year government plan whose AI content is one pillar is a lead, not an AI strategy. The plan promises a separate UK AI Strategy: record that when published.",
+      "found": "2026-12-18"
     }
   ]
 }
