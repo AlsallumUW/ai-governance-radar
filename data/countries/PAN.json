@@ -10,7 +10,7 @@
     "overview": "Nationally published records appear separately from applicable EU-level records. The landscape, historical relationships and legal applicability remain under document-level review."
   },
   "narrative": {
-    "summary": "Panama governs AI through its National Artificial Intelligence Strategy 2026-2036, approved by the Cabinet Council in August 2026 and published in the Official Gazette, which builds on Executive Decree 36 of 2026 creating a national commission for critical and emerging technologies with an AI subcommission chaired by the science secretariat (SENACYT). The 2019 personal data protection law (Law 81) provides the data protection baseline. An adaptive-governance AI bill is pending in the National Assembly.",
+    "summary": "Panama governs AI through its National Artificial Intelligence Strategy 2026-2036, approved by the Cabinet Council in August 2026 and published in the Official Gazette, which builds on Executive Decree 36 of 2026 creating a national commission for critical and emerging technologies with an AI subcommission chaired by the science secretariat (SENACYT). The 2019 personal data protection law (Law 81) provides the data protection baseline. The Code of Civil Procedure allows AI in procedural acts but not in place of the judge's reasoning, and a 2026 insurance regulation will require insurers, from April 2027, to adopt AI-use frameworks with human oversight. An adaptive-governance AI bill is pending in the National Assembly.",
     "lead_institutions": [
       "Secretaría Nacional de Ciencia, Tecnología e Innovación (SENACYT)",
       "Consejo de Gabinete"
@@ -172,6 +172,113 @@
       "source_id": "s-97b6f4c86cf7",
       "organization_id": "o-d5a70d6a7709",
       "evidence_reference": "curl (browser user agent, --max-time 60): Gaceta Oficial Digital No. 28743-A of 29 March 2019 (Assembly-digitised scanned copy); law pages (articles 1-2, 32-33, 43-47 and signature page) read as rendered page images because the scan has no text layer. Status note: Executive Decree No. 285 not read; see leads. Effective date computed from art. 47: in force two years after promulgation in the Gaceta Oficial on 2019-03-29."
+    },
+    {
+      "id": "i-f737f75589af",
+      "jurisdiction_id": "PAN",
+      "official_title": "Acuerdo N° 4 de 15 de octubre de 2026, por el cual se dictan las disposiciones sobre la gobernanza y gestión de la tecnología de la información y comunicación, la seguridad de la información y ciberseguridad; y la gestión de sus riesgos",
+      "english_title": "Agreement No. 4 of 15 October 2026 on the governance and management of information and communication technology, information security and cybersecurity, and the management of their risks (insurance sector)",
+      "issuing_authority": "Superintendence of Insurance and Reinsurance of Panama",
+      "publisher_name": "Superintendence of Insurance and Reinsurance of Panama",
+      "authority_type": "regulator",
+      "government_level": "national",
+      "subnational_unit": null,
+      "categories": [
+        "sectoral",
+        "risk-assurance",
+        "cyber-security",
+        "binding-law"
+      ],
+      "category": "sectoral",
+      "subcategory": null,
+      "legal_status": "binding_regulation",
+      "lifecycle": "adopted",
+      "publication_date": "2026-11-13",
+      "effective_date": "2027-04-01",
+      "last_amended_date": null,
+      "current_status": "Published in Gaceta Oficial Digital No. 30652 of 13 November 2026. Article 23 provides that it governs from promulgation in the gazette and that its application takes effect from 1 April 2027.",
+      "scope": "Insurance and reinsurance companies regulated by the Superintendence (Panama)",
+      "sectors": [
+        "insurance",
+        "finance"
+      ],
+      "technology_scope": [
+        "AI"
+      ],
+      "summary": "Binding rule of the insurance regulator on technology governance, information security and cybersecurity for all insurers and reinsurers. It defines artificial intelligence (art. 3) and makes the board of directors responsible for approving a framework for the proper use of AI, which must identify material AI risks and require human supervision and validation (human-in-the-loop) in automated processes, systems or decisions with high impact or criticality for the business and the insured (art. 4). Breaches are sanctioned under article 280 of Law 12 of 2012 (art. 22).",
+      "ai_governance_relevance": "Sector regulator's binding duty on insurers to adopt an AI-use framework with risk identification and human oversight of high-impact automated decisions.",
+      "source_url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30652_2026.pdf",
+      "official_pdf_url": "https://superseguros.gob.pa/wp-content/uploads/2026/11/Acuerdo-004-2026.pdf",
+      "official_webpage_url": "https://superseguros.gob.pa/marco-legal/acuerdos-y-fallos/",
+      "language": "es",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "verification_date": "2026-12-22",
+      "verification_level": "reviewed_primary_metadata",
+      "metadata_gaps": [
+        "The title is dated 15 October 2026 while the closing formula reads '(16) días del mes de octubre'."
+      ],
+      "source_kind": "official_document",
+      "evidence_reference": "Sweep 2026-12-22: Gaceta Oficial Digital No. 30652 of 13 November 2026 (Assembly-digitised copy, pp. 24-36) read with curl and pdftotext (recitals, arts. 1-7, 22, 23); the regulator's own PDF carries the same arts. 3, 4 and 23.",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "source_id": "s-f737f75589af",
+      "organization_id": "o-17591113c601",
+      "first_recorded": "2026-12-22",
+      "last_changed": "2026-12-22"
+    },
+    {
+      "id": "i-001be094a592",
+      "jurisdiction_id": "PAN",
+      "official_title": "Ley N° 402 de 9 de octubre de 2023, que adopta el Código Procesal Civil de la República de Panamá",
+      "english_title": "Law No. 402 of 9 October 2023 adopting the Code of Civil Procedure of the Republic of Panama (art. 172: use of AI in procedural acts)",
+      "issuing_authority": "National Assembly",
+      "publisher_name": "National Assembly",
+      "authority_type": "legislature",
+      "government_level": "national",
+      "subnational_unit": null,
+      "categories": [
+        "binding-law",
+        "sectoral"
+      ],
+      "category": "binding-law",
+      "subcategory": null,
+      "legal_status": "binding_law",
+      "lifecycle": "in_force",
+      "publication_date": "2023-10-11",
+      "effective_date": "2025-10-11",
+      "last_amended_date": null,
+      "current_status": "Published in Gaceta Oficial Digital No. 29887-A of 11 October 2023. Article 809 provides that the Code applies two years after promulgation, with some provisions applying earlier; article 172 is not among the exceptions. Article 801 limits the Code to civil proceedings brought after it took effect.",
+      "scope": "Civil courts and parties to civil proceedings (Panama)",
+      "sectors": [
+        "justice"
+      ],
+      "technology_scope": [
+        "AI"
+      ],
+      "summary": "Code of Civil Procedure with an explicit AI provision. Article 172 allows procedural acts to be carried out using artificial intelligence and leaves it to the Judiciary to determine which types of act may be handled by such means, provided they guarantee the judge's direct involvement, favour transparency, are compatible with ethical parameters and serve the administration of justice. It states that AI tools will not replace the human reasoning of the judge or magistrate.",
+      "ai_governance_relevance": "Statutory basis and limits for AI use in Panamanian civil proceedings, including that AI may not replace judicial reasoning.",
+      "source_url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2023/29887-A_2023.pdf",
+      "official_pdf_url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2023/29887-A_2023.pdf",
+      "official_webpage_url": null,
+      "language": "es",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "verification_date": "2026-12-22",
+      "verification_level": "reviewed_primary_metadata",
+      "metadata_gaps": [],
+      "source_kind": "official_document",
+      "evidence_reference": "Sweep 2026-12-22: Gaceta Oficial Digital No. 29887-A of 11 October 2023 (Assembly-digitised copy, scanned images) downloaded with curl; page 1 (contents), page 51 (art. 172) and pages 315-317 (arts. 801, 807-809) read visually. Promoted from a lead of 2026-11-05.",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "source_id": "s-001be094a592",
+      "organization_id": "o-d5a70d6a7709",
+      "first_recorded": "2026-12-22",
+      "last_changed": "2026-12-22"
     }
   ],
   "organizations": [
@@ -203,6 +310,16 @@
       "ai_governance_role": "Asamblea Nacional; enacted Law 81 of 2019 on personal data protection and is considering Bill No. 588 on adaptive AI governance.",
       "source_url": "https://www.asamblea.gob.pa/",
       "authority_type": "legislature",
+      "government_level": "national"
+    },
+    {
+      "id": "o-17591113c601",
+      "jurisdiction_id": "PAN",
+      "name": "Superintendence of Insurance and Reinsurance of Panama",
+      "publisher_name_verified": true,
+      "ai_governance_role": "Superintendencia de Seguros y Reaseguros de Panamá; its Agreement No. 4 of 2026 requires insurers and reinsurers to adopt a framework for the proper use of AI with human oversight.",
+      "source_url": "https://superseguros.gob.pa/",
+      "authority_type": "regulator",
       "government_level": "national"
     }
   ],
@@ -290,6 +407,64 @@
       "error": null,
       "content_type": "application/pdf",
       "fail_streak": 0
+    },
+    {
+      "id": "s-f737f75589af",
+      "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30652_2026.pdf",
+      "jurisdiction_ids": [
+        "PAN"
+      ],
+      "source_institutions": [
+        "Superintendence of Insurance and Reinsurance of Panama"
+      ],
+      "instrument_ids": [
+        "i-f737f75589af"
+      ],
+      "categories_reviewed": [
+        "sectoral",
+        "risk-assurance",
+        "cyber-security",
+        "binding-law"
+      ],
+      "date_reviewed": "2026-12-22",
+      "checked_date": "2026-12-22",
+      "check_method": "curl (browser user agent); document read",
+      "http_status": 200,
+      "final_url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30652_2026.pdf",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "es",
+      "error": null,
+      "content_type": null,
+      "fail_streak": 0
+    },
+    {
+      "id": "s-001be094a592",
+      "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2023/29887-A_2023.pdf",
+      "jurisdiction_ids": [
+        "PAN"
+      ],
+      "source_institutions": [
+        "National Assembly"
+      ],
+      "instrument_ids": [
+        "i-001be094a592"
+      ],
+      "categories_reviewed": [
+        "binding-law",
+        "sectoral"
+      ],
+      "date_reviewed": "2026-12-22",
+      "checked_date": "2026-12-22",
+      "check_method": "curl (browser user agent); document read",
+      "http_status": 200,
+      "final_url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2023/29887-A_2023.pdf",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "es",
+      "error": null,
+      "content_type": null,
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -310,21 +485,21 @@
     ],
     "categories_with_findings": [
       "binding-law",
+      "cyber-security",
       "data-privacy",
       "ethics",
       "government-governance",
+      "risk-assurance",
+      "sectoral",
       "strategy"
     ],
     "categories_where_no_material_was_found": [
-      "risk-assurance",
       "public-sector",
       "procurement",
-      "cyber-security",
       "transparency",
       "standards",
       "sandbox",
       "index-readiness",
-      "sectoral",
       "generative-ai",
       "drafts",
       "international",
@@ -371,7 +546,10 @@
       "senacyt.gob.pa feed (Dec 2026)",
       "aig.gob.pa ?s=inteligencia artificial",
       "Panamá inteligencia artificial diciembre 2026 ley decreto ejecutivo AIG SENACYT",
-      "Panama artificial intelligence December 2026"
+      "Panama artificial intelligence December 2026",
+      "2026-12-22 sweep: Panamá inteligencia artificial diciembre 2026 ley 588 gobernanza adaptativa Asamblea sanción Gaceta Oficial",
+      "2026-12-22 sweep: Panama artificial intelligence law decree December 2026",
+      "2026-12-22 sweep: Gaceta Oficial Nos. 30593-30675 text search 'inteligencia artificial' / 'gobernanza adaptativa'"
     ],
     "review_date": "2026-10-12",
     "passes": {
@@ -390,11 +568,11 @@
       "regional_inheritance": "COMPLETE",
       "gap_check": "COMPLETE"
     },
-    "no_material_found_note": "Panama's official gazette (through the National Assembly's copies), the Assembly's bill records, the science and digital-government agencies, ministries and regulators were searched. No qualifying AI-governance document was found for risk and assurance, the public sector, procurement, cybersecurity, transparency, standards, sandboxes, readiness indices, sectoral rules, generative AI, drafts, international agreements or historical publications. Some official sites, including the national AI strategy website, the Assembly's main site and the education ministry, were unavailable, so the status of AI bill 588 is still to be confirmed.",
+    "no_material_found_note": "Panama's official gazette (through the National Assembly's copies), the Assembly's bill records, the science and digital-government agencies, ministries and regulators were searched. No qualifying AI-governance document was found for the public sector, procurement, transparency, standards, sandboxes, readiness indices, generative AI, drafts, international agreements or historical publications. Some official sites, including the national AI strategy website, the Assembly's main site and the education ministry, were unavailable, so the status of AI bill 588 is still to be confirmed.",
     "discovery_result_count": 11,
     "focused_result_count": 11,
-    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. iapanama.gob.pa TLS failure / 503; asamblea.gob.pa main site TLS failure / 503; meduca.gob.pa reset; gacetaoficial.gob.pa bot protection to curl - Assembly-hosted gazette copies used (state body, PROTOCOL §1). i-713f6ec78a31 re-identified as the full strategy (Cabinet Resolution 75 of 11 Aug 2026 per gazette; SENACYT news says 'No. 89-26'); old iapanama source left inaccessible, domain-named org pruned. Law 81 effective_date cleared at merge (art. 47 'two years after promulgation', no stated calendar date). Law 81 scanned, read as images. Bill 588 status unconfirmed. Convention 108: not a party. Units covered: Law: Gaceta Oficial (via the Assembly's digitised gazette copies; gacetaoficial.gob.pa blocks scripted access) and Assembly bill tracking: Executive Decree 36/2026 and Law 81/2019 recorded; AI bills 588 (pending) and 413 (rejected in committee) held as leads; no enacted AI law, deepfake offence or public-sector algorithm rule found.; Government: SENACYT (strategy lead), Cabinet Council, Ministry of the Presidency, AIG (digital government agency): National AI Strategy 2026-2036 recorded; AIG site search found no AI guideline for the public sector; no earlier official AI strategy found (an aggregator's claim of a 2021 AIG strategy could not be matched to any official document).; Ministries: Education (MEDUCA site unreachable; web search found teacher AI training programmes only, no guideline), health, justice, finance, labour, security: searched, nothing AI-specific found.; Regulators: ANTAI (data protection: guides list has no AI guidance), Superintendencia de Bancos (site search: no AI rule or guidance), ASEP and cyber security (searched, nothing AI-specific found).. Not reached: iapanama.gob.pa (national AI strategy website): TLS certificate failure and HTTP 503; asamblea.gob.pa main site (bill pages): TLS certificate failure and HTTP 503; meduca.gob.pa: connection reset; gacetaoficial.gob.pa own copies: bot-protection page (Assembly-hosted gazette copies used instead). Could not verify: Status of Bill No. 588 (third debate / executive sanction) - Assembly site unreachable.; Contents of iapanama.gob.pa (strategy website) - unreachable.; Executive Decree 285 of 2021 text (data protection regulation) - not read.. risk-assurance, public-sector, procurement, cyber-security, transparency, standards, sandbox, index-readiness, sectoral, generative-ai, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The national AI strategy website, the Assembly's main site and the education ministry's site could not be accessed. Sweep 2026-11-03: senacyt.gob.pa home loads (AI strategy and UNESCO diagnostic items only, nothing new); asamblea.gob.pa did not connect; Bill 588 status still unconfirmed on an official source. 2026-11-10 sweep: web search only; nothing new beyond recorded Decree 36/2026 and strategy; Bill 588 status still unconfirmed on an official source. Gaceta Oficial and asamblea.gob.pa not queried directly (time cap). 2026-11-17 sweep: senacyt.gob.pa home loads (no new AI item); asamblea.gob.pa and iapanama.gob.pa no connection (curl); sistemas.asamblea.gob.pa/segLegis returns an unauthorised-profile page; gacetaoficial.gob.pa returns a 212-byte bot page. Assembly plenary minutes of 13 Aug 2026 read on s3-legispan.asamblea.gob.pa (Bill 588 second-debate agenda item, not reached). 2026-11-24 sweep: no new AI instrument. SENACYT news feed 13-23 Nov 2026: Trusted Tech leadership award, oratory contest on AI, India cooperation (no document). aig.gob.pa home/noticias and antai.gob.pa home load with no AI item. gacetaoficial.gob.pa still returns a short bot page; asamblea.gob.pa and iapanama.gob.pa no connection (curl); Bill 588 status not re-read. Sweep 2026-12-01: SENACYT feed (trusted-tech award of 13 Nov, calls) and AIG feed (AIG Day 26 Nov, Panamá Conecta) have no AI instrument. gacetaoficial.gob.pa returns an Incapsula bot page; asamblea.gob.pa TLS failure. No change.\n\nWeekly sweep 2026-12-08: SENACYT feed to 7 Dec 2026: 'Panamá presenta su estrategia de inteligencia artificial en Europa' (7 Dec 2026; presentation of the recorded strategy at Adopt AI 2026 in Paris, meetings with UNESCO and companies; no new document); other posts are calls and awards. AIG news list to 4 Dec 2026 (CopernicusLAC event, AIG Day 26 Nov): no AI instrument. gacetaoficial.gob.pa: curl 212-byte bot page, WebFetch empty; asamblea.gob.pa: curl no connection, WebFetch 503; iapanama.gob.pa no connection. Bill 588 status not re-read. Web searches: no new AI law or decree. No change.\n\nWeekly sweep 2026-12-15: SENACYT feed to 10 Dec 2026: newest AI item still the 7 Dec 2026 Paris presentation of the recorded strategy (no new document); 10 Dec items are scholarship and professional-insertion calls. AIG site search 'inteligencia artificial' (curl 200): no hit. gacetaoficial.gob.pa: curl 212-byte bot page; asamblea.gob.pa: curl no connection. Bill 588 status not re-read. Web searches (ES/EN): press only (strategy approved Aug 2026 and presented in Paris; Bill 588 pending); no new AI law or decree. No change.",
-    "last_sweep": "2026-12-15"
+    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. iapanama.gob.pa TLS failure / 503; asamblea.gob.pa main site TLS failure / 503; meduca.gob.pa reset; gacetaoficial.gob.pa bot protection to curl - Assembly-hosted gazette copies used (state body, PROTOCOL §1). i-713f6ec78a31 re-identified as the full strategy (Cabinet Resolution 75 of 11 Aug 2026 per gazette; SENACYT news says 'No. 89-26'); old iapanama source left inaccessible, domain-named org pruned. Law 81 effective_date cleared at merge (art. 47 'two years after promulgation', no stated calendar date). Law 81 scanned, read as images. Bill 588 status unconfirmed. Convention 108: not a party. Units covered: Law: Gaceta Oficial (via the Assembly's digitised gazette copies; gacetaoficial.gob.pa blocks scripted access) and Assembly bill tracking: Executive Decree 36/2026 and Law 81/2019 recorded; AI bills 588 (pending) and 413 (rejected in committee) held as leads; no enacted AI law, deepfake offence or public-sector algorithm rule found.; Government: SENACYT (strategy lead), Cabinet Council, Ministry of the Presidency, AIG (digital government agency): National AI Strategy 2026-2036 recorded; AIG site search found no AI guideline for the public sector; no earlier official AI strategy found (an aggregator's claim of a 2021 AIG strategy could not be matched to any official document).; Ministries: Education (MEDUCA site unreachable; web search found teacher AI training programmes only, no guideline), health, justice, finance, labour, security: searched, nothing AI-specific found.; Regulators: ANTAI (data protection: guides list has no AI guidance), Superintendencia de Bancos (site search: no AI rule or guidance), ASEP and cyber security (searched, nothing AI-specific found).. Not reached: iapanama.gob.pa (national AI strategy website): TLS certificate failure and HTTP 503; asamblea.gob.pa main site (bill pages): TLS certificate failure and HTTP 503; meduca.gob.pa: connection reset; gacetaoficial.gob.pa own copies: bot-protection page (Assembly-hosted gazette copies used instead). Could not verify: Status of Bill No. 588 (third debate / executive sanction) - Assembly site unreachable.; Contents of iapanama.gob.pa (strategy website) - unreachable.; Executive Decree 285 of 2021 text (data protection regulation) - not read.. risk-assurance, public-sector, procurement, cyber-security, transparency, standards, sandbox, index-readiness, sectoral, generative-ai, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The national AI strategy website, the Assembly's main site and the education ministry's site could not be accessed. Sweep 2026-11-03: senacyt.gob.pa home loads (AI strategy and UNESCO diagnostic items only, nothing new); asamblea.gob.pa did not connect; Bill 588 status still unconfirmed on an official source. 2026-11-10 sweep: web search only; nothing new beyond recorded Decree 36/2026 and strategy; Bill 588 status still unconfirmed on an official source. Gaceta Oficial and asamblea.gob.pa not queried directly (time cap). 2026-11-17 sweep: senacyt.gob.pa home loads (no new AI item); asamblea.gob.pa and iapanama.gob.pa no connection (curl); sistemas.asamblea.gob.pa/segLegis returns an unauthorised-profile page; gacetaoficial.gob.pa returns a 212-byte bot page. Assembly plenary minutes of 13 Aug 2026 read on s3-legispan.asamblea.gob.pa (Bill 588 second-debate agenda item, not reached). 2026-11-24 sweep: no new AI instrument. SENACYT news feed 13-23 Nov 2026: Trusted Tech leadership award, oratory contest on AI, India cooperation (no document). aig.gob.pa home/noticias and antai.gob.pa home load with no AI item. gacetaoficial.gob.pa still returns a short bot page; asamblea.gob.pa and iapanama.gob.pa no connection (curl); Bill 588 status not re-read. Sweep 2026-12-01: SENACYT feed (trusted-tech award of 13 Nov, calls) and AIG feed (AIG Day 26 Nov, Panamá Conecta) have no AI instrument. gacetaoficial.gob.pa returns an Incapsula bot page; asamblea.gob.pa TLS failure. No change.\n\nWeekly sweep 2026-12-08: SENACYT feed to 7 Dec 2026: 'Panamá presenta su estrategia de inteligencia artificial en Europa' (7 Dec 2026; presentation of the recorded strategy at Adopt AI 2026 in Paris, meetings with UNESCO and companies; no new document); other posts are calls and awards. AIG news list to 4 Dec 2026 (CopernicusLAC event, AIG Day 26 Nov): no AI instrument. gacetaoficial.gob.pa: curl 212-byte bot page, WebFetch empty; asamblea.gob.pa: curl no connection, WebFetch 503; iapanama.gob.pa no connection. Bill 588 status not re-read. Web searches: no new AI law or decree. No change.\n\nWeekly sweep 2026-12-15: SENACYT feed to 10 Dec 2026: newest AI item still the 7 Dec 2026 Paris presentation of the recorded strategy (no new document); 10 Dec items are scholarship and professional-insertion calls. AIG site search 'inteligencia artificial' (curl 200): no hit. gacetaoficial.gob.pa: curl 212-byte bot page; asamblea.gob.pa: curl no connection. Bill 588 status not re-read. Web searches (ES/EN): press only (strategy approved Aug 2026 and presented in Paris; Bill 588 pending); no new AI law or decree. No change.\n\nWeekly sweep 2026-12-22: Working gazette route found: Assembly-digitised copies at https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/<No.>_2026.pdf (add -A or -B to the number for second and third editions). Nos. 30593-30675 (19 Aug-17 Dec 2026) downloaded where available (216 files) and text-searched; 30621, 30629 and 30630 not available, 30676 onwards (18 Dec) not yet posted, about 40 files are largely scanned images so their annexes may hide hits. Hits: insurance Agreement 4/2026 (recorded, i-f737f75589af), Public Registry e-signature clause (lead), and passing mentions in Nos. 30598-A, 30625, 30654-A, 30661-A, 30663-A and 30671-A. Law 402 of 2023 art. 172 read from gazette page images and recorded (i-001be094a592). SENACYT feed to 17 Dec, AIG feed to 18 Dec and ANTAI home (to 14 Dec 2026): no AI instrument. superseguros.gob.pa agreements list read; superbancos.gob.pa home has no AI item. asamblea.gob.pa: curl no connection, but WebFetch now loads the home page (/seguimiento-legislativo is 404). Not reached: gacetaoficial.gob.pa listing pages (212-byte bot page), iapanama.gob.pa (no connection).",
+    "last_sweep": "2026-12-22"
   },
   "changes": [
     {
@@ -568,7 +746,7 @@
       "title": "Proyecto de Ley N° 588, que establece la Gobernanza Adaptativa de la Inteligencia Artificial en Panamá",
       "english_title": "Bill No. 588 establishing adaptive governance of artificial intelligence in Panama",
       "issuing_authority": "National Assembly",
-      "note": "Pending AI framework bill (impact-based, with transparency, human-oversight and rights obligations; reportedly merging initiatives of several deputies). SENACYT's official news page of 22 September 2026 (https://www.senacyt.gob.pa/subcomision-especializada-de-inteligencia-artificial-realiza-segunda-sesion-para-trazar-la-ruta-de-implementacion-de-la-estrategia-nacional-de-inteligencia-artificial/) still calls it 'Proyecto de Ley No. 588'; secondary reports say it passed third debate and awaits executive sanction. The Assembly's bill-tracking pages could not be opened (TLS error / HTTP 503). Re-check the Assembly tracker and the Gaceta Oficial for sanction; record as binding_law once published. 2026-11-17: the Assembly's official minutes of the plenary session of 13 August 2026 (https://s3-legispan.asamblea.gob.pa/legispan/ACTAS/2020/2026/PLENO/2026_8_13_A_PLENO.pdf) list 'Segundo Debate al Proyecto de Ley 588, Que establece la Gobernanza Adaptativa de la Inteligencia Artificial de Panamá' as agenda item 17; the session closed without reaching it. This conflicts with the secondary reports of a third-debate approval; no later official stage or Gaceta Oficial sanction found. Still pending. 2026-12-01: no sanction or later stage found; Assembly site still unreachable (TLS) and gacetaoficial.gob.pa behind bot protection. SENACYT news to 30 Nov 2026 has no item on the bill.",
+      "note": "Pending AI framework bill (impact-based, with transparency, human-oversight and rights obligations; reportedly merging initiatives of several deputies). SENACYT's official news page of 22 September 2026 (https://www.senacyt.gob.pa/subcomision-especializada-de-inteligencia-artificial-realiza-segunda-sesion-para-trazar-la-ruta-de-implementacion-de-la-estrategia-nacional-de-inteligencia-artificial/) still calls it 'Proyecto de Ley No. 588'; secondary reports say it passed third debate and awaits executive sanction. The Assembly's bill-tracking pages could not be opened (TLS error / HTTP 503). Re-check the Assembly tracker and the Gaceta Oficial for sanction; record as binding_law once published. 2026-11-17: the Assembly's official minutes of the plenary session of 13 August 2026 (https://s3-legispan.asamblea.gob.pa/legispan/ACTAS/2020/2026/PLENO/2026_8_13_A_PLENO.pdf) list 'Segundo Debate al Proyecto de Ley 588, Que establece la Gobernanza Adaptativa de la Inteligencia Artificial de Panamá' as agenda item 17; the session closed without reaching it. This conflicts with the secondary reports of a third-debate approval; no later official stage or Gaceta Oficial sanction found. Still pending. 2026-12-01: no sanction or later stage found; Assembly site still unreachable (TLS) and gacetaoficial.gob.pa behind bot protection. SENACYT news to 30 Nov 2026 has no item on the bill. 2026-12-22: text search of the Assembly's gazette copies for Nos. 30593 to 30675 (19 August to 17 December 2026; Nos. 30621, 30629 and 30630 not found there, some annexes are scanned images) found no law on AI or 'gobernanza adaptativa'. Assembly home page read through WebFetch: no item on the bill. No enactment found; its stage in the Assembly is not confirmed.",
       "found": "2026-10-12"
     },
     {
@@ -582,7 +760,7 @@
       "title": "Decreto Ejecutivo N° 285 de 28 de mayo de 2021, que reglamenta la Ley 81 de 2019 sobre protección de datos personales",
       "english_title": "Executive Decree No. 285 of 28 May 2021 regulating Law 81 of 2019 on personal data protection",
       "issuing_authority": "Executive (Ministry of the Presidency)",
-      "note": "Cited by the 2026 National AI Strategy as the regulation of Law 81. Gazette copy not located/read in this run; check whether it contains automated-decision or profiling rules and record under data-privacy. 2026-11-05: gazette copy located (Gaceta Oficial No. 29296-A, 28 May 2021); number, date and gazette confirmed, but the body pages are scanned images, so any automated-decision, profiling or AI provisions and the entry-into-force clause are unconfirmed. Keep as lead until a text copy is read.",
+      "note": "Cited by the 2026 National AI Strategy as the regulation of Law 81. Gazette copy not located/read in this run; check whether it contains automated-decision or profiling rules and record under data-privacy. 2026-11-05: gazette copy located (Gaceta Oficial No. 29296-A, 28 May 2021); number, date and gazette confirmed, but the body pages are scanned images, so any automated-decision, profiling or AI provisions and the entry-into-force clause are unconfirmed. Keep as lead until a text copy is read. 2026-12-22: an Assembly-hosted copy also loads (https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2021/29296-A_2021.pdf, 151 pages) but is scanned images too; its body was not read.",
       "found": "2026-10-12",
       "url": "https://www.gacetaoficial.gob.pa/pdfTemp/29296_A/GacetaNo_29296a_20210528.pdf"
     },
@@ -601,20 +779,20 @@
       "found": "2026-10-12"
     },
     {
-      "title": "Ley N° 402 de 9 de octubre de 2023, que adopta el Código Procesal Civil (artículo 172: uso de herramientas de inteligencia artificial en actos procesales)",
-      "english_title": "Law No. 402 of 9 October 2023 adopting the Code of Civil Procedure (art. 172: use of AI tools in procedural acts)",
-      "issuing_authority": "National Assembly",
-      "note": "General law with an explicit AI provision. A La Estrella column (10 Oct 2025, press only) says art. 172 allows certain procedural acts to use AI tools and that the Órgano Judicial still has to determine which ones. Acuerdo 734 of 2025 of the Supreme Court Plenary (organojudicial.gob.pa) confirms Ley 402 was published in Gaceta Oficial No. 29887-A of 11 Oct 2023 and 'comenzará a regir a los dos (2) años de su promulgación'. The gazette PDF did not open, so art. 172 has not been read. Read art. 172 and record it if it names AI; also look for any Supreme Court acuerdo implementing it.",
-      "url": "https://www.gacetaoficial.gob.pa/pdfTemp/29887_A/100993.pdf",
-      "found": "2026-11-05"
-    },
-    {
       "title": "Órgano Judicial implementing rules for AI in civil procedure (under Código Procesal Civil art. 172)",
       "english_title": "Judiciary implementing rules for AI in civil procedure (Code of Civil Procedure art. 172)",
       "issuing_authority": "Órgano Judicial (Supreme Court of Justice)",
-      "note": "The CENDOJ civil listing shows Acuerdos 685, 704, 734, 744 (Reglamento de Audiencias), 745 (automated case allocation), 816, 820, 832 and 880 of 2025; none names AI in its title. Acuerdos 744 and 816 could not be opened. Check whether any of them implements art. 172 on AI tools.",
+      "note": "The CENDOJ civil listing shows Acuerdos 685, 704, 734, 744 (Reglamento de Audiencias), 745 (automated case allocation), 816, 820, 832 and 880 of 2025; none names AI in its title. Acuerdos 744 and 816 could not be opened. Check whether any of them implements art. 172 on AI tools. 2026-12-22: article 172 of the Code has now been read and recorded (i-001be094a592): the Judiciary is to determine which procedural acts may use AI. No implementing rule was looked for on organojudicial.gob.pa this week.",
       "url": "https://www.organojudicial.gob.pa/cendoj/files/civil?page=2",
       "found": "2026-11-05"
+    },
+    {
+      "title": "Resoluciones N° DG-085-2026 y DG-086-2026 del Registro Público de Panamá: reconocimiento de firmas electrónicas de la República Dominicana y Guatemala (verificación de identidad con IA)",
+      "english_title": "Public Registry Resolutions DG-085-2026 and DG-086-2026 recognising electronic signatures from the Dominican Republic and Guatemala (AI-assisted identity verification)",
+      "issuing_authority": "Public Registry of Panama",
+      "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30600-A_2026.pdf",
+      "note": "2026-12-22: Gaceta Oficial Digital No. 30600-A of 28 August 2026 carries Public Registry instruments on electronic signatures. One clause lets certification providers use AI for remote identity verification only in predefined low-risk cases, with traceability, auditability and escalation to human review. The poor scan does not show clearly which act in the issue contains the clause, and it is a single clause in a general e-signature instrument, so held as a lead.",
+      "found": "2026-12-22"
     }
   ]
 }
