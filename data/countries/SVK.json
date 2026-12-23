@@ -10,14 +10,14 @@
     "overview": "Nationally published records appear separately from applicable EU-level records. The landscape, historical relationships and legal applicability remain under document-level review."
   },
   "narrative": {
-    "summary": "Slovakia steers AI through the 2030 Digital Transformation Strategy (2019) and its action plans, which have carried an AI pillar since 2019, under the Ministry of Investment, Regional Development and Informatization. The government appointed a Plenipotentiary for AI in 2025 and set up a Government Council for Digital Transformation and AI in 2026, and a December 2025 AI Vision for Slovakia is the basis for a national AI strategy still in preparation. A law implementing the EU AI Act is still a bill; the personal data protection act regulates automated decisions, and a 2026 law exempts universities' and research bodies' purchases of AI licences from public procurement.",
+    "summary": "Slovakia steers AI through the 2030 Digital Transformation Strategy (2019) and its action plans, which have carried an AI pillar since 2019, under the Ministry of Investment, Regional Development and Informatization. The government appointed a Plenipotentiary for AI in 2025 and set up a Government Council for Digital Transformation and AI in 2026, and a December 2025 AI Vision for Slovakia is the basis for a national AI strategy still in preparation. Act No. 343/2026, which implements the EU AI Act, was approved in December 2026 and takes effect on 1 January 2027; the personal data protection acts regulate automated decisions, and a 2026 law exempts universities' and research bodies' purchases of AI licences from public procurement.",
     "lead_institutions": [
       "Ministry of Investment, Regional Development and Informatization",
       "Government Plenipotentiary for Artificial Intelligence",
       "Government Council for Digital Transformation and AI"
     ],
     "last_deep_review": "2026-10-12",
-    "review_notes": "This review was completed on 12 October 2026 and covers national law, government, ministries and regulators. The draft law implementing the EU AI Act and the national AI strategy are not yet adopted and are listed as leads."
+    "review_notes": "This review was completed on 12 October 2026 and covers national law, government, ministries and regulators. The national AI strategy is not yet adopted and is listed as a lead."
   },
   "instruments": [
     {
@@ -426,13 +426,15 @@
       "superseded_by": [
         "i-c043714d766c"
       ],
-      "related_instruments": [],
+      "related_instruments": [
+        "i-487f5774719c"
+      ],
       "regional_applicability": [],
       "metadata_gaps": [],
       "language": "sk",
       "verification_date": "2026-10-12",
       "first_recorded": "2026-10-12",
-      "last_changed": null,
+      "last_changed": "2026-12-23",
       "verification_level": "reviewed_primary_metadata",
       "link_status": "reachable",
       "document_access_type": "original_government_document",
@@ -634,18 +636,75 @@
         "AI"
       ],
       "superseded_by": [],
-      "related_instruments": [],
+      "related_instruments": [
+        "i-487f5774719c"
+      ],
       "regional_applicability": [],
       "metadata_gaps": [],
       "language": "sk",
       "verification_date": "2026-12-19",
       "first_recorded": "2026-12-19",
-      "last_changed": null,
+      "last_changed": "2026-12-23",
       "verification_level": "reviewed_primary_metadata",
       "link_status": "reachable",
       "document_access_type": "original_government_document",
       "source_id": "s-64b6020b1a37",
       "evidence_reference": "curl (browser user agent, --max-time 60): Slov-Lex promulgated text read (approved 02.12.2026, promulgated 19.12.2026; § 17, § 56 and commencement article checked)"
+    },
+    {
+      "id": "i-487f5774719c",
+      "jurisdiction_id": "SVK",
+      "publisher_name": "National Council of the Slovak Republic",
+      "government_level": "national",
+      "subnational_unit": null,
+      "category": "data-privacy",
+      "subcategory": null,
+      "effective_date": "2027-01-01",
+      "last_amended_date": null,
+      "scope": "Police, military police, prison and court guard, financial administration, Ministry of Justice, Office of the President, prosecution service and courts, when processing personal data for criminal-law purposes",
+      "sectors": [
+        "law-enforcement",
+        "justice"
+      ],
+      "technology_scope": [
+        "AI"
+      ],
+      "ai_governance_relevance": "Limits automated decision-making and profiling by police, prosecutors, courts and other criminal-justice authorities.",
+      "official_pdf_url": null,
+      "official_webpage_url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [
+        "i-c043714d766c",
+        "i-7d9ac26fa338"
+      ],
+      "regional_applicability": [],
+      "verification_date": "2026-12-23",
+      "verification_level": "reviewed_primary_metadata",
+      "metadata_gaps": [],
+      "link_status": "reachable",
+      "document_access_type": "official_publication_or_full_text_page",
+      "source_id": "s-487f5774719c",
+      "organization_id": "o-5e2c77f45fbd",
+      "first_recorded": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "official_title": "Zákon z 8. decembra 2026 o ochrane osobných údajov v trestnej oblasti",
+      "english_title": "Act No. 340/2026 Coll. of 8 December 2026 on the Protection of Personal Data in the Criminal Field",
+      "issuing_authority": "National Council of the Slovak Republic",
+      "authority_type": "legislature",
+      "legal_status": "binding_law",
+      "lifecycle": "adopted",
+      "publication_date": "2026-12-19",
+      "summary": "Data protection law for authorities that process personal data to prevent, investigate, detect or prosecute crime or to carry out criminal penalties, transposing Directive (EU) 2016/680. § 17 bars decisions with adverse legal or other significant effects based solely on automated processing, including profiling, unless a special law or binding international treaty allows it with safeguards such as human review, and prohibits profiling that leads to discrimination based on special categories of data. The data protection office can fine an authority up to EUR 2 million for breaching data subject rights, including § 17. The act does not mention artificial intelligence by name.",
+      "current_status": "Approved by the National Council on 8 December 2026 and promulgated in the Collection of Laws on 19 December 2026 as No. 340/2026 Coll. It takes effect on 1 January 2027 (§ 42), alongside the new general Personal Data Protection Act No. 339/2026 Coll.",
+      "source_url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "source_kind": "legislation_portal",
+      "language": "sk",
+      "categories": [
+        "data-privacy",
+        "binding-law"
+      ],
+      "evidence_reference": "2026-12-23: Slov-Lex promulgated text (HTML; informative version): 'Dátum schválenia: 08.12.2026', 'Dátum vyhlásenia: 19.12.2026'; §§ 1, 17, 40-42 and annex read. The PDF, which is the legally binding version, returned 404 at the linked address."
     }
   ],
   "organizations": [
@@ -1037,6 +1096,33 @@
       "error": null,
       "content_type": "text/html",
       "fail_streak": 0
+    },
+    {
+      "id": "s-487f5774719c",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "jurisdiction_ids": [
+        "SVK"
+      ],
+      "source_institutions": [
+        "National Council of the Slovak Republic"
+      ],
+      "instrument_ids": [
+        "i-487f5774719c"
+      ],
+      "categories_reviewed": [
+        "data-privacy",
+        "binding-law"
+      ],
+      "date_reviewed": "2026-12-23",
+      "checked_date": "2026-12-23",
+      "check_method": "GET; official text read",
+      "http_status": 200,
+      "final_url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "sk",
+      "error": null,
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -1152,6 +1238,36 @@
     "last_sweep": "2026-12-19"
   },
   "changes": [
+    {
+      "id": "c-c663bf4255ad",
+      "date": "2026-12-08",
+      "recorded": "2026-12-23",
+      "kind": "world",
+      "type": "adopted",
+      "jurisdiction_id": "SVK",
+      "instrument_id": "i-487f5774719c",
+      "title": "Slovak National Council approves the act on personal data protection in the criminal field",
+      "detail": "Approved by the National Council on 8 December 2026.",
+      "from": null,
+      "to": null,
+      "source_url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "needs_review": false
+    },
+    {
+      "id": "c-5373b433084b",
+      "date": "2026-12-19",
+      "recorded": "2026-12-23",
+      "kind": "world",
+      "type": "published",
+      "jurisdiction_id": "SVK",
+      "instrument_id": "i-487f5774719c",
+      "title": "Act No. 340/2026 Coll. on personal data protection in the criminal field promulgated",
+      "detail": "Promulgated in the Collection of Laws on 19 December 2026.",
+      "from": null,
+      "to": null,
+      "source_url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
+      "needs_review": false
+    },
     {
       "id": "c-cf86e9d49692",
       "date": "2027-01-01",
@@ -1748,14 +1864,6 @@
       "issuing_authority": "National Council of the Slovak Republic",
       "note": "Approved 25 Nov 2026, promulgated 2 Dec 2026 (Slov-Lex). Art. II adds a new § 17(g) to an amended act listing the protection of youth against radicalisation, development of digital competences and the safe use of digital technologies and AI tools by young people; passing mention only, so held as a lead under the scope rule. URL: https://static.slov-lex.sk/static/SK/ZZ/2026/300/vyhlasene_znenie.html",
       "found": "2026-12-12"
-    },
-    {
-      "title": "Zákon z 8. decembra 2026 o ochrane osobných údajov v trestnej oblasti (č. 340/2026 Z. z.)",
-      "english_title": "Act No. 340/2026 Coll. of 8 December 2026 on the protection of personal data in the criminal field",
-      "issuing_authority": "National Council of the Slovak Republic",
-      "url": "https://static.slov-lex.sk/static/SK/ZZ/2026/340/vyhlasene_znenie.html",
-      "note": "Promulgated 19 December 2026 (Slov-Lex 'Dátum vyhlásenia: 19.12.2026'), in force 1 January 2027; transposes the Law Enforcement Directive for competent authorities in the criminal field (previously part of Act No. 18/2018 Coll.), with § 17 on automated individual decision-making. No explicit AI provision; held as a lead alongside the new general data protection act (i-c043714d766c); lead researcher to decide whether to record it under data-privacy.",
-      "found": "2026-12-19"
     }
   ]
 }
