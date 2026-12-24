@@ -10,14 +10,15 @@
     "overview": "Nationally published records appear separately from applicable EU-level records. The landscape, historical relationships and legal applicability remain under document-level review."
   },
   "narrative": {
-    "summary": "The Maldives has no AI law or national AI strategy yet: an AI masterplan announced by the President in 2024, an AI Act planned under the Maldives 2.0 digital programme and a Data Protection Bill before parliament were all pending in October 2026. The Maldives Media and Broadcasting Commission's code of conduct for broadcasters, media personnel and journalists, in force since 15 December 2025, requires AI-generated content to be disclosed and fact-checked. The Prosecutor General's Office published an institutional AI strategy, AI governance framework and binding AI policy in August 2026, which sets risk categories, prohibited uses and a ban on putting case data into public AI tools.",
+    "summary": "The Maldives has no AI law or national AI strategy yet: an AI masterplan announced by the President in 2024 and an AI Act planned under the Maldives 2.0 digital programme are still pending. Two laws gazetted on 23 December 2026 contain rules on automated decisions: the Personal Data Protection Act, which takes effect six months after publication, and the Maldives 2.0 Digital Transformation Act, whose rule against discriminatory automated decisions in state digital services applies from the same date. The Maldives Media and Broadcasting Commission's code of conduct for broadcasters, media personnel and journalists, in force since 15 December 2025, requires AI-generated content to be disclosed and fact-checked. The Prosecutor General's Office published an institutional AI strategy, AI governance framework and binding AI policy in August 2026, which sets risk categories, prohibited uses and a ban on putting case data into public AI tools.",
     "lead_institutions": [
       "Prosecutor General's Office",
       "President's Office",
-      "Maldives Media and Broadcasting Commission"
+      "Maldives Media and Broadcasting Commission",
+      "People's Majlis"
     ],
     "last_deep_review": "2026-10-12",
-    "review_notes": "This review was completed on 12 October 2026 and covers national law, government, ministries and regulators. The AI masterplan, planned AI Act and data protection bill are still awaiting official texts. Not yet verified from the official text: material on the parliament and technology ministry websites."
+    "review_notes": "This review was completed on 12 October 2026 and covers national law, government, ministries and regulators. The AI masterplan and planned AI Act are still awaiting official texts. The two laws gazetted in December 2026 were read in part. Not yet verified from the official text: material on the parliament and technology ministry websites."
   },
   "instruments": [
     {
@@ -246,6 +247,104 @@
       "document_access_type": "original_government_document",
       "source_id": "s-f3283eff6950",
       "evidence_reference": "Government Gazette Vol. 54 Issue 233 (15 December 2025), 16-page PDF from the gazette storage link, saved 2026-11-08 and read with pdftotext: title page, sections 1, 14-17. The Dhivehi text was read by Claude; the English rendering of section 14 is not an official translation."
+    },
+    {
+      "id": "i-5fae34fdd116",
+      "official_title": "ޒާތީ މަޢުލޫމާތު ރައްކާތެރިކުރުމުގެ ޤާނޫނު",
+      "english_title": "Personal Data Protection Act (Law No. 31/2026)",
+      "issuing_authority": "People's Majlis",
+      "authority_type": "legislature",
+      "categories": [
+        "data-privacy",
+        "binding-law"
+      ],
+      "legal_status": "binding_law",
+      "lifecycle": "adopted",
+      "publication_date": "2026-12-23",
+      "current_status": "Passed by the People's Majlis on 14 December 2026; ratified by the President and published in the Government Gazette (Volume 55, Issue 202) on 23 December 2026. Not yet in force: under section 102 it takes effect six months after its publication in the Gazette, which gives 23 June 2027.",
+      "summary": "First general personal data protection law of the Maldives. It sets rules for controllers and processors that handle personal data, including state bodies, gives individuals rights over their data, establishes a Privacy Commissioner who can take administrative action including fines, and regulates cross-border transfers and data breaches. Section 48 covers decisions based on automated processing without meaningful human involvement that have legal or similarly significant effects: they are allowed only on listed grounds, and the controller must protect the person's rights and interests. Automated processing and profiling are defined in sections 14 and 15.",
+      "ai_governance_relevance": "General data protection law with explicit rules on automated decision-making and profiling; it also governs personal data used in AI systems.",
+      "source_url": "https://gazette.gov.mv/gazette/7626",
+      "official_pdf_url": "https://storage.googleapis.com/gazette.gov.mv/docs/gazette/7874.pdf",
+      "official_webpage_url": "https://gazette.gov.mv/gazette/7626",
+      "sectors": [],
+      "source_kind": "official_document",
+      "supersedes": [],
+      "organization_id": "o-2d0abb1ece76",
+      "publisher_name": "People's Majlis",
+      "jurisdiction_id": "MDV",
+      "government_level": "national",
+      "subnational_unit": null,
+      "category": "data-privacy",
+      "subcategory": null,
+      "effective_date": "2027-06-23",
+      "last_amended_date": null,
+      "scope": "Controllers and processors of personal data, public and private, in the Maldives (national), and certain controllers and processors abroad",
+      "technology_scope": [
+        "automated decision-making"
+      ],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "metadata_gaps": [],
+      "language": "dv",
+      "verification_date": "2026-12-24",
+      "first_recorded": "2026-12-24",
+      "last_changed": null,
+      "verification_level": "reviewed_primary_metadata",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "source_id": "s-b85e21c275d8",
+      "evidence_reference": "Government Gazette page for Vol. 55 Issue 202 and its 109-page Dhivehi PDF, opened 2026-12-24. Read in part: cover and ratification notice, table of contents, sections 1-3 (part), 14-16, 48, 97 (part), 102 and part of the definitions in 103, viewed as page images; the rest was only searched by keyword. The effective date is computed from section 102 and the gazette date. The English title and descriptions are not an official translation."
+    },
+    {
+      "id": "i-510cf44c6c17",
+      "official_title": "މޯލްޑިވްސް 2.0 ޑިޖިޓަލް ޓްރާންސްފޮމޭޝަންގެ ޤާނޫނު",
+      "english_title": "Maldives 2.0 Digital Transformation Act (Law No. 29/2026)",
+      "issuing_authority": "People's Majlis",
+      "authority_type": "legislature",
+      "categories": [
+        "public-sector",
+        "binding-law"
+      ],
+      "legal_status": "binding_law",
+      "lifecycle": "adopted",
+      "publication_date": "2026-12-23",
+      "current_status": "Passed by the People's Majlis on 14 December 2026; ratified by the President and published in the Government Gazette (Volume 55, Issue 200) on 23 December 2026. Under section 45, chapters 1, 2, 3 and 7 apply from publication; chapters 4, 5 and 6, including the rule on automated decisions in section 23, apply six months later, which gives 23 June 2027 (the effective date shown here).",
+      "summary": "Law on the digital transformation of the state under the Maldives 2.0 programme. It covers the Maldives Digital Service, state digital services, interoperability between state systems, state data classification and a sovereign cloud. Under section 23, state bodies that provide digital services must ensure that decisions based on automated processing do not produce discriminatory results, and regulations under the Act must set out how the algorithms used are tested for discrimination. Section 46 defines 'algorithm' and 'automated processing'.",
+      "ai_governance_relevance": "General digital government law recorded for its explicit rule on algorithmic discrimination in state digital services.",
+      "source_url": "https://gazette.gov.mv/gazette/7624",
+      "official_pdf_url": "https://storage.googleapis.com/gazette.gov.mv/docs/gazette/7872.pdf",
+      "official_webpage_url": "https://gazette.gov.mv/gazette/7624",
+      "sectors": [],
+      "source_kind": "official_document",
+      "supersedes": [],
+      "organization_id": "o-2d0abb1ece76",
+      "publisher_name": "People's Majlis",
+      "jurisdiction_id": "MDV",
+      "government_level": "national",
+      "subnational_unit": null,
+      "category": "public-sector",
+      "subcategory": null,
+      "effective_date": "2027-06-23",
+      "last_amended_date": null,
+      "scope": "State bodies of the Maldives (national)",
+      "technology_scope": [
+        "automated decision-making"
+      ],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "metadata_gaps": [],
+      "language": "dv",
+      "verification_date": "2026-12-24",
+      "first_recorded": "2026-12-24",
+      "last_changed": null,
+      "verification_level": "reviewed_primary_metadata",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "source_id": "s-d155a4aea39f",
+      "evidence_reference": "Government Gazette page for Vol. 55 Issue 200 and its 67-page Dhivehi PDF, opened 2026-12-24. Read in part: cover and ratification notice, table of contents, sections 23, 45 and part of the definitions in 46, viewed as page images; the rest was only searched by keyword (no term for artificial intelligence found). The effective date is computed from section 45 and the gazette date. The English title and descriptions are not an official translation."
     }
   ],
   "organizations": [
@@ -267,6 +366,16 @@
       "ai_governance_role": "Statutory media regulator under the Maldives Media and Broadcasting Regulation Act (Law No. 16/2025); issued the Code of Conduct for Broadcasters, Media Personnel and Journalists (December 2025), which sets rules for content produced using AI.",
       "source_url": "https://gazette.gov.mv/gazette/7401",
       "authority_type": "regulator",
+      "government_level": "national"
+    },
+    {
+      "id": "o-2d0abb1ece76",
+      "jurisdiction_id": "MDV",
+      "name": "People's Majlis",
+      "publisher_name_verified": true,
+      "ai_governance_role": "Parliament of the Maldives; passed the Personal Data Protection Act (Law No. 31/2026) and the Maldives 2.0 Digital Transformation Act (Law No. 29/2026), both of which contain rules on automated processing.",
+      "source_url": "https://gazette.gov.mv/gazette/7626",
+      "authority_type": "legislature",
       "government_level": "national"
     }
   ],
@@ -388,6 +497,62 @@
       "error": null,
       "content_type": null,
       "fail_streak": 0
+    },
+    {
+      "id": "s-b85e21c275d8",
+      "url": "https://gazette.gov.mv/gazette/7626",
+      "jurisdiction_ids": [
+        "MDV"
+      ],
+      "source_institutions": [
+        "People's Majlis"
+      ],
+      "instrument_ids": [
+        "i-5fae34fdd116"
+      ],
+      "categories_reviewed": [
+        "data-privacy",
+        "binding-law"
+      ],
+      "date_reviewed": "2026-12-24",
+      "checked_date": "2026-12-24",
+      "check_method": "GET; browser headers",
+      "http_status": 200,
+      "final_url": "https://gazette.gov.mv/gazette/7626",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "dv",
+      "error": null,
+      "content_type": "text/html",
+      "fail_streak": 0
+    },
+    {
+      "id": "s-d155a4aea39f",
+      "url": "https://gazette.gov.mv/gazette/7624",
+      "jurisdiction_ids": [
+        "MDV"
+      ],
+      "source_institutions": [
+        "People's Majlis"
+      ],
+      "instrument_ids": [
+        "i-510cf44c6c17"
+      ],
+      "categories_reviewed": [
+        "public-sector",
+        "binding-law"
+      ],
+      "date_reviewed": "2026-12-24",
+      "checked_date": "2026-12-24",
+      "check_method": "GET; browser headers",
+      "http_status": 200,
+      "final_url": "https://gazette.gov.mv/gazette/7624",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "dv",
+      "error": null,
+      "content_type": "text/html",
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -408,6 +573,7 @@
     ],
     "categories_with_findings": [
       "binding-law",
+      "data-privacy",
       "ethics",
       "generative-ai",
       "government-governance",
@@ -420,7 +586,6 @@
     ],
     "categories_where_no_material_was_found": [
       "cyber-security",
-      "data-privacy",
       "standards",
       "sandbox",
       "index-readiness",
@@ -465,7 +630,7 @@
       "gazette.gov.mv announcement search 'artificial' (2026-12-17)",
       "Maldives artificial intelligence December 2026 policy"
     ],
-    "last_sweep": "2026-12-17",
+    "last_sweep": "2026-12-24",
     "review_date": "2026-10-12",
     "passes": {
       "institutions": "COMPLETE",
@@ -483,10 +648,10 @@
       "regional_inheritance": "COMPLETE",
       "gap_check": "COMPLETE"
     },
-    "no_material_found_note": "The Maldives' official gazette, the President's Office, digital government sites, ministries and regulators were searched in Dhivehi and English. The Prosecutor General's Office AI strategy, framework and policy were found; the Media and Broadcasting Commission's December 2025 code of conduct sets binding rules for AI-generated media content; there is no AI law and no data protection law yet, and no material was found for cybersecurity, standards, sandboxes, indices, drafts, international instruments or older publications (the pending data protection bill and an announced AI masterplan are still awaiting official texts). The data protection bill and the AI masterplan remain to be checked.",
+    "no_material_found_note": "The Maldives' official gazette, the President's Office, digital government sites, ministries and regulators were searched in Dhivehi and English. There is no AI law, and no material was found for cybersecurity, standards, sandboxes, indices, drafts, international instruments or older publications. An announced AI masterplan and a planned AI Act are still awaiting official texts.",
     "discovery_result_count": 11,
     "focused_result_count": 10,
-    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. majlis.gov.mv 403; Ministry of Homeland Security and Technology site and gov.mv portal refused by the proxy. Gazette titles searched in Dhivehi and English. PGO documents dated August 2026 only. Not a party to Convention 108. Units covered: Law: Official Gazette (gazette.gov.mv) title search in Dhivehi and English: no AI law, no AI provisions found; no personal data protection act gazetted (Data Protection Bill pending in the Majlis, held as lead). Media and Broadcasting Commission regulation 87-R/2026 checked: no AI provisions. majlis.gov.mv blocked (HTTP 403).; Government: President's Office (AI masterplan announcement Oct 2024, no document -> lead; PGO 2.0 launch); Maldives 2.0 site digital.gov.mv (pillars and milestone charts; only an 'AI Act Adopted' milestone -> lead); Maldives Digital Service (mds.gov.mv): no AI policy or standard published. Ministry of Homeland Security and Technology and NCIT/gov.mv portal unreachable via proxy.; Ministries: Prosecutor General's Office: AI strategy, framework and policy (3 records). Education (moe.gov.mv), Attorney General's Office (agoffice.gov.mv) and Health (health.gov.mv) home pages checked and web searches run: no AI documents found. Finance, defence, labour: general web searches only, nothing found.; Regulators: Maldives Monetary Authority (mma.gov.mv): no AI guidance found. Communications Authority (cam.gov.mv), National Cyber Security Agency (hub.ncsa.gov.mv) and Capital Market Development Authority (cmda.gov.mv) home pages checked: no AI-specific documents found. No data protection authority yet (Privacy Commissioner proposed in pending bill). CRA site unreachable.. Not reached: People's Majlis website (HTTP 403); Ministry of Homeland Security and Technology website (proxy connect rejected); gov.mv central portal (proxy connect rejected). Could not verify: People's Majlis bill page for the Data Protection Bill (403); Whether the 2024 AI masterplan has been drafted or published (Ministry of Homeland Security and Technology site unreachable). binding-law, cyber-security, data-privacy, transparency, standards, sandbox, index-readiness, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The parliament and technology ministry websites could not be reached, and the AI masterplan, planned AI Act and data protection bill are listed as leads.\nWording note 2026-10-19 (coverage_audit.no_material_found_note): Parliament's website and the technology ministry and central government portals were unavailable, so the data\nUpdate 2026-11-08: Media and Broadcasting Commission code of conduct (Gazette Vol. 54 Issue 233, 15 Dec 2025) added from the gazette PDF; the Dhivehi text was read by Claude, not an official translation. binding-law and transparency now have findings.\nSweep 2026-11-12 (change check): gazette.gov.mv search 'artificial intelligence' (0 items, read via WebFetch; curl gets a script-only page); majlis.gov.mv HTTP 403; psmnews.mv 403. No new AI instrument since 29 Oct 2026.\nSweep 2026-11-19 (change check): gazette.gov.mv gazette search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items; digital.gov.mv homepage read (no new AI document). majlis.gov.mv 403; presidency.gov.mv/Press 500. Searches found the Prosecutor General's 5 Nov 2026 London speech and older items on the planned AI bill and Data Protection Bill; no new bill text or gazetted law. No changes recorded.\nSweep 2026-11-26 (change check): gazette.gov.mv search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items; digital.gov.mv homepage read (no AI document). majlis.gov.mv not retried. Search found only the Prosecutor General's 5 Nov 2026 London speech and older items; no bill text or gazetted AI law. No changes recorded. Dhivehi web search not repeated (the gazette search in Dhivehi covered it).\nWeekly change check 2026-12-03: gazette.gov.mv search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items (WebFetch). pgoffice.gov.mv homepage read (news to 2 Dec 2026 on prosecutions; only the existing PGO 2.0 AI banner). digital.gov.mv and mmbc.gov.mv homepages: no AI item. majlis.gov.mv bills page 403. Searches found no report that the AI bill was submitted or the Personal Data Protection Bill passed (a third-party report says no committee report or final vote by 15 Nov 2026). No changes recorded.\n2026-12-10 sweep: gazette.gov.mv announcement search for 'artificial intelligence' returned 0 items (WebFetch). pgoffice.gov.mv homepage read (news and gallery to 6 Dec 2026 on prosecutions and a juvenile justice forum; no new AI document). digital.gov.mv and mmbc.gov.mv homepages: no AI item. majlis.gov.mv bills page 403; presidency.gov.mv/Press 404; psmnews.mv 403 to WebFetch. Searches (English) found no report that the AI bill was submitted or that the Personal Data Protection Bill passed or was ratified (latest reports still at committee stage). No changes recorded.\n2026-12-17 sweep: pgoffice.gov.mv PGO 2.0 page read: the three published instruments still Version 1.0, August 2026; status table now shows Usage Guides partially approved, AI Tool Register endorsed, controlled forms partially approved, standards alignment to be issued. New link on the page to 'The First Hundred Days' report (PGO-RPT-AI-001, V1.0, November 2026) read in full: core instruments in force from 11 August 2026 (effective_date of framework and policy refined from 2026-08; applied events added); a Direction on AI-use disclosure by investigating authorities issued on Day 85, text not published (lead). digital.gov.mv homepage: no AI item. gazette.gov.mv search 'artificial': only 2024 artificial-turf tenders. Search (English) found no report that the announced AI bill was submitted to the Majlis. majlis.gov.mv not retried."
+    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. majlis.gov.mv 403; Ministry of Homeland Security and Technology site and gov.mv portal refused by the proxy. Gazette titles searched in Dhivehi and English. PGO documents dated August 2026 only. Not a party to Convention 108. Units covered: Law: Official Gazette (gazette.gov.mv) title search in Dhivehi and English: no AI law, no AI provisions found; no personal data protection act gazetted (Data Protection Bill pending in the Majlis, held as lead). Media and Broadcasting Commission regulation 87-R/2026 checked: no AI provisions. majlis.gov.mv blocked (HTTP 403).; Government: President's Office (AI masterplan announcement Oct 2024, no document -> lead; PGO 2.0 launch); Maldives 2.0 site digital.gov.mv (pillars and milestone charts; only an 'AI Act Adopted' milestone -> lead); Maldives Digital Service (mds.gov.mv): no AI policy or standard published. Ministry of Homeland Security and Technology and NCIT/gov.mv portal unreachable via proxy.; Ministries: Prosecutor General's Office: AI strategy, framework and policy (3 records). Education (moe.gov.mv), Attorney General's Office (agoffice.gov.mv) and Health (health.gov.mv) home pages checked and web searches run: no AI documents found. Finance, defence, labour: general web searches only, nothing found.; Regulators: Maldives Monetary Authority (mma.gov.mv): no AI guidance found. Communications Authority (cam.gov.mv), National Cyber Security Agency (hub.ncsa.gov.mv) and Capital Market Development Authority (cmda.gov.mv) home pages checked: no AI-specific documents found. No data protection authority yet (Privacy Commissioner proposed in pending bill). CRA site unreachable.. Not reached: People's Majlis website (HTTP 403); Ministry of Homeland Security and Technology website (proxy connect rejected); gov.mv central portal (proxy connect rejected). Could not verify: People's Majlis bill page for the Data Protection Bill (403); Whether the 2024 AI masterplan has been drafted or published (Ministry of Homeland Security and Technology site unreachable). binding-law, cyber-security, data-privacy, transparency, standards, sandbox, index-readiness, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The parliament and technology ministry websites could not be reached, and the AI masterplan, planned AI Act and data protection bill are listed as leads.\nWording note 2026-10-19 (coverage_audit.no_material_found_note): Parliament's website and the technology ministry and central government portals were unavailable, so the data\nUpdate 2026-11-08: Media and Broadcasting Commission code of conduct (Gazette Vol. 54 Issue 233, 15 Dec 2025) added from the gazette PDF; the Dhivehi text was read by Claude, not an official translation. binding-law and transparency now have findings.\nSweep 2026-11-12 (change check): gazette.gov.mv search 'artificial intelligence' (0 items, read via WebFetch; curl gets a script-only page); majlis.gov.mv HTTP 403; psmnews.mv 403. No new AI instrument since 29 Oct 2026.\nSweep 2026-11-19 (change check): gazette.gov.mv gazette search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items; digital.gov.mv homepage read (no new AI document). majlis.gov.mv 403; presidency.gov.mv/Press 500. Searches found the Prosecutor General's 5 Nov 2026 London speech and older items on the planned AI bill and Data Protection Bill; no new bill text or gazetted law. No changes recorded.\nSweep 2026-11-26 (change check): gazette.gov.mv search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items; digital.gov.mv homepage read (no AI document). majlis.gov.mv not retried. Search found only the Prosecutor General's 5 Nov 2026 London speech and older items; no bill text or gazetted AI law. No changes recorded. Dhivehi web search not repeated (the gazette search in Dhivehi covered it).\nWeekly change check 2026-12-03: gazette.gov.mv search for 'Artificial Intelligence' and Dhivehi 'artificial' returned 0 items (WebFetch). pgoffice.gov.mv homepage read (news to 2 Dec 2026 on prosecutions; only the existing PGO 2.0 AI banner). digital.gov.mv and mmbc.gov.mv homepages: no AI item. majlis.gov.mv bills page 403. Searches found no report that the AI bill was submitted or the Personal Data Protection Bill passed (a third-party report says no committee report or final vote by 15 Nov 2026). No changes recorded.\n2026-12-10 sweep: gazette.gov.mv announcement search for 'artificial intelligence' returned 0 items (WebFetch). pgoffice.gov.mv homepage read (news and gallery to 6 Dec 2026 on prosecutions and a juvenile justice forum; no new AI document). digital.gov.mv and mmbc.gov.mv homepages: no AI item. majlis.gov.mv bills page 403; presidency.gov.mv/Press 404; psmnews.mv 403 to WebFetch. Searches (English) found no report that the AI bill was submitted or that the Personal Data Protection Bill passed or was ratified (latest reports still at committee stage). No changes recorded.\n2026-12-17 sweep: pgoffice.gov.mv PGO 2.0 page read: the three published instruments still Version 1.0, August 2026; status table now shows Usage Guides partially approved, AI Tool Register endorsed, controlled forms partially approved, standards alignment to be issued. New link on the page to 'The First Hundred Days' report (PGO-RPT-AI-001, V1.0, November 2026) read in full: core instruments in force from 11 August 2026 (effective_date of framework and policy refined from 2026-08; applied events added); a Direction on AI-use disclosure by investigating authorities issued on Day 85, text not published (lead). digital.gov.mv homepage: no AI item. gazette.gov.mv search 'artificial': only 2024 artificial-turf tenders. Search (English) found no report that the announced AI bill was submitted to the Majlis. majlis.gov.mv not retried.\n2026-12-24 sweep: gazette.gov.mv/gazette listing pages 1-2 read (issues 186-205, 11-23 Dec 2026) and all 20 PDFs keyword-searched (Dhivehi and English AI, automated, algorithm, profiling, deepfake terms). Records added: Law 31/2026 (Personal Data Protection, i-5fae34fdd116) and Law 29/2026 (Digital Transformation, i-510cf44c6c17); the two data protection bill leads were removed because the Act is now a record. Law 30/2026 (Digital Identity) and Law 34/2026 (protection of name and honour): no AI or deepfake term matched, not read. Regulation 107-R/2026 (Stock Exchange, 17 Dec): only an 'automated trading system' as exchange infrastructure, not recorded. pgoffice.gov.mv PGO 2.0 page and homepage, digital.gov.mv, mmbc.gov.mv and mma.gov.mv: no new AI item. majlis.gov.mv 403; presidency.gov.mv/Press 500; ncit.gov.mv script shell. Searches (English, Dhivehi) found no AI bill submitted."
   },
   "changes": [
     {
@@ -694,17 +859,10 @@
       "found": "2026-10-12"
     },
     {
-      "title": "Data Protection Bill / Personal Data Protection Bill (People's Majlis, 2026)",
-      "english_title": "Personal Data Protection Bill",
-      "issuing_authority": "Government of Maldives (submitted to the People's Majlis)",
-      "note": "Government bill reportedly accepted at first reading in June 2026 and referred to the Majlis Committee on Information and Communication Technology; would create a Privacy Commissioner. majlis.gov.mv returned HTTP 403, so the bill text was not read; not found in the Gazette as an enacted law on 2026-10-12. The Maldives 2.0 Pillar 4 milestones chart (https://digital.gov.mv/milestones/p4.pdf) lists 'PDPA Adopted'. Record as binding-law/data-privacy once enacted and gazetted. 2026-11-07: MV+ (12 May 2026, https://www.plus.mv/?p=164359) reports the Personal Data Protection Bill was submitted on 11 May 2026 by West Henveiru MP Ali Ibrahim, before the June 2026 first-reading approval. No mention of AI or automated decision-making. No sign of enactment found (search on 2026-11-05). Official bill text on majlis.gov.mv still unread. Re-checked 2026-11-12: no report of passage found. 3 Dec 2026: no report of a committee report, final vote or gazetted Act found; Majlis bills page still not reachable.",
-      "found": "2026-10-12"
-    },
-    {
       "title": "Artificial Intelligence Act (planned under Maldives 2.0)",
       "english_title": "AI Act (planned)",
       "issuing_authority": "Maldives Digital Service / Government of Maldives",
-      "note": "The official Maldives 2.0 Pillar 4 (Modern Legal Framework and Governance) major-milestones chart at https://digital.gov.mv/milestones/p4.pdf shows an 'AI Act Adopted' milestone (2026-2027 timeline). No bill text found; the chart has no AI policy content beyond the milestone and gives no publication date, so it is not recorded as a strategy instrument. 2026-11-07: Atoll Times (https://atolltimes.mv/post/news/15637): President Muizzu announced at a press conference on 20 April 2026 that a bill creating a legal framework for regulating AI would go to the Majlis 'in the near future'. No evidence of submission found; check the majlis.gov.mv bill list. Re-checked 2026-11-12: no report of the AI bill being submitted; Gazette search for 'artificial intelligence' returns no items; majlis.gov.mv still refuses automated access. Related Maldives 2.0 Digital Transformation Bill (first reading June 2026, MV+ https://www.plus.mv/?p=166037) creates the Maldives Digital Service and data-exchange rules but is not reported to mention AI.",
+      "note": "The official Maldives 2.0 Pillar 4 (Modern Legal Framework and Governance) major-milestones chart at https://digital.gov.mv/milestones/p4.pdf shows an 'AI Act Adopted' milestone (2026-2027 timeline). No bill text found; the chart has no AI policy content beyond the milestone and gives no publication date, so it is not recorded as a strategy instrument. 2026-11-07: Atoll Times (https://atolltimes.mv/post/news/15637): President Muizzu announced at a press conference on 20 April 2026 that a bill creating a legal framework for regulating AI would go to the Majlis 'in the near future'. No evidence of submission found; check the majlis.gov.mv bill list. Re-checked 2026-11-12: no report of the AI bill being submitted; Gazette search for 'artificial intelligence' returns no items; majlis.gov.mv still refuses automated access. Related Maldives 2.0 Digital Transformation Bill (first reading June 2026, MV+ https://www.plus.mv/?p=166037) creates the Maldives Digital Service and data-exchange rules but is not reported to mention AI. Update 2026-12-24: the Maldives 2.0 Digital Transformation Act (Law No. 29/2026) was gazetted on 23 December 2026 and is now a record; no separate AI Act is among the laws gazetted from 21 to 23 December 2026 (Nos. 21/2026 to 34/2026).",
       "found": "2026-10-12"
     },
     {
@@ -713,12 +871,6 @@
       "issuing_authority": "Maldives Innovation and Digital Company (MINDCo) with Bank of Maldives",
       "note": "Launched May 2026 under Maldives 2.0; the President's foreword to the PGO strategy says it aims to implement 25 AI use cases across the public sector by end of July 2028. No founding or governance document found on an official government site.",
       "found": "2026-10-12"
-    },
-    {
-      "title": "Data Protection Bill (People's Majlis, 2026) - status update",
-      "url": "https://en.mmtv.mv/10387",
-      "note": "Update to existing lead: state broadcaster PSM/MMTV (22 June 2026) reports the Majlis approved the bill at first reading (66 votes) and sent it to the ICT Committee; would create a Privacy Commissioner. Not yet passed; no AI provisions reported. Official bill text on majlis.gov.mv not checked.",
-      "found": "2026-10-22"
     },
     {
       "title": "Maldives Artificial Intelligence Readiness Assessment Report",
