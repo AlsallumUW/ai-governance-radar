@@ -68,7 +68,7 @@
       ],
       "source_kind": "consultation_portal",
       "evidence_reference": "curl (browser user agent, --max-time 60) and WebFetch both returned HTTP 502 from the Diálogo 2.0 consultation portal on 2026-10-12. Title, consultation period (1-11 August 2025) and URL confirmed from the adopted strategy's own account of its preparation (Registro Oficial Suplemento No. 206, 19 January 2026, section 3 'Mesas de socialización del documento preliminar'). Status note: The consultation page returned HTTP 502 on 2026-10-12, so the draft text itself could not be read. Link note: As of 18 October 2026 (checked with curl with a browser user agent from a connection in Saudi Arabia and a desktop browser) the consultation portal cannot be reached; no other official copy was found.",
-      "link_status": "inaccessible",
+      "link_status": "broken",
       "document_access_type": "official_publication_or_full_text_page",
       "source_id": "s-4834abd26d8c",
       "organization_id": "o-590896e386ef",
@@ -738,16 +738,16 @@
         "historical"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
-      "http_status": 502,
+      "http_status": 404,
       "final_url": "https://aportecivico.gobiernoelectronico.gob.ec/legislation/processes/78/draft_versions/99",
-      "link_status": "inaccessible",
+      "link_status": "broken",
       "page_title": null,
       "document_language": "es",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 404: Not Found",
       "content_type": null,
-      "fail_streak": 2
+      "fail_streak": 0
     },
     {
       "id": "s-9cb6950b2c99",
@@ -768,7 +768,7 @@
         "risk-assurance"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://www.telecomunicaciones.gob.ec/wp-content/uploads/2026/02/Registro_Oficial_Ano_l_Primer_Suplemento_No_206_del_19_de_enero_de_2026.pdf",
@@ -795,7 +795,7 @@
         "government-governance"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://www.telecomunicaciones.gob.ec/wp-content/uploads/2023/12/mintel-mintel-2023-0019-1-1.pdf",
@@ -823,7 +823,7 @@
         "binding-law"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://www.telecomunicaciones.gob.ec/wp-content/uploads/2021/06/Ley-Organica-de-Datos-Personales.pdf",
@@ -850,7 +850,7 @@
         "standards"
       ],
       "date_reviewed": "2026-11-17",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiODE3Nzc4YTktOGViMy00MTYxLThmYTUtMmQ0MGRhYTk2OWM2LnBkZiJ9",
@@ -878,7 +878,7 @@
         "risk-assurance"
       ],
       "date_reviewed": "2026-11-17",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzMwYmFmZGItMjEzOS00Y2UxLWFkZmItOGJkNWQ0MjhjZGE0LnBkZiJ9",
@@ -908,7 +908,7 @@
         "data-privacy"
       ],
       "date_reviewed": "2026-11-29",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNjZmMWY0MTEtZmI5ZS00NGU0LWJlYWYtNjUwMDZiZGZiM2VhLnBkZiJ9",
@@ -938,7 +938,7 @@
         "transparency"
       ],
       "date_reviewed": "2026-12-01",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://www.spdp.gob.ec/resoluciones/",
@@ -968,7 +968,7 @@
         "data-privacy"
       ],
       "date_reviewed": "2026-12-01",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZTkwMGZmM2ItMmEyMy00MjI1LTllMTItNjUzOTZkZDFlOTA3LnBkZiJ9",
@@ -998,7 +998,7 @@
         "transparency"
       ],
       "date_reviewed": "2026-12-22",
-      "checked_date": "2026-12-22",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 200,
       "final_url": "https://www.spdp.gob.ec/resoluciones/",
@@ -1117,6 +1117,21 @@
     "last_sweep": "2026-12-22"
   },
   "changes": [
+    {
+      "id": "c-6074944c04a8",
+      "date": "2026-12-28",
+      "recorded": "2026-12-28",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "ECU",
+      "instrument_id": "i-77f277979193",
+      "title": "Proposed Strategy for Promoting the Development and Ethical and Responsible Use of Artificial Intelligence in Ecuador (public consultation draft)",
+      "detail": "Official link no longer reachable.",
+      "from": "inaccessible",
+      "to": "broken",
+      "source_url": "https://aportecivico.gobiernoelectronico.gob.ec/legislation/processes/78/draft_versions/99",
+      "needs_review": false
+    },
     {
       "id": "c-546adabb93b9",
       "date": "2026-12-22",
