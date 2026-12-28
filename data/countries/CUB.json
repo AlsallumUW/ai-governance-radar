@@ -65,7 +65,7 @@
       ],
       "source_kind": "official_document",
       "evidence_reference": "local-retry-2026-10-18: official Gaceta Oficial PDF (GOC-2022-O90, 18 pages) opened via curl with HTTP 200 and read; title, issuer, adoption date (14 May 2022), publication (Edición Ordinaria No. 90, 25 August 2022, GOC-2022-832-O90), Article 23.2 on objection to automated processing, Disposición Final Primera (Ministry of Justice oversight) and Quinta (entry into force 180 days after publication) checked against the official text. Earlier record (2026-10-12) relied on a ministry search snippet. Published in: Ministry of Justice (Gaceta Oficial de la República de Cuba).",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "document_access_type": "original_government_document",
       "source_id": "s-3babb37eaa0b",
       "organization_id": "o-b9817ec531d9",
@@ -119,7 +119,7 @@
       "metadata_gaps": [],
       "source_kind": "official_document",
       "evidence_reference": "Desktop browser pane, 2026-11-17: Gaceta Oficial issue page No. 94 Ordinaria (Fecha 09/11/2026; Ley 182 de 2025, GOC-2026-638-O94) and the issue PDF read: pp. 3919-3920 Article 8(c) and Article 10.3 (Comité de Ética para la Inteligencia Artificial, members designated by the ministro de Comunicaciones); p. 3942 Disposición Final Cuarta (entra en vigor a los sesenta días posteriores a su publicación) and 'DADA ... a los 18 días del mes de diciembre de 2025'. Decree 154/2026 not checked for AI provisions.",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "document_access_type": "original_government_document",
       "source_id": "s-0a198c0d82e1",
       "organization_id": "o-b9817ec531d9",
@@ -157,16 +157,16 @@
         "binding-law"
       ],
       "date_reviewed": "2026-10-18",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 403,
       "final_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o90_0.pdf",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "page_title": "Gaceta Oficial No. 90 Ordinaria de 25 de agosto de 2022",
       "document_language": "es",
       "error": "HTTP Error 403: Forbidden",
       "content_type": "application/pdf",
-      "fail_streak": 1
+      "fail_streak": 2
     },
     {
       "id": "s-0a198c0d82e1",
@@ -186,16 +186,16 @@
         "government-governance"
       ],
       "date_reviewed": "2026-11-17",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": 403,
       "final_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o94.pdf",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "page_title": null,
       "document_language": "es",
       "error": "HTTP Error 403: Forbidden",
       "content_type": "application/pdf",
-      "fail_streak": 1
+      "fail_streak": 2
     }
   ],
   "regional_applicability": [],
@@ -299,6 +299,36 @@
     "last_sweep": "2026-12-22"
   },
   "changes": [
+    {
+      "id": "c-c3dac5dbf422",
+      "date": "2026-12-28",
+      "recorded": "2026-12-28",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "CUB",
+      "instrument_id": "i-8b6cc0439a77",
+      "title": "Law No. 149 on Personal Data Protection",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "inaccessible",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o90_0.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-acaa28433c8c",
+      "date": "2026-12-28",
+      "recorded": "2026-12-28",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "CUB",
+      "instrument_id": "i-9196e100a8fd",
+      "title": "Law No. 182/2025, General Law on Science, Technology and Innovation",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "inaccessible",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o94.pdf",
+      "needs_review": false
+    },
     {
       "id": "c-6d4411994f9b",
       "date": "2026-11-18",

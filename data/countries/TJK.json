@@ -68,7 +68,7 @@
       "first_recorded": "2026-10-12",
       "last_changed": null,
       "verification_level": "reviewed_primary_metadata",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "document_access_type": "original_government_document",
       "source_id": "s-a8ed9322cd9f",
       "evidence_reference": "curl (browser user agent, --max-time 60): official PDF on the Government's unified e-government portal (egov.tj) downloaded (HTTP 200, application/pdf, 6 landscape pages) and read with pdftotext; annex header 'Приложение 1 к постановлению Правительства Республики Таджикистан от 30 сентября 2022 года, №483' and '(в редакции пост. Правительства РТ от 31.01.2025 №83)' read in the text. The Tajik-language version listed on the Communications Service site (cs.gov.tj/wp-content/uploads/2026/06/strategijai-zehni-suni.pdf) failed via curl (connection reset) and WebFetch (HTTP 503). local-retry-2026-10-18: official PDF re-fetched via curl (HTTP 200, application/pdf); link confirmed reachable. Tajik-language version on cs.gov.tj still not reachable (connection timeout). 2026-12-10: Tajik-language PDF on cs.gov.tj (wp-content/uploads/2026/06/strategijai-zehni-suni.pdf, 36 pages) downloaded and read with pdftotext: Annex 1 to Resolution No. 483 of 30 September 2022, paragraphs 1-129, plus the heading of Annex 2 (action plan, first stage 2023-2025, 'see annex')."
@@ -106,16 +106,16 @@
         "standards"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": null,
       "final_url": "https://egov.tj/uploads/2025/9/25/db29ff250e97ee01de3339e6bf2423e6_original.144805.pdf",
-      "link_status": "reachable",
+      "link_status": "inaccessible",
       "page_title": null,
       "document_language": "ru",
       "error": "URLError: <urlopen error timed out>",
       "content_type": "application/pdf",
-      "fail_streak": 1
+      "fail_streak": 2
     }
   ],
   "regional_applicability": [],
@@ -235,6 +235,21 @@
     "last_sweep": "2026-12-24"
   },
   "changes": [
+    {
+      "id": "c-468ec8b77732",
+      "date": "2026-12-28",
+      "recorded": "2026-12-28",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "TJK",
+      "instrument_id": "i-92ea9f93956e",
+      "title": "Strategy for the Development of Artificial Intelligence in the Republic of Tajikistan for the Period up to 2040",
+      "detail": "Official link no longer reachable.",
+      "from": "reachable",
+      "to": "inaccessible",
+      "source_url": "https://egov.tj/uploads/2025/9/25/db29ff250e97ee01de3339e6bf2423e6_original.144805.pdf",
+      "needs_review": false
+    },
     {
       "id": "c-7c0539426e46",
       "date": "2026-10-12",

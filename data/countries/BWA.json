@@ -68,7 +68,7 @@
       "first_recorded": "2026-10-12",
       "last_changed": null,
       "verification_level": "reviewed_primary_metadata",
-      "link_status": "broken",
+      "link_status": "inaccessible",
       "document_access_type": "original_government_document",
       "source_id": "s-5f1346143f3b",
       "evidence_reference": "curl (browser user agent, --max-time 60): Act PDF (46-page scanned Bulletin copy) read page images (arrangement of sections, long title, date of assent 24.10.2024, s.49 on p.23); consolidated HTML text on the e-Laws principal-legislation page read in full for ss.2 ('profiling'), 49 and 65; commencement confirmed from S.I. No. 4 of 2025 (Data Protection Act (Date of Commencement) Order, 2025) PDF. local-retry-2026-10-18: official Act PDF re-fetched via curl (HTTP 200, 46 pages, scanned) and e-Laws consolidated Data Protection page re-fetched (HTTP 200); link confirmed reachable, fields unchanged."
@@ -106,16 +106,16 @@
         "transparency"
       ],
       "date_reviewed": "2026-10-12",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-28",
       "check_method": "GET; browser headers; first 1 KiB; 25-second timeout",
       "http_status": null,
       "final_url": "https://e-laws.botswanalaws.com/PDF/Bulletin/Botswana2024pdf/018.pdf",
-      "link_status": "broken",
+      "link_status": "inaccessible",
       "page_title": null,
       "document_language": "en",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
       "content_type": "application/pdf",
-      "fail_streak": 1
+      "fail_streak": 2
     }
   ],
   "regional_applicability": [],
@@ -223,6 +223,21 @@
     "last_sweep": "2026-12-27"
   },
   "changes": [
+    {
+      "id": "c-dc462c7437ca",
+      "date": "2026-12-28",
+      "recorded": "2026-12-28",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "BWA",
+      "instrument_id": "i-75555aae26c1",
+      "title": "Data Protection Act, 2024",
+      "detail": "Official link no longer reachable.",
+      "from": "broken",
+      "to": "inaccessible",
+      "source_url": "https://e-laws.botswanalaws.com/PDF/Bulletin/Botswana2024pdf/018.pdf",
+      "needs_review": false
+    },
     {
       "id": "c-afa082e1b383",
       "date": "2026-11-15",
