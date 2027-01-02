@@ -10,7 +10,7 @@
     "overview": "Nationally published records appear separately from applicable EU-level records. The landscape, historical relationships and legal applicability remain under document-level review."
   },
   "narrative": {
-    "summary": "Greece regulates AI mainly through Law 5321/2026, which implements the EU AI Act and replaced the AI chapter of Law 4961/2022: it makes the data protection authority (HDPA) the main market surveillance authority and single point of contact, makes the telecoms regulator (EETT) the notifying authority and operator of an AI sandbox, and requires a register of AI systems used by public bodies. Policy is steered by the Ministry of Digital Governance's Special Secretariat for AI and Data Governance (2025) and the 2024 Blueprint for Greece's AI Transformation from the High-Level Advisory Committee on AI; a 2025 law created the Greek AI Factory, and 2026 rules govern AI in secondary schools and public-sector use of EU AI tools, with a November 2026 non-binding guide on generative AI use and procurement in the public sector. The HDPA fined Clearview AI EUR 20 million in 2022.",
+    "summary": "Greece regulates AI mainly through Law 5321/2026, which implements the EU AI Act and replaced the AI chapter of Law 4961/2022: it makes the data protection authority (HDPA) the main market surveillance authority and single point of contact, makes the telecoms regulator (EETT) the notifying authority and operator of an AI sandbox, and requires a register of AI systems used by public bodies. Policy is steered by the Ministry of Digital Governance's Special Secretariat for AI and Data Governance (2025) and the 2024 Blueprint for Greece's AI Transformation from the High-Level Advisory Committee on AI; a 2025 law created the Greek AI Factory, and 2026 rules govern AI in secondary schools and public-sector use of EU AI tools, with a November 2026 non-binding guide on generative AI use and procurement in the public sector. Law 5364/2026, in force since December 2026, limits automated monitoring and decision-making systems on digital labour platforms and requires human decisions on account suspensions. The HDPA fined Clearview AI EUR 20 million in 2022.",
     "lead_institutions": [
       "Ministry of Digital Governance",
       "Hellenic Data Protection Authority",
@@ -504,6 +504,59 @@
       "organization_id": "o-41dbaabf4b13",
       "first_recorded": "2026-11-28",
       "last_changed": null
+    },
+    {
+      "id": "i-6d256f385349",
+      "official_title": "Νόμος 5364/2026 - Κανόνες στη χρήση της τεχνητής νοημοσύνης στην αγορά εργασίας - Προστασία εργαζομένων στις πλατφόρμες - Ενσωμάτωση της Οδηγίας (ΕΕ) 2024/2831 του Ευρωπαϊκού Κοινοβουλίου και του Συμβουλίου της 23ης Οκτωβρίου 2024 - Συνταξιοδοτικές ρυθμίσεις - Λοιπές διατάξεις",
+      "english_title": "Law 5364/2026 - Rules on the use of artificial intelligence in the labour market - Protection of platform workers - Transposition of Directive (EU) 2024/2831 of 23 October 2024 - Pension arrangements - Other provisions",
+      "jurisdiction_id": "GRC",
+      "issuing_authority": "Hellenic Parliament (bill of the Ministry of Labour and Social Security)",
+      "publisher_name": "Hellenic Parliament",
+      "authority_type": "legislature",
+      "government_level": "national",
+      "subnational_unit": null,
+      "categories": [
+        "binding-law",
+        "sectoral",
+        "data-privacy",
+        "transparency"
+      ],
+      "category": "binding-law",
+      "subcategory": null,
+      "legal_status": "binding_law",
+      "lifecycle": "in_force",
+      "publication_date": "2026-12-04",
+      "effective_date": "2026-12-04",
+      "last_amended_date": null,
+      "current_status": "Signed on 3 December 2026 and published in Government Gazette A' 208 of 4 December 2026; in force from publication (art. 49), except Article 9 on data protection impact assessments, which applies from 1 January 2027. Ministerial decisions on fines and on cooperation between the two supervisory bodies are still to be issued (art. 23).",
+      "scope": "Greece (national)",
+      "sectors": [
+        "employment"
+      ],
+      "technology_scope": [
+        "AI"
+      ],
+      "summary": "Regulates algorithmic management on digital labour platforms by adding Articles 132B to 132F to the Labour Code. Platforms may not use automated monitoring or decision-making systems to process data on workers' emotional state or private conversations, to infer sensitive traits or to identify them by biometric matching; they must disclose how the systems work, carry out a data protection impact assessment, review the systems' effects at least every two years, and explain and review automated decisions on request within two weeks. Any decision to restrict, suspend or end a worker's account must be taken by a human; the data protection authority and the Labour Inspectorate enforce the rules.",
+      "ai_governance_relevance": "Binding rules on automated monitoring and decision-making systems used to manage platform workers.",
+      "source_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "official_pdf_url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100208.pdf",
+      "official_webpage_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "language": "el",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "verification_date": "2027-01-02",
+      "verification_level": "reviewed_primary_metadata",
+      "metadata_gaps": [],
+      "source_kind": "legislation_portal",
+      "evidence_reference": "curl (robots.txt checked first): issue PDF FEK A' 208/04.12.2026 from the National Printing Office's document store, opened by the gazette viewer page (search.et.gr). Read with pdftotext: title, contents, arts 1-4, 8-12, 20, 23, 24 and 49 in full, art. 13 in part; the other platform-work articles and Part B (pensions, leave) by title only. Despite the law's title, the operative text speaks of 'automated monitoring systems' and 'automated decision-making systems', not of 'artificial intelligence'. Commencement: art. 49(1) from publication, art. 49(2) article 9 from 1 January 2027.",
+      "link_status": "reachable",
+      "document_access_type": "official_publication_or_full_text_page",
+      "source_id": "s-c48b112f1727",
+      "organization_id": "o-ce4530b6867a",
+      "first_recorded": "2027-01-02",
+      "last_changed": null
     }
   ],
   "organizations": [
@@ -823,6 +876,36 @@
       "error": null,
       "content_type": "application/pdf",
       "fail_streak": 0
+    },
+    {
+      "id": "s-c48b112f1727",
+      "url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "jurisdiction_ids": [
+        "GRC"
+      ],
+      "source_institutions": [
+        "Hellenic Parliament"
+      ],
+      "instrument_ids": [
+        "i-6d256f385349"
+      ],
+      "categories_reviewed": [
+        "binding-law",
+        "sectoral",
+        "data-privacy",
+        "transparency"
+      ],
+      "date_reviewed": "2027-01-02",
+      "checked_date": "2027-01-02",
+      "check_method": "GET; browser headers; full page",
+      "http_status": 200,
+      "final_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "el",
+      "error": null,
+      "content_type": "text/html",
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -917,7 +1000,9 @@
       "Greece artificial intelligence December 2026 ministry guidance decision",
       "ai.gov.gr posts, media and pages (2026-12-26); dpa.gr; eett.gr; cyber.gov.gr",
       "τεχνητή νοημοσύνη Υπουργείο Ψηφιακής Διακυβέρνησης απόφαση ν. 5321/2026 μητρώο ΦΕΚ Δεκέμβριος 2026",
-      "Greece artificial intelligence December 2026 (2026-12-26)"
+      "Greece artificial intelligence December 2026 (2026-12-26)",
+      "Ν. 5364/2026 ΦΕΚ Α' τεχνητή νοημοσύνη αγορά εργασίας πλατφόρμες Οδηγία 2024/2831",
+      "τεχνητή νοημοσύνη υπουργική απόφαση ΦΕΚ νόμος Δεκέμβριος 2026 Ιανουάριος 2027"
     ],
     "review_date": "2026-10-12",
     "passes": {
@@ -939,10 +1024,55 @@
     "no_material_found_note": "National sources in Greece were searched, including the official gazette, the Ministry of Digital Governance and its AI secretariat, other ministries and the main regulators. No qualifying material was found for cyber-security, standards, readiness indexes, drafts or international instruments. The parliamentary vote date and the consultation dates for the AI Act bill remain to be confirmed.",
     "discovery_result_count": 10,
     "focused_result_count": 11,
-    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. hellenicparliament.gr and opengov.gr 403 to curl and WebFetch (AI Act bill consultation dates not recorded). Gazette texts read via search.et.gr, which loads issue PDFs from the gazette's own blob store (ia37rg02wpsa01.blob.core.windows.net); source_url is the search.et.gr page. Blueprint is an advisory committee proposal recorded as national_strategy (no adoption act found). Law 4961/2022 marked superseded (AI chapter repealed by Law 5321/2026 art. 26; other parts in force). Convention 108: Law 2068/1992, recorded on the COE file. Units covered: Law: Gazette (National Printing Office, search.et.gr and its document store) read for Law 4961/2022 (A' 146), Law 5263/2025 (A' 238), Law 5321/2026 (A' 114), Decision 1961/2025 (B' 3804), JMD 55909/D6/2026 (B' 2639) and Law 2068/1992 (A' 118, Convention 108). Parliament (hellenicparliament.gr) and opengov.gr returned 403 to curl and WebFetch; the June-July 2026 consultation on the AI Act bill is reflected in the enacted Law 5321/2026.; Government: Ministry of Digital Governance / Special Secretariat for AI and Data Governance (ai.gov.gr resources page read in full: national legislation list, circular 34239/2026, Blueprint Greek version, AI for All citizen guide web pages); Special Secretariat of Foresight (Blueprint). The 'AI for All' guide is web-only citizen literacy content with no dated document, not recorded.; Ministries: Education (JMD 55909/D6/2026 recorded); Culture (speeches only -> lead); National Economy and Finance (AI for state-aid evaluation in Law 5321/2026 art. 47; AADE myLEX record was only a portal copy of Law 5321/2026, no AADE AI document found); Health, Justice, Defence, Labour, Interior: searched, nothing found beyond provisions in the laws above.; Regulators: HDPA (AI Act role release of 18 Aug 2026; Decision 35/2022 Clearview AI recorded; no HDPA AI guidance document found); EETT (sandbox/notifying role in law, no published call found); Bank of Greece, Hellenic Capital Market Commission, National Cybersecurity Authority, Hellenic Competition Commission, ELOT (no national adoption of ISO/IEC 42001 found): searched, nothing AI-specific found.. Not reached: hellenicparliament.gr bill pages (403); opengov.gr consultation pages (403); Ministry of Health / Justice / Defence own sites not browsed directly (web search only). Could not verify: Parliament vote date and the opengov.gr consultation dates for the AI Act bill (both sites returned 403); no consultation event recorded.; Law 2068/1992 (Convention 108) read from a scanned page image only (no text layer).. procurement, cyber-security, standards, index-readiness, drafts, international: no material found.\nWording note 2026-10-19 (narrative.review_notes): The parliament and consultation websites blocked access, so the AI law's parliamentary and consultation dates are not recorded, and its implementing decisions are listed as leads.\nWording note 2026-10-19 (coverage_audit.no_material_found_note): The parliament and public consultation websites were unavailable, so the parliamentary Weekly sweep 2026-11-14: added Ministerial Decision 31735 ΕΞ 2026 (B' 5470/09.09.2026, digital-governance services framework with AI chatbot rules), found via a non-official article and read in the gazette PDF from the gazette's document store. ai.gov.gr news to 13 Nov 2026 and dpa.gr press releases checked: no new AI instrument (ai.gov.gr items are speeches, an article and an EU sandbox implementing-act notice). mindigital.gr returned 403 to curl. Law 5321/2026 implementing decisions (register, sandbox) still not found.\nWeekly sweep 2026-11-21: checked ai.gov.gr news (to 19 Nov 2026: Apply AI Summit speech on Law 5321/2026, Athens AI Summit participation; no new document), dpa.gr press releases (to 16 Nov 2026: byRisk workshop, Greek-Spanish guide on secure processing environments, not AI), searches in Greek and English. Found nothing new; Law 5321/2026 implementing decisions (register, sandbox) still not found. Not reached: mindigital.gr (403 to curl), opengov.gr (403, WAF JavaScript challenge), et.gr search (JavaScript only; checked via search).\nWeekly sweep 2026-11-28: ai.gov.gr news to 27 Nov 2026 (articles, EU AI Board meeting, AI Innovation Month: no new document); ai.gov.gr media list showed a new PDF uploaded 27 Nov 2026, the 'Οδηγός χρήσης συστημάτων παραγωγικής ΤΝ στον δημόσιο τομέα' (1st edition, November 2026), listed on the Resources page: recorded as i-76a0fe0d3062 (nonbinding_guidance; procurement moved to categories with findings). dpa.gr press releases to 23 Nov 2026: no AI item. eett.gr home: no AI sandbox call. Web searches in Greek and English: nothing else. Not reached: mindigital.gr and opengov.gr (403 to curl; opengov 403 to WebFetch), digitalgov.gr (connection failure), hellenicparliament.gr not retried, et.gr search (JavaScript only).\nWeekly sweep 2026-12-05: ai.gov.gr posts to 2 Dec 2026 (EU AI Act 2 December milestones under Regulation (EU) 2026/1744, FRIA template consultation by the Commission, EU AI Board meeting, articles) - EU-level news only, no new national instrument. Resources page now links a re-uploaded copy of the public-sector generative AI guide (wp-content/uploads/2026/12/...; same '1η έκδοση — Νοέμβριος 2026' cover, extracted text identical to the November file); i-76a0fe0d3062 source_url switched to the file now linked, November file still reachable. Resources page also links FRIA_DPA.pdf, a Catalan DPA (APDCAT) DPIA-FRIA guideline (October 2026) - third-party, not a Greek instrument. dpa.gr press releases: nothing after 23 Nov 2026. eett.gr home: no AI item. Web searches in Greek and English: nothing new. Not reached: mindigital.gr, opengov.gr, hellenicparliament.gr (403 to curl), et.gr (JavaScript search).\n2026-12-12 sweep: ai.gov.gr news (to 9.12.2026): 7.12.2026 joint press release of the Interior and Digital Governance ministries launching the public-sector generative AI guide (noted on i-76a0fe0d3062; same December PDF as linked on the W49 branch); 2.12.2026 AI Act prohibitions/labelling and 30.11.2026 FRIA template consultation items are EU-level; 9.12.2026 speech. Resources page: no new national instrument. dpa.gr press releases (to 10.12.2026): relocation and service notices, no AI item. Web searches in Greek and English: no implementing decision under Law 5321/2026 found. Not reached: mindigital.gr (403), opengov.gr (Azure WAF 403), hellenicparliament.gr (403), eett.gr (504), et.gr search (JavaScript). 2026-12-19 sweep: ai.gov.gr posts 9-18 Dec 2026 (speeches and interviews of the Secretary-General; 14.12.2026 announcement that EU TSI project 24EL04 on AI in public administration was completed: no framework document linked, held as lead); media uploads since 8 Dec are photos only; Resources and Updates pages modified but no new national instrument. dpa.gr announcements (to 14.12.2026: relocation and service notices; no AI item). eett.gr home: open consultation on the national open internet regulation (closes 30.12.2026), not AI. Web searches in Greek and English: no implementing decision under Law 5321/2026 found. Not reached: mindigital.gr (403), opengov.gr (403), hellenicparliament.gr (403), et.gr search (JavaScript).\nWeekly sweep 2026-12-26: ai.gov.gr posts and media 16-19.12.2026 (open data maturity press release, magazine interview; no new instrument), page modification list (no change to the Resources page since 4.12.2026 in Greek, 14.12.2026 in English), dpa.gr press releases (newest 14.12.2026, no AI item; announcements page under maintenance), eett.gr home (open internet consultation to 30.12.2026, not AI), cyber.gov.gr home (21-23.12.2026 holiday and energy-system notices, not AI). Web searches in Greek and English: no implementing decision under Law 5321/2026. Found nothing new. Not reached: mindigital.gr, opengov.gr, hellenicparliament.gr (403), et.gr search (JavaScript), digitalgov.gr (connection failure).",
-    "last_sweep": "2026-12-26"
+    "technical_note": "Coverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. hellenicparliament.gr and opengov.gr 403 to curl and WebFetch (AI Act bill consultation dates not recorded). Gazette texts read via search.et.gr, which loads issue PDFs from the gazette's own blob store (ia37rg02wpsa01.blob.core.windows.net); source_url is the search.et.gr page. Blueprint is an advisory committee proposal recorded as national_strategy (no adoption act found). Law 4961/2022 marked superseded (AI chapter repealed by Law 5321/2026 art. 26; other parts in force). Convention 108: Law 2068/1992, recorded on the COE file. Units covered: Law: Gazette (National Printing Office, search.et.gr and its document store) read for Law 4961/2022 (A' 146), Law 5263/2025 (A' 238), Law 5321/2026 (A' 114), Decision 1961/2025 (B' 3804), JMD 55909/D6/2026 (B' 2639) and Law 2068/1992 (A' 118, Convention 108). Parliament (hellenicparliament.gr) and opengov.gr returned 403 to curl and WebFetch; the June-July 2026 consultation on the AI Act bill is reflected in the enacted Law 5321/2026.; Government: Ministry of Digital Governance / Special Secretariat for AI and Data Governance (ai.gov.gr resources page read in full: national legislation list, circular 34239/2026, Blueprint Greek version, AI for All citizen guide web pages); Special Secretariat of Foresight (Blueprint). The 'AI for All' guide is web-only citizen literacy content with no dated document, not recorded.; Ministries: Education (JMD 55909/D6/2026 recorded); Culture (speeches only -> lead); National Economy and Finance (AI for state-aid evaluation in Law 5321/2026 art. 47; AADE myLEX record was only a portal copy of Law 5321/2026, no AADE AI document found); Health, Justice, Defence, Labour, Interior: searched, nothing found beyond provisions in the laws above.; Regulators: HDPA (AI Act role release of 18 Aug 2026; Decision 35/2022 Clearview AI recorded; no HDPA AI guidance document found); EETT (sandbox/notifying role in law, no published call found); Bank of Greece, Hellenic Capital Market Commission, National Cybersecurity Authority, Hellenic Competition Commission, ELOT (no national adoption of ISO/IEC 42001 found): searched, nothing AI-specific found.. Not reached: hellenicparliament.gr bill pages (403); opengov.gr consultation pages (403); Ministry of Health / Justice / Defence own sites not browsed directly (web search only). Could not verify: Parliament vote date and the opengov.gr consultation dates for the AI Act bill (both sites returned 403); no consultation event recorded.; Law 2068/1992 (Convention 108) read from a scanned page image only (no text layer).. procurement, cyber-security, standards, index-readiness, drafts, international: no material found.\nWording note 2026-10-19 (narrative.review_notes): The parliament and consultation websites blocked access, so the AI law's parliamentary and consultation dates are not recorded, and its implementing decisions are listed as leads.\nWording note 2026-10-19 (coverage_audit.no_material_found_note): The parliament and public consultation websites were unavailable, so the parliamentary Weekly sweep 2026-11-14: added Ministerial Decision 31735 ΕΞ 2026 (B' 5470/09.09.2026, digital-governance services framework with AI chatbot rules), found via a non-official article and read in the gazette PDF from the gazette's document store. ai.gov.gr news to 13 Nov 2026 and dpa.gr press releases checked: no new AI instrument (ai.gov.gr items are speeches, an article and an EU sandbox implementing-act notice). mindigital.gr returned 403 to curl. Law 5321/2026 implementing decisions (register, sandbox) still not found.\nWeekly sweep 2026-11-21: checked ai.gov.gr news (to 19 Nov 2026: Apply AI Summit speech on Law 5321/2026, Athens AI Summit participation; no new document), dpa.gr press releases (to 16 Nov 2026: byRisk workshop, Greek-Spanish guide on secure processing environments, not AI), searches in Greek and English. Found nothing new; Law 5321/2026 implementing decisions (register, sandbox) still not found. Not reached: mindigital.gr (403 to curl), opengov.gr (403, WAF JavaScript challenge), et.gr search (JavaScript only; checked via search).\nWeekly sweep 2026-11-28: ai.gov.gr news to 27 Nov 2026 (articles, EU AI Board meeting, AI Innovation Month: no new document); ai.gov.gr media list showed a new PDF uploaded 27 Nov 2026, the 'Οδηγός χρήσης συστημάτων παραγωγικής ΤΝ στον δημόσιο τομέα' (1st edition, November 2026), listed on the Resources page: recorded as i-76a0fe0d3062 (nonbinding_guidance; procurement moved to categories with findings). dpa.gr press releases to 23 Nov 2026: no AI item. eett.gr home: no AI sandbox call. Web searches in Greek and English: nothing else. Not reached: mindigital.gr and opengov.gr (403 to curl; opengov 403 to WebFetch), digitalgov.gr (connection failure), hellenicparliament.gr not retried, et.gr search (JavaScript only).\nWeekly sweep 2026-12-05: ai.gov.gr posts to 2 Dec 2026 (EU AI Act 2 December milestones under Regulation (EU) 2026/1744, FRIA template consultation by the Commission, EU AI Board meeting, articles) - EU-level news only, no new national instrument. Resources page now links a re-uploaded copy of the public-sector generative AI guide (wp-content/uploads/2026/12/...; same '1η έκδοση — Νοέμβριος 2026' cover, extracted text identical to the November file); i-76a0fe0d3062 source_url switched to the file now linked, November file still reachable. Resources page also links FRIA_DPA.pdf, a Catalan DPA (APDCAT) DPIA-FRIA guideline (October 2026) - third-party, not a Greek instrument. dpa.gr press releases: nothing after 23 Nov 2026. eett.gr home: no AI item. Web searches in Greek and English: nothing new. Not reached: mindigital.gr, opengov.gr, hellenicparliament.gr (403 to curl), et.gr (JavaScript search).\n2026-12-12 sweep: ai.gov.gr news (to 9.12.2026): 7.12.2026 joint press release of the Interior and Digital Governance ministries launching the public-sector generative AI guide (noted on i-76a0fe0d3062; same December PDF as linked on the W49 branch); 2.12.2026 AI Act prohibitions/labelling and 30.11.2026 FRIA template consultation items are EU-level; 9.12.2026 speech. Resources page: no new national instrument. dpa.gr press releases (to 10.12.2026): relocation and service notices, no AI item. Web searches in Greek and English: no implementing decision under Law 5321/2026 found. Not reached: mindigital.gr (403), opengov.gr (Azure WAF 403), hellenicparliament.gr (403), eett.gr (504), et.gr search (JavaScript). 2026-12-19 sweep: ai.gov.gr posts 9-18 Dec 2026 (speeches and interviews of the Secretary-General; 14.12.2026 announcement that EU TSI project 24EL04 on AI in public administration was completed: no framework document linked, held as lead); media uploads since 8 Dec are photos only; Resources and Updates pages modified but no new national instrument. dpa.gr announcements (to 14.12.2026: relocation and service notices; no AI item). eett.gr home: open consultation on the national open internet regulation (closes 30.12.2026), not AI. Web searches in Greek and English: no implementing decision under Law 5321/2026 found. Not reached: mindigital.gr (403), opengov.gr (403), hellenicparliament.gr (403), et.gr search (JavaScript).\nWeekly sweep 2026-12-26: ai.gov.gr posts and media 16-19.12.2026 (open data maturity press release, magazine interview; no new instrument), page modification list (no change to the Resources page since 4.12.2026 in Greek, 14.12.2026 in English), dpa.gr press releases (newest 14.12.2026, no AI item; announcements page under maintenance), eett.gr home (open internet consultation to 30.12.2026, not AI), cyber.gov.gr home (21-23.12.2026 holiday and energy-system notices, not AI). Web searches in Greek and English: no implementing decision under Law 5321/2026. Found nothing new. Not reached: mindigital.gr, opengov.gr, hellenicparliament.gr (403), et.gr search (JavaScript), digitalgov.gr (connection failure).\nWeekly sweep 2027-01-02: gazette first-series PDFs now readable directly from the National Printing Office store: FEK A' 175-225 of 2026 (22 Oct-30 Dec) downloaded and searched for AI, algorithm, automated decision-making and deepfake terms. Found Law 5364/2026 (A' 208, 4 Dec; recorded) and Law 5367/2026 art. 53 (A' 212, 11 Dec; lead). Passing mentions only: A' 205 (27 Nov: pay of the head of the Prime Minister's AI office; a recital), A' 215 and A' 221, A' 220 (Law 5370/2026: driving-test recording app uses AI to check camera placement). Second-series (B') issues not searched. ai.gov.gr posts to 19 Dec, dpa.gr press releases, cyber.gov.gr home (to 29 Dec), eett.gr home: no new AI item. Not reached: mindigital.gr, opengov.gr, hellenicparliament.gr (403), digital.gov.gr (connection reset).",
+    "last_sweep": "2027-01-02"
   },
   "changes": [
+    {
+      "id": "c-c42709a82fa3",
+      "date": "2027-01-02",
+      "recorded": "2027-01-02",
+      "kind": "radar",
+      "type": "corrected",
+      "jurisdiction_id": "GRC",
+      "instrument_id": "i-6d256f385349",
+      "title": "Law 5364/2026 - Rules on the use of artificial intelligence in the labour market - Protection of platform workers - Transposition of Directive (EU) 2024/2831 of 23 October 2024 - Pension arrangements - Other provisions",
+      "detail": "Lifecycle recorded as in_force when added.",
+      "from": null,
+      "to": "in_force",
+      "source_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "needs_review": false
+    },
+    {
+      "id": "c-184db823cb59",
+      "date": "2027-01-02",
+      "recorded": "2027-01-02",
+      "kind": "radar",
+      "type": "added",
+      "jurisdiction_id": "GRC",
+      "instrument_id": "i-6d256f385349",
+      "title": "Law 5364/2026 - Rules on the use of artificial intelligence in the labour market - Protection of platform workers - Transposition of Directive (EU) 2024/2831 of 23 October 2024 - Pension arrangements - Other provisions",
+      "detail": "Added to the radar (published 2026-12-04).",
+      "from": null,
+      "to": null,
+      "source_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "needs_review": false
+    },
+    {
+      "id": "c-0532f0e3f0f7",
+      "date": "2027-01-01",
+      "recorded": "2027-01-02",
+      "kind": "world",
+      "type": "applied",
+      "jurisdiction_id": "GRC",
+      "instrument_id": "i-6d256f385349",
+      "title": "Impact assessments for automated systems managing platform workers apply",
+      "detail": "Article 9 of Law 5364/2026 (new Article 132C of the Labour Code) applies from 1 January 2027: digital labour platforms must seek workers' views when assessing the data protection impact of automated monitoring and decision-making systems, and share the results with their representatives.",
+      "from": null,
+      "to": null,
+      "source_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
+      "needs_review": false
+    },
     {
       "id": "c-3bd4370c92d5",
       "date": "2026-12-12",
@@ -956,6 +1086,36 @@
       "from": "https://ai.gov.gr/wp-content/uploads/2026/11/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D-FINAL.pdf",
       "to": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
       "source_url": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-7578de2c9637",
+      "date": "2026-12-05",
+      "recorded": "2026-12-05",
+      "kind": "radar",
+      "type": "link",
+      "jurisdiction_id": "GRC",
+      "instrument_id": "i-76a0fe0d3062",
+      "title": "Guide to the use of generative artificial intelligence systems in the public sector",
+      "detail": "Official source moved.",
+      "from": "https://ai.gov.gr/wp-content/uploads/2026/11/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D-FINAL.pdf",
+      "to": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
+      "source_url": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-862c4d39d8e0",
+      "date": "2026-12-04",
+      "recorded": "2027-01-02",
+      "kind": "world",
+      "type": "published",
+      "jurisdiction_id": "GRC",
+      "instrument_id": "i-6d256f385349",
+      "title": "Law 5364/2026 - Rules on the use of artificial intelligence in the labour market - Protection of platform workers - Transposition of Directive (EU) 2024/2831 of 23 October 2024 - Pension arrangements - Other provisions",
+      "detail": "Published by Hellenic Parliament.",
+      "from": null,
+      "to": null,
+      "source_url": "https://search.et.gr/el/fek/?fek_pdf=20260100208",
       "needs_review": false
     },
     {
@@ -1422,21 +1582,6 @@
       "to": null,
       "source_url": "https://search.et.gr/el/fek/?fek_pdf=20220100146",
       "needs_review": false
-    },
-    {
-      "id": "c-7578de2c9637",
-      "date": "2026-12-05",
-      "recorded": "2026-12-05",
-      "kind": "radar",
-      "type": "link",
-      "jurisdiction_id": "GRC",
-      "instrument_id": "i-76a0fe0d3062",
-      "title": "Guide to the use of generative artificial intelligence systems in the public sector",
-      "detail": "Official source moved.",
-      "from": "https://ai.gov.gr/wp-content/uploads/2026/11/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D-FINAL.pdf",
-      "to": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
-      "source_url": "https://ai.gov.gr/wp-content/uploads/2026/12/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%A4%CE%9D.pdf",
-      "needs_review": false
     }
   ],
   "leads": [
@@ -1444,7 +1589,7 @@
       "title": "Υπουργικές αποφάσεις κατ' εξουσιοδότηση του ν. 5321/2026 (Μητρώο συστημάτων ΤΝ δημόσιου τομέα, ρυθμιστικό δοκιμαστήριο ΤΝ)",
       "english_title": "Implementing ministerial decisions under Law 5321/2026 (public-sector AI systems register, AI regulatory sandbox)",
       "issuing_authority": "Ministry of Digital Governance; Hellenic Telecommunications and Post Commission",
-      "note": "Law 5321/2026 art. 24 delegates detailed rules (register declarations, sandbox call by EETT under art. 12(3)); none found published in the gazette or on eett.gr / ai.gov.gr by 12 October 2026. 2026-11-28: still not found on ai.gov.gr (news to 27 Nov 2026) or eett.gr; the new public-sector generative AI guide refers to the register under art. 21 but no implementing decision. 2026-12-05: still no implementing decision on ai.gov.gr (posts to 2 Dec 2026) or found by search. 2026-12-26: still no implementing decision on ai.gov.gr (posts to 19 Dec 2026), eett.gr or found by search.",
+      "note": "Law 5321/2026 art. 24 delegates detailed rules (register declarations, sandbox call by EETT under art. 12(3)); none found published in the gazette or on eett.gr / ai.gov.gr by 12 October 2026. 2026-11-28: still not found on ai.gov.gr (news to 27 Nov 2026) or eett.gr; the new public-sector generative AI guide refers to the register under art. 21 but no implementing decision. 2026-12-05: still no implementing decision on ai.gov.gr (posts to 2 Dec 2026) or found by search. 2026-12-26: still no implementing decision on ai.gov.gr (posts to 19 Dec 2026), eett.gr or found by search. 2027-01-02: still no implementing decision on ai.gov.gr (posts to 19 Dec 2026); first-series gazette issues A' 175-225 (22 Oct-30 Dec 2026) searched, none implements Law 5321/2026. Ministerial decisions appear in the second series (B'), which was not searched.",
       "found": "2026-10-12"
     },
     {
@@ -1498,6 +1643,14 @@
       "issuing_authority": "Special Secretariat for Artificial Intelligence and Data Governance (Ministry of Digital Governance and Artificial Intelligence)",
       "note": "ai.gov.gr announcement of 14 December 2026 says the EU Technical Support Instrument project 'Integrating AI Technologies in the Greek Public Administration' (implemented by Expertise France) was completed, with a closing event on 25 November 2026, and that its aim was a national governance framework for AI adoption in the public sector. No framework document is linked or published; record if the framework is published or adopted.",
       "found": "2026-12-19"
+    },
+    {
+      "title": "Νόμος 5367/2026, άρθρο 53 - Ψηφιακή Εκπαιδευτική Πύλη, Ψηφιακό Φροντιστήριο (άρθρο 26Α ν. 4368/2016): συστήματα τεχνητής νοημοσύνης στην εκπαίδευση",
+      "english_title": "Law 5367/2026, Article 53 - Digital Education Portal and Digital Tutoring (Article 26A of Law 4368/2016): AI systems in school education",
+      "issuing_authority": "Hellenic Parliament (bill of the Ministry of Education, Religious Affairs and Sports)",
+      "url": "https://search.et.gr/el/fek/?fek_pdf=20260100212",
+      "note": "Published in Government Gazette A' 212 of 11 December 2026, in force from publication (art. 173); art. 53 and art. 173 read. It restates Article 26A of Law 4368/2016, which allows AI systems to support teachers in primary and secondary schools (para. 1A) and has a joint ministerial decision set which AI applications may be used (para. 11(b)). The only AI change is that such decisions must now also follow Law 5321/2026; the rest was already in the 2016 law. A wide education law with a one-line AI amendment, so held as a lead. Decide whether Article 26A itself should be recorded as the legal basis of the school AI decision (i-460f4af27db5).",
+      "found": "2027-01-02"
     }
   ]
 }

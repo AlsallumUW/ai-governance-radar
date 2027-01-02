@@ -287,6 +287,60 @@
       "document_access_type": "original_government_document",
       "source_id": "s-09c0bb23c60b",
       "evidence_reference": "browser-check-2026-10-22: official PDF opened on bnr.rw in a desktop browser and read (title, signature and date, entry into force, compliance period, inventory, incident reporting and supervisory powers)."
+    },
+    {
+      "id": "i-a4d3eb0ae95f",
+      "jurisdiction_id": "RWA",
+      "publisher_name": "National Cyber Security Authority",
+      "government_level": "national",
+      "subnational_unit": null,
+      "category": "cyber-security",
+      "subcategory": null,
+      "effective_date": null,
+      "last_amended_date": "2026-12",
+      "sectors": [
+        "cross-sector"
+      ],
+      "technology_scope": [
+        "AI"
+      ],
+      "official_pdf_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "official_webpage_url": "https://cyber.gov.rw/guidance/documentation",
+      "supersedes": [],
+      "superseded_by": [],
+      "related_instruments": [],
+      "regional_applicability": [],
+      "metadata_gaps": [
+        "No commencement date stated",
+        "Day of publication not stated",
+        "Version 1.0 (April 2026) not seen"
+      ],
+      "verification_date": "2026-12-31",
+      "first_recorded": "2026-12-31",
+      "last_changed": null,
+      "verification_level": "reviewed_primary_metadata",
+      "link_status": "reachable",
+      "document_access_type": "original_government_document",
+      "source_id": "s-9da0d3e807d6",
+      "organization_id": "o-d368a102b1e3",
+      "official_title": "Application Software Security Directives (version 1.1)",
+      "english_title": "Application Software Security Directives (version 1.1)",
+      "issuing_authority": "National Cyber Security Authority",
+      "authority_type": "agency",
+      "categories": [
+        "cyber-security"
+      ],
+      "legal_status": "administrative_guideline",
+      "lifecycle": "published",
+      "publication_date": "2026-04",
+      "current_status": "First issued in April 2026; the current edition is version 1.1, dated December 2026, which revises and expands the requirements for secure AI-assisted coding. The first edition was not available for comparison. No commencement date is stated.",
+      "summary": "Security directives from Rwanda's National Cyber Security Authority for anyone developing, testing, running or owning application software for public or private institutions operating in Rwanda. Section 3.3.1 G says developers and institutions must ensure that software built with AI tools is secure: they are to use approved AI coding tools, keep secrets and sensitive data out of them, and have AI-generated code reviewed by people and security-tested before use. For applications that include AI, it calls for access controls that do not depend on the AI model, approval of consequential actions, checks on AI outputs, and protection against prompt injection.",
+      "ai_governance_relevance": "Sets security requirements for AI-assisted coding and for applications that integrate AI.",
+      "source_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "source_kind": "official_document",
+      "language": "en",
+      "scope": "Rwanda (national): application software of public and private institutions operating in Rwanda",
+      "evidence_reference": "2026-12-31: PDF (25 pages) opened on cyber.gov.rw and text extracted; read: document history and summary of changes (v1.0 April 2026, v1.1 December 2026), part I (purpose, scope), part II, s. 3.3.1 F and G (secure AI-assisted coding), end of part V and references; whole text keyword-searched for AI (no other AI provisions). Listed on the NCSA documentation page as \"Application Software Security Directives v1.1\"."
     }
   ],
   "organizations": [
@@ -318,6 +372,16 @@
       "ai_governance_role": "Central bank and financial-sector supervisor; issued Guidelines No 52/2026 on AI risk management for financial institutions.",
       "source_url": "https://www.bnr.rw/",
       "authority_type": "central_bank",
+      "government_level": "national"
+    },
+    {
+      "id": "o-d368a102b1e3",
+      "jurisdiction_id": "RWA",
+      "name": "National Cyber Security Authority",
+      "publisher_name_verified": true,
+      "ai_governance_role": null,
+      "source_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "authority_type": "agency",
       "government_level": "national"
     }
   ],
@@ -466,6 +530,33 @@
       "error": null,
       "content_type": "application/pdf",
       "fail_streak": 0
+    },
+    {
+      "id": "s-9da0d3e807d6",
+      "url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "jurisdiction_ids": [
+        "RWA"
+      ],
+      "source_institutions": [
+        "National Cyber Security Authority"
+      ],
+      "instrument_ids": [
+        "i-a4d3eb0ae95f"
+      ],
+      "categories_reviewed": [
+        "cyber-security"
+      ],
+      "date_reviewed": "2026-12-31",
+      "checked_date": "2026-12-31",
+      "check_method": "GET; browser headers",
+      "http_status": 200,
+      "final_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "link_status": "reachable",
+      "page_title": null,
+      "document_language": "en",
+      "error": null,
+      "content_type": "application/pdf",
+      "fail_streak": 0
     }
   ],
   "regional_applicability": [],
@@ -491,17 +582,17 @@
       "government-governance",
       "index-readiness",
       "public-sector",
-      "strategy"
+      "strategy",
+      "cyber-security",
+      "sectoral",
+      "risk-assurance",
+      "generative-ai"
     ],
     "categories_where_no_material_was_found": [
-      "risk-assurance",
       "procurement",
-      "cyber-security",
       "transparency",
       "standards",
       "sandbox",
-      "sectoral",
-      "generative-ai",
       "drafts",
       "international",
       "historical"
@@ -568,13 +659,28 @@
       "regional_inheritance": "COMPLETE",
       "gap_check": "COMPLETE"
     },
-    "no_material_found_note": "Rwanda's laws, the ICT ministry, the Prime Minister's office, ministries and regulators were searched. No qualifying AI-governance document was found for risk and assurance, procurement, cybersecurity, transparency, standards, sandboxes, sectoral rules, generative AI, drafts, international agreements or historical publications. The central bank's 2026 AI risk management guidelines are a lead, and the Cabinet approvals of the National AI Agency and the National AI Policy are still to be confirmed.",
+    "no_material_found_note": "Rwanda's laws, the ICT ministry, the Prime Minister's office, ministries and regulators were searched. No qualifying AI-governance document was found for procurement, transparency, standards, sandboxes, drafts, international agreements or historical publications. The Cabinet approvals of the National AI Agency and the National AI Policy are still to be confirmed.",
     "discovery_result_count": 12,
     "focused_result_count": 11,
-    "technical_note": "Method note (original): This review was carried out on 12 October 2026 from documents read in full on official sites. The central bank's document listings and the cybersecurity authority's website could not be accessed, so the bank's 2026 AI risk management guidelines could not be read. These guidelines, the National AI Agency and the ICT law revision are tracked as leads.\n\nCoverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. bnr.rw listings JS-rendered, API host HTTP 521; ncsa.gov.rw TLS name mismatch (dpo.gov.rw used). AI policy dated 2023-04 (MINICT file 27 Apr 2023; cover 'MINICT - 2022'; Cabinet approval 20 Apr 2023 secondary only). Readiness Framework dated by listing 2023-11. Playbook (MINICT + IMDA) recategorised from international to government-governance/public-sector at merge. BNR Reg 41/2022 sandbox: text has no AI/emerging-technology provision (AI/ML only a form tick-box) - moved to leads at merge. Renamed i-085796b953cc and o-e56b3f3d9c08. Convention 108: not a party. Units covered: Law: MINICT Laws page (Gazette copies: data protection law, ICT law, cybercrime law, digital ID law); Official Gazette/parliament searched via web search for AI laws and bills: only the data protection law (Art. 21 automated decisions) has AI-relevant provisions; no AI law or AI bill found (ICT law revision announced, held as lead).; Government: MINICT AI page and Policies listing (National AI Policy, AI Readiness and Maturity Framework, AI Playbook for Small States; National Data Sharing Policy 2025 only mentions AI in passing, not recorded); Prime Minister's Office cabinet-decisions archive 2023/2026 scanned: no AI communiqué online.; Ministries: Searched, nothing found: no AI-specific documents from Health, Education, Justice, Defence, Finance/Tax, Labour or Interior (Health AI lab and civil-servant AI training reported only in media).; Regulators: BNR: regulatory sandbox regulation (AI/ML listed) recorded; 2026 AI risk-management guidelines held as lead (official text not reachable). DPO/NCSA site: compliance tools, no AI guidance. RURA, RISA: no AI-specific documents found (an RURA AI ethics guideline reported by secondary sources was not found on official sites).. Not reached: bnr.rw document listings (script-rendered site; API host returned HTTP 521); ncsa.gov.rw (TLS certificate name mismatch; dpo.gov.rw reached instead). Could not verify: BNR Guidelines No. 52/2026 on AI risk management (official text not reached); Cabinet approval of National AI Agency (8 June 2026) - communiqué not on PMO archive; Cabinet approval date of National AI Policy (20 April 2023). risk-assurance, procurement, cyber-security, transparency, standards, sandbox, sectoral, generative-ai, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The central bank's document listings and the cybersecurity authority's website were unavailable, so the bank's\nWording note 2026-10-19 (coverage_audit.no_material_found_note): The central bank's document listings and the cybersecurity authority's website were unavailable, so the central bank's\nSweep 2026-11-12 (change check since 2026-10-29): MINICT news list (latest 28 Jul 2026) and AI policy page unchanged; minijust.gov.rw Official Gazette 2026 October and November folders listed and titles checked (latest: OG Special of 06.11.2026); OG Special of 04.11.2026 read (Law No 053/2026 and Presidential Order 067/01 ratifying IDA additional financing for the Digital Acceleration Project, out of scope). rura.rw, bnr.rw, judiciary.gov.rw and parliament.gov.rw home pages load with no AI items; amategeko.gov.rw and ncsa.gov.rw connection failed (curl 000).\nSweep 2026-11-19 (change check since 2026-11-12): minijust.gov.rw Official Gazette 2026 November folder listed: new since 06.11 are OG 45 (09.11) and 46 (16.11) cooperatives, OG Special Bis 12.11 (RDB industrial property journal), OG Special 11.11 (Nyabihu land use) and 13.11 (child guardianship/adoption) - all out of scope. MINICT home and news pages unchanged (latest AI item the MoU news); cyber.gov.rw, rura.rw, bnr.rw, parliament.gov.rw, judiciary.gov.rw home pages load with no AI items. No National AI Agency law or ICT law revision found.\nSweep 2026-11-26 (change check since 2026-11-19): minijust.gov.rw Official Gazette November 2026 folder: new since 16.11 are Special issues of 17.11 (Rusizi), 19.11 (Gatsibo, Nyanza, Bugesera land use; SYNEDUC union) and 20.11 (Nyamagabe, Karongi, Kamonyi, Kayonza land use) - all out of scope; no National AI Agency establishing law or order. MINICT news and policies pages unchanged (latest AI item the Anthropic MoU news); rura.rw and parliament.gov.rw home pages no AI item; ncsa.gov.rw connection failed (curl 000); cyber.gov.rw 404; amategeko.gov.rw 2 KB shell. No new official documents.\nWeekly change check 2026-12-03 (since 2026-11-26): primature.gov.rw cabinet decisions archive loads and now lists communiqués of 26.10.2026 and 26.11.2026 (pdftotext: number portability, loan ratifications, Hanga Pitchfest - no AI item, no National AI Agency). minijust.gov.rw Official Gazette November 2026 folder: new since 20.11 are OG 47 (23.11) and 48 (30.11) cooperatives and OG Special of 26.11 (RDB industrial property journal) - out of scope; no December folder yet. MINICT home, news and policies pages unchanged (latest AI item the Anthropic MoU news; policies list AI Policy, AI Readiness Framework, AI Playbook); bnr.rw, rura.rw, parliament.gov.rw (events to 3 Dec; no AI bill) and judiciary.gov.rw no AI item; ncsa.gov.rw connection failed (curl 000). English and Kinyarwanda web searches found nothing new. No new official documents.\nSweep 2026-12-10 (change check since 2026-12-03): MINICT home and news unchanged (latest items 3G switch-off and Anthropic MoU). primature.gov.rw/publications/cabinet-decisions: newest communiqué still 26.11.2026 (26.10 and 26.11 re-grepped: no AI or agency item). minijust.gov.rw Official Gazette: new December 2026 folder holds only OG 49 of 07.12.2026 (cooperatives) - no National AI Agency law or ICT law revision. parliament.gov.rw: first ordinary session 2026/2027 closed (news 4 Dec; six draft laws adopted, none AI/ICT on the bills page: obligations, elections, BNR, NCHR, plant production, environment, virtual assets, animal husbandry, Green Fund); Chamber of Deputies resolution of 4 Dec on technology in schools (computers inventory; not AI). judiciary.gov.rw news to 9 Dec (MoUs, delegations) - no AI item. rura.rw no AI item; bnr.rw JS shell; ncsa.gov.rw curl 000; dpo.gov.rw home 404. Web searches: news of 28 Oct 2026 on National AI Agency leadership appointments of 27 Oct (discovery only; no official instrument found) - noted in the Agency lead. No new official documents.\nSweep 2026-12-10 (change check since 2026-12-03): MINICT home and news unchanged (latest items 3G switch-off and Anthropic MoU). primature.gov.rw/publications/cabinet-decisions: newest communiqué still 26.11.2026 (26.10 and 26.11 re-grepped: no AI or agency item). minijust.gov.rw Official Gazette: new December 2026 folder holds only OG 49 of 07.12.2026 (cooperatives) - no National AI Agency law or ICT law revision. parliament.gov.rw: first ordinary session 2026/2027 closed (news 4 Dec; six draft laws adopted, none AI/ICT on the bills page: obligations, elections, BNR, NCHR, plant production, environment, virtual assets, animal husbandry, Green Fund); Chamber of Deputies resolution of 4 Dec on technology in schools (computers inventory; not AI). judiciary.gov.rw news to 9 Dec (MoUs, delegations) - no AI item. rura.rw no AI item; bnr.rw JS shell; ncsa.gov.rw curl 000; dpo.gov.rw home 404. Web searches: news of 28 Oct 2026 on National AI Agency leadership appointments of 27 Oct (discovery only; no official instrument found) - noted in the Agency lead. No new official documents.\nSweep 2026-12-17 (change check since 2026-12-10): MINICT home and news unchanged (no new AI document). primature.gov.rw cabinet decisions: newest still 26.11.2026. minijust.gov.rw Official Gazette December 2026 folder: new Special OG of 09.12.2026 (Ministerial Orders 001 and 002/MINEDUC/2026 of 07/12/2026 on curricula and qualification recognition; pdftotext, no AI terms) and OG 49 - no AI instrument or National AI Agency law. parliament.gov.rw: session closed; news 6-12 Dec and plenary 17 Dec not AI. judiciary.gov.rw news 10-15 Dec: no AI item. The two identical National AI Agency leads (W49/W50 branch merge) were merged into one. Web searches (English, Kinyarwanda): nothing new.\nSweep 2026-12-24 (change check since 2026-12-17): primature.gov.rw: communiques of 18 Dec and 26 Nov 2026 read in full, no AI decision. minijust.gov.rw December 2026 gazette folder: 7 issues to 23 Dec; Specials of 9 and 23 Dec (two) searched as text, no AI terms (the Special Bis of 23 Dec is largely image-based, 170 pp, titled as the biomedical/e-health centre of excellence). MINICT: news unchanged; policies page re-uploaded the AI Policy and AI Playbook on 14 Dec 2026 under new file names; extracted text identical to the recorded files, and old links still load. parliament.gov.rw current bills (9): none on AI by title. judiciary.gov.rw home to 17 Dec, rura.rw, dpo.gov.rw: no AI item. bnr.rw 403 (curl, WebFetch), ncsa.gov.rw curl 000: not checked. Web searches (English, Kinyarwanda): nothing new.",
-    "last_sweep": "2026-12-24"
+    "technical_note": "Method note (original): This review was carried out on 12 October 2026 from documents read in full on official sites. The central bank's document listings and the cybersecurity authority's website could not be accessed, so the bank's 2026 AI risk management guidelines could not be read. These guidelines, the National AI Agency and the ICT law revision are tracked as leads.\n\nCoverage note (original): Technical review notes: tier B/C batch run 2026-10-12, one agent, national level only (PROTOCOL §6), about 25-minute time box. bnr.rw listings JS-rendered, API host HTTP 521; ncsa.gov.rw TLS name mismatch (dpo.gov.rw used). AI policy dated 2023-04 (MINICT file 27 Apr 2023; cover 'MINICT - 2022'; Cabinet approval 20 Apr 2023 secondary only). Readiness Framework dated by listing 2023-11. Playbook (MINICT + IMDA) recategorised from international to government-governance/public-sector at merge. BNR Reg 41/2022 sandbox: text has no AI/emerging-technology provision (AI/ML only a form tick-box) - moved to leads at merge. Renamed i-085796b953cc and o-e56b3f3d9c08. Convention 108: not a party. Units covered: Law: MINICT Laws page (Gazette copies: data protection law, ICT law, cybercrime law, digital ID law); Official Gazette/parliament searched via web search for AI laws and bills: only the data protection law (Art. 21 automated decisions) has AI-relevant provisions; no AI law or AI bill found (ICT law revision announced, held as lead).; Government: MINICT AI page and Policies listing (National AI Policy, AI Readiness and Maturity Framework, AI Playbook for Small States; National Data Sharing Policy 2025 only mentions AI in passing, not recorded); Prime Minister's Office cabinet-decisions archive 2023/2026 scanned: no AI communiqué online.; Ministries: Searched, nothing found: no AI-specific documents from Health, Education, Justice, Defence, Finance/Tax, Labour or Interior (Health AI lab and civil-servant AI training reported only in media).; Regulators: BNR: regulatory sandbox regulation (AI/ML listed) recorded; 2026 AI risk-management guidelines held as lead (official text not reachable). DPO/NCSA site: compliance tools, no AI guidance. RURA, RISA: no AI-specific documents found (an RURA AI ethics guideline reported by secondary sources was not found on official sites).. Not reached: bnr.rw document listings (script-rendered site; API host returned HTTP 521); ncsa.gov.rw (TLS certificate name mismatch; dpo.gov.rw reached instead). Could not verify: BNR Guidelines No. 52/2026 on AI risk management (official text not reached); Cabinet approval of National AI Agency (8 June 2026) - communiqué not on PMO archive; Cabinet approval date of National AI Policy (20 April 2023). risk-assurance, procurement, cyber-security, transparency, standards, sandbox, sectoral, generative-ai, drafts, international, historical: no material found.\nWording note 2026-10-19 (narrative.review_notes): The central bank's document listings and the cybersecurity authority's website were unavailable, so the bank's\nWording note 2026-10-19 (coverage_audit.no_material_found_note): The central bank's document listings and the cybersecurity authority's website were unavailable, so the central bank's\nSweep 2026-11-12 (change check since 2026-10-29): MINICT news list (latest 28 Jul 2026) and AI policy page unchanged; minijust.gov.rw Official Gazette 2026 October and November folders listed and titles checked (latest: OG Special of 06.11.2026); OG Special of 04.11.2026 read (Law No 053/2026 and Presidential Order 067/01 ratifying IDA additional financing for the Digital Acceleration Project, out of scope). rura.rw, bnr.rw, judiciary.gov.rw and parliament.gov.rw home pages load with no AI items; amategeko.gov.rw and ncsa.gov.rw connection failed (curl 000).\nSweep 2026-11-19 (change check since 2026-11-12): minijust.gov.rw Official Gazette 2026 November folder listed: new since 06.11 are OG 45 (09.11) and 46 (16.11) cooperatives, OG Special Bis 12.11 (RDB industrial property journal), OG Special 11.11 (Nyabihu land use) and 13.11 (child guardianship/adoption) - all out of scope. MINICT home and news pages unchanged (latest AI item the MoU news); cyber.gov.rw, rura.rw, bnr.rw, parliament.gov.rw, judiciary.gov.rw home pages load with no AI items. No National AI Agency law or ICT law revision found.\nSweep 2026-11-26 (change check since 2026-11-19): minijust.gov.rw Official Gazette November 2026 folder: new since 16.11 are Special issues of 17.11 (Rusizi), 19.11 (Gatsibo, Nyanza, Bugesera land use; SYNEDUC union) and 20.11 (Nyamagabe, Karongi, Kamonyi, Kayonza land use) - all out of scope; no National AI Agency establishing law or order. MINICT news and policies pages unchanged (latest AI item the Anthropic MoU news); rura.rw and parliament.gov.rw home pages no AI item; ncsa.gov.rw connection failed (curl 000); cyber.gov.rw 404; amategeko.gov.rw 2 KB shell. No new official documents.\nWeekly change check 2026-12-03 (since 2026-11-26): primature.gov.rw cabinet decisions archive loads and now lists communiqués of 26.10.2026 and 26.11.2026 (pdftotext: number portability, loan ratifications, Hanga Pitchfest - no AI item, no National AI Agency). minijust.gov.rw Official Gazette November 2026 folder: new since 20.11 are OG 47 (23.11) and 48 (30.11) cooperatives and OG Special of 26.11 (RDB industrial property journal) - out of scope; no December folder yet. MINICT home, news and policies pages unchanged (latest AI item the Anthropic MoU news; policies list AI Policy, AI Readiness Framework, AI Playbook); bnr.rw, rura.rw, parliament.gov.rw (events to 3 Dec; no AI bill) and judiciary.gov.rw no AI item; ncsa.gov.rw connection failed (curl 000). English and Kinyarwanda web searches found nothing new. No new official documents.\nSweep 2026-12-10 (change check since 2026-12-03): MINICT home and news unchanged (latest items 3G switch-off and Anthropic MoU). primature.gov.rw/publications/cabinet-decisions: newest communiqué still 26.11.2026 (26.10 and 26.11 re-grepped: no AI or agency item). minijust.gov.rw Official Gazette: new December 2026 folder holds only OG 49 of 07.12.2026 (cooperatives) - no National AI Agency law or ICT law revision. parliament.gov.rw: first ordinary session 2026/2027 closed (news 4 Dec; six draft laws adopted, none AI/ICT on the bills page: obligations, elections, BNR, NCHR, plant production, environment, virtual assets, animal husbandry, Green Fund); Chamber of Deputies resolution of 4 Dec on technology in schools (computers inventory; not AI). judiciary.gov.rw news to 9 Dec (MoUs, delegations) - no AI item. rura.rw no AI item; bnr.rw JS shell; ncsa.gov.rw curl 000; dpo.gov.rw home 404. Web searches: news of 28 Oct 2026 on National AI Agency leadership appointments of 27 Oct (discovery only; no official instrument found) - noted in the Agency lead. No new official documents.\nSweep 2026-12-10 (change check since 2026-12-03): MINICT home and news unchanged (latest items 3G switch-off and Anthropic MoU). primature.gov.rw/publications/cabinet-decisions: newest communiqué still 26.11.2026 (26.10 and 26.11 re-grepped: no AI or agency item). minijust.gov.rw Official Gazette: new December 2026 folder holds only OG 49 of 07.12.2026 (cooperatives) - no National AI Agency law or ICT law revision. parliament.gov.rw: first ordinary session 2026/2027 closed (news 4 Dec; six draft laws adopted, none AI/ICT on the bills page: obligations, elections, BNR, NCHR, plant production, environment, virtual assets, animal husbandry, Green Fund); Chamber of Deputies resolution of 4 Dec on technology in schools (computers inventory; not AI). judiciary.gov.rw news to 9 Dec (MoUs, delegations) - no AI item. rura.rw no AI item; bnr.rw JS shell; ncsa.gov.rw curl 000; dpo.gov.rw home 404. Web searches: news of 28 Oct 2026 on National AI Agency leadership appointments of 27 Oct (discovery only; no official instrument found) - noted in the Agency lead. No new official documents.\nSweep 2026-12-17 (change check since 2026-12-10): MINICT home and news unchanged (no new AI document). primature.gov.rw cabinet decisions: newest still 26.11.2026. minijust.gov.rw Official Gazette December 2026 folder: new Special OG of 09.12.2026 (Ministerial Orders 001 and 002/MINEDUC/2026 of 07/12/2026 on curricula and qualification recognition; pdftotext, no AI terms) and OG 49 - no AI instrument or National AI Agency law. parliament.gov.rw: session closed; news 6-12 Dec and plenary 17 Dec not AI. judiciary.gov.rw news 10-15 Dec: no AI item. The two identical National AI Agency leads (W49/W50 branch merge) were merged into one. Web searches (English, Kinyarwanda): nothing new.\nSweep 2026-12-24 (change check since 2026-12-17): primature.gov.rw: communiques of 18 Dec and 26 Nov 2026 read in full, no AI decision. minijust.gov.rw December 2026 gazette folder: 7 issues to 23 Dec; Specials of 9 and 23 Dec (two) searched as text, no AI terms (the Special Bis of 23 Dec is largely image-based, 170 pp, titled as the biomedical/e-health centre of excellence). MINICT: news unchanged; policies page re-uploaded the AI Policy and AI Playbook on 14 Dec 2026 under new file names; extracted text identical to the recorded files, and old links still load. parliament.gov.rw current bills (9): none on AI by title. judiciary.gov.rw home to 17 Dec, rura.rw, dpo.gov.rw: no AI item. bnr.rw 403 (curl, WebFetch), ncsa.gov.rw curl 000: not checked. Web searches (English, Kinyarwanda): nothing new.\nSweep 2026-12-31 (change check since 2026-12-24): cyber.gov.rw (NCSA) now loads: Application Software Security Directives v1.1 (Dec 2026) recorded; Minimum Cybersecurity Standards (3, July 2023) contain no AI terms; National Cybersecurity Strategy 2024-2029 mentions AI once in passing (not recorded). minijust.gov.rw December gazette folder: new since last check only the Special of 24.12.2026 (Presidential Orders 072/01 and 073/01, senior officials; no AI). primature.gov.rw cabinet decisions: newest 18 Dec, already read. minict.gov.rw, rura.rw, judiciary.gov.rw (to 24 Dec), dpo.gov.rw: no new AI item. bnr.rw 403. parliament.gov.rw and risa.gov.rw robots.txt disallow ClaudeBot (parliament also anthropic-ai): not fetched, bills not checked. Web searches (English, Kinyarwanda): nothing new. Category lists corrected for the central bank record (sectoral, risk-assurance, generative-ai).",
+    "last_sweep": "2026-12-31"
   },
   "changes": [
+    {
+      "id": "c-eac1add2a466",
+      "date": "2026-12-31",
+      "recorded": "2026-12-31",
+      "kind": "radar",
+      "type": "added",
+      "jurisdiction_id": "RWA",
+      "instrument_id": "i-a4d3eb0ae95f",
+      "title": "Application Software Security Directives (version 1.1)",
+      "detail": "Added to the radar (published 2026-04).",
+      "from": null,
+      "to": null,
+      "source_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
+      "needs_review": false
+    },
     {
       "id": "c-eb68d32aebe6",
       "date": "2026-10-23",
@@ -693,6 +799,21 @@
       "from": null,
       "to": null,
       "source_url": "https://www.bnr.rw/documents/AI_Guidelines_for_the_Financial_Sector._20260604.pdf",
+      "needs_review": false
+    },
+    {
+      "id": "c-5f6a90df0df8",
+      "date": "2026-04",
+      "recorded": "2026-12-31",
+      "kind": "world",
+      "type": "published",
+      "jurisdiction_id": "RWA",
+      "instrument_id": "i-a4d3eb0ae95f",
+      "title": "Application Software Security Directives (version 1.1)",
+      "detail": "Published by National Cyber Security Authority.",
+      "from": null,
+      "to": null,
+      "source_url": "https://cyber.gov.rw/fileadmin/Cyber/Documents/App_Software_Security_Directives_1.1_Dec2026.pdf",
       "needs_review": false
     },
     {
